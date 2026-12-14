@@ -7,7 +7,7 @@ import { assetUrl } from "../src/lib/urls";
 import { validateExportedLinks } from "./lib/export-links";
 
 const out = path.join(process.cwd(), "out");
-const required = ["index.html", "404.html", "icon.svg", "images/security-operations-hero.webp", "search-index.json", "sitemap.xml", "robots.txt", ".nojekyll", "fields/index.html"];
+const required = ["index.html", "404.html", "icon.svg", "images/security-operations-hero.webp", "search-index.json", "search/index.html", "sitemap.xml", "robots.txt", ".nojekyll", "fields/index.html"];
 for (const field of publishedFields()) required.push(`fields/${field.slug}/index.html`, `fields/${field.slug}/__next.fields.$d$slug.__PAGE__.txt`);
 for (const category of roleCategories) required.push(`fields/${category.id}/index.html`, `fields/${category.id}/__next.fields.$d$slug.__PAGE__.txt`);
 for (const role of publishedRoles()) required.push(`careers/${role.slug}/index.html`, `careers/${role.slug}/__next.careers.$d$slug.__PAGE__.txt`);

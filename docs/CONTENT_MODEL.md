@@ -14,7 +14,7 @@
 | `reviewedAt` | 문서가 마지막으로 갱신되거나 검토된 날짜 문자열. 편집 검토 완료 여부는 `reviewStatus`로 구분 |
 | `publicationStatus` | `draft`, `needs-review`, `published`, `outdated` 중 하나 |
 
-`published` 문서만 목록·상세·검색에 포함됩니다. 게시된 분야·직무·경로 MDX 본문은 frontmatter를 제외하고 최소 1,800자여야 합니다. 현재 검사는 `reviewedAt`의 날짜 형식, 파일명과 `slug`의 일치, 외부 링크의 실제 접속 가능성은 강제하지 않습니다. 다른 게시 상태의 문서도 frontmatter 스키마 검사를 받지만 목록과 검색에는 나타나지 않습니다.
+`published` 문서만 목록·상세·검색에 포함됩니다. 게시된 분야·직무·경로 MDX 본문은 frontmatter를 제외하고 최소 1,800자여야 합니다. 모든 문서의 `reviewedAt`은 유효한 ISO 날짜(YYYY-MM-DD)여야 합니다. 파일명과 `slug`의 일치 및 외부 링크 접속 가능성은 별도로 확인합니다.
 
 ## 분야 안내와 직무 필드
 
@@ -55,7 +55,7 @@
 - MDX 본문에 남은 옛 `/knowledge/`, `/comparisons/`, `/knowledge-map/` 링크를 검사합니다.
 - 검사기는 공고가 현재 모집 중인지, 문장의 해석이 올바른지, 외부 링크가 살아 있는지는 자동으로 판단하지 못합니다.
 
-`src/data/sources.json`의 항목은 `id`, `title`, `organization`, `url`, `checkedAt`, `kind`를 포함하고 `version`, `notes`를 선택적으로 가집니다. `checkedAt`은 확인일이지 공고 게시일이 아닙니다.
+`src/data/sources.json`의 항목은 `id`, `title`, `organization`, `url`, `checkedAt`, `kind`를 포함하고 `version`, `notes`, `audit`을 선택적으로 가집니다. `checkedAt`은 인용한 자료의 확인일입니다. 채용 자료에는 `audit`으로 [원문과 모집 상태](MAINTENANCE.md#공고와-원문-점검-기록)를 별도로 기록합니다. 모든 날짜는 YYYY-MM-DD 형식입니다.
 
 ## 최소 직무 예시
 

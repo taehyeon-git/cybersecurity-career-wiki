@@ -44,7 +44,7 @@ export function PageIllustration({ kind, id, title, className }: PageIllustratio
     alt={`${title}: ${photo.description}`}
     width={isHome ? 1993 : 960}
     height={isHome ? 789 : 600}
-    sizes="(max-width: 650px) 320px, (max-width: 1070px) 340px, 320px"
+    sizes="(max-width: 650px) 90vw, (max-width: 1070px) 340px, 320px"
     unoptimized
     loading="eager"
   />;

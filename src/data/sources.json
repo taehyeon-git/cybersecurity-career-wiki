@@ -5,9 +5,13 @@
     "organization": "국가직무능력표준(NCS)",
     "url": "https://www.ncs.go.kr/sqf/sqf01/sqf10100201p1.do?iscCd=20&iscNm=%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8",
     "version": "웹 공개 직무역량체계",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "workforce-framework",
-    "notes": "정보보호 분야의 5개 하위산업분야와 15개 직무를 제시한다. 위키의 세부 직함은 채용 공고와 다른 공식 직무 프로필을 함께 고려해 확장했다."
+    "notes": "정보보호 분야의 5개 하위산업분야와 15개 직무를 제시한다. 위키의 세부 직함은 채용 공고와 다른 공식 직무 프로필을 함께 고려해 확장했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-nice",
@@ -15,9 +19,13 @@
     "organization": "NIST NICE",
     "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/nice-framework-current-versions",
     "version": "Components 2.2.0",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "workforce-framework",
-    "notes": "Components contain Work Role Categories, Work Roles, Competency Areas, and TKS statements. Official pages have inconsistent date labels, so the component release date is not asserted here."
+    "notes": "Components contain Work Role Categories, Work Roles, Competency Areas, and TKS statements. Official pages have inconsistent date labels, so the component release date is not asserted here.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-nice-changelog",
@@ -25,9 +33,13 @@
     "organization": "NIST NICE",
     "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/current-version/change-logs",
     "version": "2.2.0 change record (2026-04-28)",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "change-log",
-    "notes": "Records the new Cybersecurity Supply Chain Risk Management Work Role and changes to Cryptography and DevSecOps Competency Areas."
+    "notes": "Records the new Cybersecurity Supply Chain Risk Management Work Role and changes to Cryptography and DevSecOps Competency Areas.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-nice-getting-started",
@@ -35,9 +47,13 @@
     "organization": "NIST NICE",
     "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/getting-started",
     "version": "living guidance",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "guidance",
-    "notes": "The page currently lists 42 Work Roles in five categories, while NIST's Occupations, Jobs, and Work Roles page says 52 in seven. Do not present either count as settled without reconciling the official pages."
+    "notes": "The page currently lists 42 Work Roles in five categories, while NIST's Occupations, Jobs, and Work Roles page says 52 in seven. Do not present either count as settled without reconciling the official pages.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-jobs-vs-roles",
@@ -45,9 +61,13 @@
     "organization": "NIST NICE",
     "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/resources/occupations-jobs-and-work",
     "version": "living guidance",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "guidance",
-    "notes": "Distinguishes a framework Work Role from an employer's specific job."
+    "notes": "Distinguishes a framework Work Role from an employer's specific job.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "enisa-ecsf",
@@ -55,9 +75,13 @@
     "organization": "ENISA",
     "url": "https://www.enisa.europa.eu/topics/skills-and-competences/skills-development/european-cybersecurity-skills-framework-ecsf",
     "version": "2022 framework; revision in progress at review time",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "workforce-framework",
-    "notes": "Overview of 12 representative professional profiles; ENISA states that the ECSF is being revised."
+    "notes": "Overview of 12 representative professional profiles; ENISA states that the ECSF is being revised.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "enisa-ecsf-roles",
@@ -65,9 +89,13 @@
     "organization": "ENISA",
     "url": "https://www.enisa.europa.eu/publications/european-cybersecurity-skills-framework-role-profiles",
     "version": "2022-09",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "workforce-framework",
-    "notes": "Primary role-profile publication covering missions, tasks, knowledge, skills, and alternative titles."
+    "notes": "Primary role-profile publication covering missions, tasks, knowledge, skills, and alternative titles.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "cisa-pathways",
@@ -75,9 +103,13 @@
     "organization": "CISA / NICCS",
     "url": "https://niccs.cisa.gov/tools/cyber-career-pathways-tool",
     "version": "tool data: NICE Components 2.0.0 (stated on page)",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "career-tool",
-    "notes": "Useful for comparing Work Roles and related TKS. Tool data lags the current NICE 2.2.0 Components; some visits returned HTTP 403."
+    "notes": "Useful for comparing Work Roles and related TKS. Tool data lags the current NICE 2.2.0 Components; some visits returned HTTP 403.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csf",
@@ -85,9 +117,13 @@
     "organization": "NIST",
     "url": "https://www.nist.gov/cyberframework",
     "version": "CSF 2.0 (2024)",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "framework",
-    "notes": "Risk management outcomes and six functions; this is not a job-title taxonomy."
+    "notes": "Risk management outcomes and six functions; this is not a job-title taxonomy.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-ssdf",
@@ -95,9 +131,13 @@
     "organization": "NIST",
     "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
     "version": "SP 800-218, SSDF 1.1 (2022-02)",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "standard",
-    "notes": "Reference for secure software development practices and software supply chain work."
+    "notes": "Reference for secure software development practices and software supply chain work.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-zero-trust",
@@ -105,9 +145,13 @@
     "organization": "NIST",
     "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
     "version": "SP 800-207 (2020-08)",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "standard",
-    "notes": "Architecture and access-control approach, not a standalone product category."
+    "notes": "Architecture and access-control approach, not a standalone product category.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "owasp-top10",
@@ -117,7 +161,11 @@
     "version": "2025",
     "checkedAt": "2026-10-25",
     "kind": "reference",
-    "notes": "Web application security risk awareness document; apply to appropriate technology context."
+    "notes": "Web application security risk awareness document; apply to appropriate technology context.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "owasp-api",
@@ -127,7 +175,11 @@
     "version": "2023",
     "checkedAt": "2026-10-25",
     "kind": "reference",
-    "notes": "API-specific security risk list."
+    "notes": "API-specific security risk list.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "owasp-cheatsheets",
@@ -137,7 +189,11 @@
     "version": "living documentation",
     "checkedAt": "2026-10-25",
     "kind": "guidance",
-    "notes": "Topic-specific secure implementation guidance; cite the individual cheat sheet where possible."
+    "notes": "Topic-specific secure implementation guidance; cite the individual cheat sheet where possible.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "mitre-attack",
@@ -147,7 +203,11 @@
     "version": "living knowledge base",
     "checkedAt": "2026-10-25",
     "kind": "knowledge-base",
-    "notes": "Adversary tactics and techniques; cite specific techniques for technical claims."
+    "notes": "Adversary tactics and techniques; cite specific techniques for technical claims.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "mitre-cwe",
@@ -157,7 +217,11 @@
     "version": "living catalog",
     "checkedAt": "2026-10-25",
     "kind": "knowledge-base",
-    "notes": "Software and hardware weakness taxonomy; distinguish weakness from a specific CVE."
+    "notes": "Software and hardware weakness taxonomy; distinguish weakness from a specific CVE.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-nvd",
@@ -165,9 +229,13 @@
     "organization": "NIST",
     "url": "https://nvd.nist.gov/",
     "version": "living database",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "database",
-    "notes": "Vulnerability records and enrichment; the home page loaded but automated text extraction returned no body, so no database totals are asserted."
+    "notes": "Vulnerability records and enrichment; the home page loaded but automated text extraction returned no body, so no database totals are asserted.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "cve-program-glossary",
@@ -177,7 +245,11 @@
     "version": "2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "CVE Identifier(CVE ID)를 공개 취약점을 식별하는 문자열로 설명하는 CVE Program의 공식 용어집이다. NVD의 추가 메타데이터와 구분한다."
+    "notes": "CVE Identifier(CVE ID)를 공개 취약점을 식별하는 문자열로 설명하는 CVE Program의 공식 용어집이다. NVD의 추가 메타데이터와 구분한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited"
+    }
   },
   {
     "id": "cncf",
@@ -187,7 +259,11 @@
     "version": "living project directory",
     "checkedAt": "2026-10-25",
     "kind": "documentation",
-    "notes": "Entry point for cloud native projects; cite a project or specification page for technical claims."
+    "notes": "Entry point for cloud native projects; cite a project or specification page for technical claims.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "kubernetes",
@@ -197,7 +273,11 @@
     "version": "living documentation",
     "checkedAt": "2026-10-25",
     "kind": "documentation",
-    "notes": "Official platform documentation; individual pages should be checked against the version selector."
+    "notes": "Official platform documentation; individual pages should be checked against the version selector.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "kubernetes-service-accounts",
@@ -205,9 +285,13 @@
     "organization": "Kubernetes project",
     "url": "https://kubernetes.io/docs/concepts/security/service-accounts/",
     "version": "living documentation",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "documentation",
-    "notes": "Official definition of a non-human ServiceAccount identity in Kubernetes; used only for the glossary term."
+    "notes": "Official definition of a non-human ServiceAccount identity in Kubernetes; used only for the glossary term.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "aws-security",
@@ -215,9 +299,13 @@
     "organization": "Amazon Web Services",
     "url": "https://docs.aws.amazon.com/security/",
     "version": "living documentation",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "documentation",
-    "notes": "AWS security documentation hub; cite service-level docs for product behavior."
+    "notes": "AWS security documentation hub; cite service-level docs for product behavior.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "microsoft-security",
@@ -227,7 +315,11 @@
     "version": "living documentation",
     "checkedAt": "2026-10-25",
     "kind": "documentation",
-    "notes": "Security documentation hub, including Microsoft security products and identity resources."
+    "notes": "Security documentation hub, including Microsoft security products and identity resources.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "google-cloud-security",
@@ -237,7 +329,11 @@
     "version": "living hub",
     "checkedAt": "2026-10-25",
     "kind": "documentation",
-    "notes": "Official security overview; use Google Cloud product documentation for precise technical details."
+    "notes": "Official security overview; use Google Cloud product documentation for precise technical details.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "owasp-genai",
@@ -247,7 +343,11 @@
     "version": "living project",
     "checkedAt": "2026-10-25",
     "kind": "reference",
-    "notes": "Entry point for generative AI and LLM application security resources."
+    "notes": "Entry point for generative AI and LLM application security resources.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "kisa-training-2025",
@@ -255,9 +355,13 @@
     "organization": "한국인터넷진흥원",
     "url": "https://www.kisa.or.kr/402/form?page=11&postSeq=2484",
     "version": "2025-02-17 announcement",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "training-reference",
-    "notes": "Lists Security Gym, K-Shield, K-Shield Junior, and AI security monitoring training; training names are not proof of hiring demand."
+    "notes": "Lists Security Gym, K-Shield, K-Shield Junior, and AI security monitoring training; training names are not proof of hiring demand.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-scrm-800161",
@@ -265,9 +369,13 @@
     "organization": "NIST",
     "url": "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final",
     "version": "Revision 1, updated 2024-11-01",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "guidance",
-    "notes": "Official C-SCRM guidance on strategies, policies, plans, and product/service risk assessments; it does not set hiring requirements."
+    "notes": "Official C-SCRM guidance on strategies, policies, plans, and product/service risk assessments; it does not set hiring requirements.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-scrm-due-diligence",
@@ -275,9 +383,13 @@
     "organization": "NIST",
     "url": "https://csrc.nist.gov/pubs/sp/1326/final",
     "version": "Final, 2026-07",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "guidance",
-    "notes": "Describes due diligence for ICT suppliers and products. The scope is guidance for assessment work, not a job taxonomy."
+    "notes": "Describes due diligence for ICT suppliers and products. The scope is guidance for assessment work, not a job taxonomy.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "openssf-osps-baseline",
@@ -287,7 +399,11 @@
     "version": "v2026.08.28 current at review",
     "checkedAt": "2026-10-25",
     "kind": "guidance",
-    "notes": "Project security controls by maturity and category for maintainers; not evidence of the number of dedicated jobs."
+    "notes": "Project security controls by maturity and category for maintainers; not evidence of the number of dedicated jobs.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "openssf-cvd-guide",
@@ -297,7 +413,11 @@
     "version": "living guide",
     "checkedAt": "2026-10-25",
     "kind": "guidance",
-    "notes": "Explains private report intake, coordination, remediation, and communication for OSS project maintainers; projects may adapt its advice."
+    "notes": "Explains private report intake, coordination, remediation, and communication for OSS project maintainers; projects may adapt its advice.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "ahnlab-rnd-junior-2025",
@@ -305,9 +425,14 @@
     "organization": "안랩",
     "url": "https://company.ahnlab.com/kr/news/press_release_view.do?seqPressRelease=10568",
     "version": "2025-11-21 발표; 모집 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "recruiting-announcement",
-    "notes": "Security analysis, vulnerability analysis and digital forensics appeared among ten R&D fields open to new and junior applicants. Field-specific requirements differed; this is not a current vacancy."
+    "notes": "Security analysis, vulnerability analysis and digital forensics appeared among ten R&D fields open to new and junior applicants. Field-specific requirements differed; this is not a current vacancy.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "at-privacy-entry-2026",
@@ -315,9 +440,14 @@
     "organization": "한국농수산식품유통공사 / JOB-ALIO",
     "url": "https://job.alio.go.kr/recruitview.do?idx=305395",
     "version": "2026-09-28 공고; 2026-10-13 마감",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "New-hire privacy field required 정보보안기사 and TOEIC 700 in this one public-sector posting; these are not universal entry requirements."
+    "notes": "New-hire privacy field required 정보보안기사 and TOEIC 700 in this one public-sector posting; these are not universal entry requirements.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "toss-it-security-entry-2026",
@@ -327,7 +457,12 @@
     "version": "게시일 미표기; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "One-year contract for internal IT device/software support and account/permission work. Security Manager and Infra Security Engineer are possible future paths stated by the employer, not the current duties or guaranteed transitions."
+    "notes": "One-year contract for internal IT device/software support and account/permission work. Security Manager and Infra Security Engineer are possible future paths stated by the employer, not the current duties or guaranteed transitions.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "kisa-isms-p",
@@ -337,7 +472,11 @@
     "version": "공식 ISMS-P 제도 소개; 2026-10-25 현행 페이지 확인",
     "checkedAt": "2026-10-25",
     "kind": "guidance",
-    "notes": "Defines the ISMS-P and ISMS certification types and describes KISA's operating role. Certification status is not a hiring requirement by itself."
+    "notes": "Defines the ISMS-P and ISMS certification types and describes KISA's operating role. Certification status is not a hiring requirement by itself.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited"
+    }
   },
   {
     "id": "nist-csrc-siem",
@@ -347,7 +486,11 @@
     "version": "공식 용어집; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct definition of a SIEM tool in the official NIST glossary; does not prescribe a specific role title."
+    "notes": "Direct definition of a SIEM tool in the official NIST glossary; does not prescribe a specific role title.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-iam",
@@ -357,7 +500,11 @@
     "version": "living glossary",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Official acronym and definition for managing identities, roles and access privileges."
+    "notes": "Official acronym and definition for managing identities, roles and access privileges.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-zta-architecture",
@@ -367,37 +514,56 @@
     "version": "living project documentation",
     "checkedAt": "2026-10-25",
     "kind": "documentation",
-    "notes": "Official description of identity/access management and endpoint detection/response supporting capabilities; glossary use only."
+    "notes": "Official description of identity/access management and endpoint detection/response supporting capabilities; glossary use only.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "secui-security-sales-2026",
     "title": "시큐아이 경력사원 모집: 영업",
     "organization": "시큐아이",
     "url": "https://secui-recruit.recruiter.co.kr/career/jobs/131077",
-    "version": "2026-10-13 게시; 2026-10-28 마감 예정",
+    "version": "2026-10-13 게시; 2026-10-28 마감",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Direct company posting titled Sales; the enterprise-sales section explicitly names an Account Manager for corporate and telecom customers. Prior sales experience is specific to this posting. It does not advertise a presales engineer or PoC duty."
+    "notes": "Direct company posting titled Sales; the enterprise-sales section explicitly names an Account Manager for corporate and telecom customers. Prior sales experience is specific to this posting. It does not advertise a presales engineer or PoC duty.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "past"
+    }
   },
   {
     "id": "secui-security-consulting-2026",
     "title": "시큐아이 경력사원 모집: 보안컨설팅",
     "organization": "시큐아이",
     "url": "https://secui-recruit.recruiter.co.kr/career/jobs/131068",
-    "version": "2026-10-13 게시; 2026-10-27 마감 예정",
+    "version": "2026-10-13 게시; 2026-10-27 마감",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Three consulting fields combine assessments, penetration testing and project management; all require at least seven years in this posting. One field also lists incident, forensic and malware analysis. Contract employment with review for regular conversion."
+    "notes": "Three consulting fields combine assessments, penetration testing and project management; all require at least seven years in this posting. One field also lists incident, forensic and malware analysis. Contract employment with review for regular conversion.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "past"
+    }
   },
   {
     "id": "secui-security-operations-2026",
     "title": "시큐아이 경력사원 모집: 보안운영",
     "organization": "시큐아이",
     "url": "https://secui-recruit.recruiter.co.kr/career/jobs/131042",
-    "version": "2026-10-14 상세 본문; 2026-10-28 마감 예정",
+    "version": "2026-10-14 상세 본문; 2026-10-28 마감",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Four operational fields cover SIEM, network controls, security solutions and 24x365 EDR monitoring. Shift work is stated for field IV only; no on-call requirement is stated. Contract employment with review for regular conversion."
+    "notes": "Four operational fields cover SIEM, network controls, security solutions and 24x365 EDR monitoring. Shift work is stated for field IV only; no on-call requirement is stated. Contract employment with review for regular conversion.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "past"
+    }
   },
   {
     "id": "nist-csrc-false-positive",
@@ -407,7 +573,11 @@
     "version": "공식 용어집; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct NIST definitions include incorrectly classifying benign activity or content as malicious; use the security-operations sense in this wiki."
+    "notes": "Direct NIST definitions include incorrectly classifying benign activity or content as malicious; use the security-operations sense in this wiki.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-rules-of-engagement",
@@ -417,27 +587,41 @@
     "version": "공식 용어집; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Defines agreed testing constraints and authority established before a security test. It is a career-scoping term here, not a testing procedure."
+    "notes": "Defines agreed testing constraints and authority established before a security test. It is a career-scoping term here, not a testing procedure.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "notion-detection-response-oncall",
     "title": "Security Engineer, Detection and Response",
     "organization": "Notion",
     "url": "https://jobs.ashbyhq.com/notion/06e1d3a8-2706-4ed9-9fe6-8b69607de18e/",
-    "version": "게시일 미표기; 2026-10-25 확인",
-    "checkedAt": "2026-10-25",
+    "version": "게시일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Employer ATS describes participation in a shared on-call rotation for incident response. US full-time hybrid role; this is not a universal Korean employment condition."
+    "notes": "Employer ATS describes participation in a shared on-call rotation for incident response. US full-time hybrid role; this is not a universal Korean employment condition.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "ahead-network-consultant-onsite",
     "title": "Principal Technical Consultant - Network Security",
     "organization": "AHEAD",
     "url": "https://jobs.lever.co/thinkahead/580d9ea5-5fad-473f-bc41-680e6bb4e482",
-    "version": "게시일 미표기; 2026-10-25 확인",
-    "checkedAt": "2026-10-25",
+    "version": "게시일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Employer posting describes work on-site at client facilities or leading remote delivery, and travel of at least 25 percent. It does not establish a Korean dispatch-employment classification."
+    "notes": "Employer posting describes work on-site at client facilities or leading remote delivery, and travel of at least 25 percent. It does not establish a Korean dispatch-employment classification.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "outtake-sales-engineer-poc",
@@ -447,7 +631,13 @@
     "version": "게시일 미표기; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Employer ATS explicitly combines technical discovery, demos and proof-of-concept deployment design in a sales engineering role. US on-site role; not evidence of Korean hiring frequency."
+    "notes": "Employer ATS explicitly combines technical discovery, demos and proof-of-concept deployment design in a sales engineering role. US on-site role; not evidence of Korean hiring frequency.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "changed",
+      "recruitment": "unknown",
+      "detail": "현재 원문 제목은 Solutions Engineer입니다."
+    }
   },
   {
     "id": "toss-securities-infra-2026",
@@ -457,7 +647,12 @@
     "version": "게시일 미표기; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Current employer posting on hybrid infrastructure, network segmentation, workload security baselines and access architecture. Separate posting ID from the former P19 URL, which now returns 404."
+    "notes": "Current employer posting on hybrid infrastructure, network segmentation, workload security baselines and access architecture. Separate posting ID from the former P19 URL, which now returns 404.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "toss-securities-detection-2026",
@@ -467,17 +662,27 @@
     "version": "2026-10-25 확인; 게시일 별도 미검증",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Current employer posting on SIEM monitoring, log correlation, incident analysis/response and automation. Separate posting ID from the former P21 URL, which now returns 404."
+    "notes": "Current employer posting on SIEM monitoring, log correlation, incident analysis/response and automation. Separate posting ID from the former P21 URL, which now returns 404.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "sk-ax-ot-2026",
     "title": "OT보안 전문가 영입",
     "organization": "SK inc.(AX)",
     "url": "https://www.skcareers.com/Recruit/Detail/R262093",
-    "version": "2026-09-29~2026-11-03 모집 예정",
-    "checkedAt": "2026-10-25",
+    "version": "2026-09-29~2026-11-03 접수",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Customer OT monitoring, operations, initial response and reporting. Three or more years in the recruitment field are required; OT/ICS site experience is preferred, not required."
+    "notes": "Customer OT monitoring, operations, initial response and reporting. Three or more years in the recruitment field are required; OT/ICS site experience is preferred, not required.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "hyundai-vehicle-security-2026",
@@ -487,7 +692,12 @@
     "version": "2026-06-15 시작, 채용 시 마감",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Employer UI shows vehicle security research, production specifications and assessment support; three years of security experience and a related bachelor's degree are specified. Text crawlers may not expose the job body."
+    "notes": "Employer UI shows vehicle security research, production specifications and assessment support; three years of security experience and a related bachelor's degree are specified. Text crawlers may not expose the job body.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "samsung-hospital-it-security-2025",
@@ -495,9 +705,14 @@
     "organization": "삼성서울병원",
     "url": "https://www.samsunghospital.com/home/recruit/recruitInfo/recruitNoticeView.do?RECRUIT_CD=2025AAH0039&ST=ALL&cPage=1",
     "version": "2025-07-08~2025-07-22 모집 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Historical hospital role combining security checks, audit, privacy systems and cloud review; five years of relevant experience were required. An old countdown badge is not evidence that it is open."
+    "notes": "Historical hospital role combining security checks, audit, privacy systems and cloud review; five years of relevant experience were required. An old countdown badge is not evidence that it is open.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "megazone-presales-2026",
@@ -505,9 +720,14 @@
     "organization": "메가존클라우드",
     "url": "https://career.megazone.com/job_posting/bu4TAG33",
     "version": "게시일 미표기, 채용 시 마감",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Direct presales posting covers customer discovery, solution proposals, documents and presentations. Header says up to five years of experience while position details say new hire to five years; the posting does not mention a PoC."
+    "notes": "Direct presales posting covers customer discovery, solution proposals, documents and presentations. Header says up to five years of experience while position details say new hire to five years; the posting does not mention a PoC.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "megazone-offering-bd-2026",
@@ -515,29 +735,44 @@
     "organization": "메가존클라우드",
     "url": "https://career.megazone.com/job_posting/NDQy7PKY",
     "version": "게시일 미표기, 채용 시 마감",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Security service offering and business-development role, including customer needs, sales assets, events and marketing channels; not a software product manager posting."
+    "notes": "Security service offering and business-development role, including customer needs, sales assets, events and marketing channels; not a software product manager posting.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "toss-securities-audit-security-2026",
     "title": "Security Audit Manager (정보보호관리체계 및 기술 담당)",
     "organization": "토스증권",
     "url": "https://toss.im/career/job-detail?job_id=6554000003",
-    "version": "게시일 미표기; 2026-10-25 확인",
-    "checkedAt": "2026-10-25",
+    "version": "게시일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Independent internal audit of security management systems and technology, with annual planning and improvement recommendations; no numeric years of experience stated."
+    "notes": "Independent internal audit of security management systems and technology, with annual planning and improvement recommendations; no numeric years of experience stated.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "toss-securities-audit-privacy-2026",
     "title": "Security Audit Manager (개인정보 및 데이터관리 담당)",
     "organization": "토스증권",
     "url": "https://toss.im/career/job-detail?job_id=6554016003",
-    "version": "게시일 미표기; 2026-10-25 확인",
-    "checkedAt": "2026-10-25",
+    "version": "게시일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Independent internal audit of privacy and data management; distinct specialist posting from the information-security audit opening."
+    "notes": "Independent internal audit of privacy and data management; distinct specialist posting from the information-security audit opening.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "self-reliance-security-2026",
@@ -545,9 +780,14 @@
     "organization": "한국자활복지개발원 / JOB-ALIO",
     "url": "https://job.alio.go.kr/recruitview.do?idx=303024",
     "version": "2026-07-23~2026-08-07 모집 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Multiple employment tracks in one posting. The permanent information-security role required three years; a separate fixed-term privacy/security-management role required six years."
+    "notes": "Multiple employment tracks in one posting. The permanent information-security role required three years; a separate fixed-term privacy/security-management role required six years.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "youth-policy-security-2026",
@@ -555,9 +795,14 @@
     "organization": "한국청소년정책연구원 / JOB-ALIO",
     "url": "https://job.alio.go.kr/recruitview.do?idx=305840",
     "version": "2026-10-08~2026-10-19 모집 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Official public notice confirms title and qualification alternatives, but the attached HWP job description has not been verified; do not infer detailed duties."
+    "notes": "Official public notice confirms title and qualification alternatives, but the attached HWP job description has not been verified; do not infer detailed duties.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "sk-airplus-ot-2025",
@@ -567,7 +812,13 @@
     "version": "2025-11-24~2025-12-08 조기 종료",
     "checkedAt": "2026-10-25",
     "kind": "historical-job-posting",
-    "notes": "Historical OT and information-security role also includes OT education and awareness; this is a combined role, not evidence of a dedicated security educator opening."
+    "notes": "Historical OT and information-security role also includes OT education and awareness; this is a combined role, not evidence of a dedicated security educator opening.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past",
+      "detail": "기존 조기 종료 기록과 원문에 표시된 모집 종료일(2025-12-14)이 다릅니다."
+    }
   },
   {
     "id": "estsecurity-product-planner-2026",
@@ -577,7 +828,12 @@
     "version": "게시일 미표기, 채용 시 마감",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Official product-planning team posting for endpoint/data-security products and a SaaS platform, with software/service planning experience of at least five years. Do not infer headcount from the page's zero-person field."
+    "notes": "Official product-planning team posting for endpoint/data-security products and a SaaS platform, with software/service planning experience of at least five years. Do not infer headcount from the page's zero-person field.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "estsecurity-presales-2026",
@@ -585,9 +841,14 @@
     "organization": "이스트시큐리티",
     "url": "https://estfamily.career.greetinghr.com/ko/o/233416",
     "version": "게시일 미표기, 채용 시 마감",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Employer posting requires three or more years of related presales/consulting experience and describes customer discovery, proposal and delivery design; no PoC duty is specified."
+    "notes": "Employer posting requires three or more years of related presales/consulting experience and describes customer discovery, proposal and delivery design; no PoC duty is specified.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "secui-qa-interview",
@@ -597,17 +858,26 @@
     "version": "과거 직무 인터뷰, 현재 원문 접근 불가",
     "checkedAt": "2026-10-25",
     "kind": "historical-employer-interview",
-    "notes": "The old ATS URL redirects to the recruiting home as of 2026-10-25, so its prior detailed interview content cannot be verified by a reader. Do not use it as direct current evidence of duties or hiring qualifications."
+    "notes": "The old ATS URL redirects to the recruiting home as of 2026-10-25, so its prior detailed interview content cannot be verified by a reader. Do not use it as direct current evidence of duties or hiring qualifications.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "changed",
+      "detail": "기존 인터뷰 주소가 채용 홈으로 이동합니다."
+    }
   },
   {
     "id": "megazone-presales-interview",
     "title": "보안 프리세일즈 직무 인터뷰",
     "organization": "메가존클라우드",
     "url": "https://career.megazone.com/halointerview3",
-    "version": "공식 직무 인터뷰; 2026-10-25 확인",
-    "checkedAt": "2026-10-25",
+    "version": "공식 직무 인터뷰",
+    "checkedAt": "2026-12-14",
     "kind": "employer-role-interview",
-    "notes": "Explains discovery, matching specialist teams, proposal writing and junior work expectations. Complements but does not replace the separate job posting."
+    "notes": "Explains discovery, matching specialist teams, proposal writing and junior work expectations. Complements but does not replace the separate job posting.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "samsung-hospital-cloud-security-2026",
@@ -617,17 +887,29 @@
     "version": "2026-09-23~2026-10-06 모집 종료",
     "checkedAt": "2026-10-25",
     "kind": "historical-job-posting",
-    "notes": "Historical hospital cloud-security specialist posting covering multi-cloud checks, process standardization, architecture review and incident coordination. Related bachelor's degree and three years after graduation apply only to this opening."
+    "notes": "Historical hospital cloud-security specialist posting covering multi-cloud checks, process standardization, architecture review and incident coordination. Related bachelor's degree and three years after graduation apply only to this opening.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "past",
+      "detail": "해당 주소에서 게시글을 찾을 수 없습니다."
+    }
   },
   {
     "id": "autocrypt-qa-2026",
     "title": "소프트웨어 테스트 엔지니어 [경력]",
     "organization": "아우토크립트",
     "url": "https://autocrypt.career.greetinghr.com/ko/o/131385",
-    "version": "2026-11-30 마감 예정",
-    "checkedAt": "2026-10-25",
+    "version": "기존 마감일 2026-11-30",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Vehicle-security company's software QA role: requirements, test cases, coverage and defect reporting, with three years of related experience. It does not explicitly advertise vulnerability assessment."
+    "notes": "Vehicle-security company's software QA role: requirements, test cases, coverage and defect reporting, with three years of related experience. It does not explicitly advertise vulnerability assessment.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2026-12-31"
+    }
   },
   {
     "id": "kisa-security-disclosure-educator-2026",
@@ -635,9 +917,14 @@
     "organization": "한국인터넷진흥원(KISA)",
     "url": "https://isds.kisa.or.kr/kr/bbs/view.do?bbsId=B0000000&menuNo=204947&nttId=171&pageIndex=1",
     "version": "2026-03-10 공고, 2026-03-17 접수 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "educator-selection-notice",
-    "notes": "Selection of four external instructors for information-security disclosure training, including curriculum and teaching materials and online/offline sessions. It is a paid instructor selection, not a regular employee job posting."
+    "notes": "Selection of four external instructors for information-security disclosure training, including curriculum and teaching materials and online/offline sessions. It is a paid instructor selection, not a regular employee job posting.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "coupang-email-security-oncall-2026",
@@ -647,7 +934,12 @@
     "version": "2026-10-02 갱신, 모집 완료 시 조기 종료",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Employer posting includes after-hours on-call response for email-security incidents. One 2026-10-25 browser review reached the body while another received a Cloudflare 403 challenge; reader access may vary. This single senior posting does not establish a universal work condition."
+    "notes": "Employer posting includes after-hours on-call response for email-security incidents. One 2026-10-25 browser review reached the body while another received a Cloudflare 403 challenge; reader access may vary. This single senior posting does not establish a universal work condition.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "estsecurity-product-support-2026",
@@ -655,9 +947,14 @@
     "organization": "이스트시큐리티",
     "url": "https://estfamily.career.greetinghr.com/ko/o/227776",
     "version": "게시일 미표기, 채용 시 마감",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Customer support for a document security product by phone, email, remote and on-site work, plus customer training, partner support and project management. Five years of related experience in this combined role."
+    "notes": "Customer support for a document security product by phone, email, remote and on-site work, plus customer training, partner support and project management. Five years of related experience in this combined role.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "sk-intellix-iot-security-2025",
@@ -665,9 +962,14 @@
     "organization": "SK intellix",
     "url": "https://www.skcareers.com/Recruit/Detail/R251590",
     "version": "2025-07-29~2025-10-13 모집 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Historical IoT product-security posting includes firmware and OTA security as part of a broader role. Related bachelor's degree and four years of relevant experience apply only to this opening."
+    "notes": "Historical IoT product-security posting includes firmware and OTA security as part of a broader role. Related bachelor's degree and four years of relevant experience apply only to this opening.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "skt-cryptography-junior-2025",
@@ -675,9 +977,14 @@
     "organization": "SK텔레콤",
     "url": "https://www.skcareers.com/Recruit/Detail/R252048",
     "version": "2025-10-01~2025-10-22 모집 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Historical new-hire cryptography role, covering design and verification and HSM/KMS integration. Eligible applicants were 2025 master's graduates or expected February 2026 master's graduates; the degree restriction is specific to this posting."
+    "notes": "Historical new-hire cryptography role, covering design and verification and HSM/KMS integration. Eligible applicants were 2025 master's graduates or expected February 2026 master's graduates; the degree restriction is specific to this posting.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "nist-nice-insider-threat-role",
@@ -685,9 +992,13 @@
     "organization": "NIST NICE",
     "url": "https://www.nist.gov/system/files/documents/2024/03/04/NICE%20Framework%20Components%20v1.0.0_Summary%20of%20Changes_March2024.pdf",
     "version": "2024-03 change summary",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "workforce-framework",
-    "notes": "Official change record adds Insider Threat Analysis (PD-WRL-005) as a Work Role. This does not establish the prevalence of a separate Korean job title."
+    "notes": "Official change record adds Insider Threat Analysis (PD-WRL-005) as a Work Role. This does not establish the prevalence of a separate Korean job title.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-asset",
@@ -697,7 +1008,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct definitions of organizational assets and their value."
+    "notes": "Direct definitions of organizational assets and their value.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-risk",
@@ -707,7 +1022,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct definition relates uncertainty, adverse impact and likelihood."
+    "notes": "Direct definition relates uncertainty, adverse impact and likelihood.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-threat",
@@ -717,7 +1036,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct definitions describe circumstances or events with potential adverse impact."
+    "notes": "Direct definitions describe circumstances or events with potential adverse impact.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-vulnerability",
@@ -727,7 +1050,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct definitions of a weakness exploitable or triggerable by a threat."
+    "notes": "Direct definitions of a weakness exploitable or triggerable by a threat.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-security-control",
@@ -737,7 +1064,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct definition of safeguards or countermeasures for systems or organizations."
+    "notes": "Direct definition of safeguards or countermeasures for systems or organizations.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-residual-risk",
@@ -747,7 +1078,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct definition of risk remaining after controls are applied."
+    "notes": "Direct definition of risk remaining after controls are applied.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-authentication",
@@ -757,7 +1092,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct definition of verifying the identity of a user, process or device."
+    "notes": "Direct definition of verifying the identity of a user, process or device.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-authorization",
@@ -767,7 +1106,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Use the glossary's access-rights sense, not authorization to operate a system."
+    "notes": "Use the glossary's access-rights sense, not authorization to operate a system.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "sigma-detection-rules",
@@ -777,7 +1120,11 @@
     "version": "공식 규칙 설명; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct explanation that detection rules specify event patterns; this wiki only uses it to explain a job deliverable, not a how-to."
+    "notes": "Direct explanation that detection rules specify event patterns; this wiki only uses it to explain a job deliverable, not a how-to.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "microsoft-security-exception-duration",
@@ -787,7 +1134,11 @@
     "version": "제품별 예외 기간 설명; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "documentation",
-    "notes": "Official product documentation says an exception has a duration and expires; a new exception is needed to continue. It illustrates the career glossary's editorial term rather than setting a universal workflow."
+    "notes": "Official product documentation says an exception has a duration and expires; a new exception is needed to continue. It illustrates the career glossary's editorial term rather than setting a universal workflow.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-risk-response",
@@ -797,7 +1148,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct definition of risk response choices; risk acceptance is one response, not an absence of decision."
+    "notes": "Direct definition of risk response choices; risk acceptance is one response, not an absence of decision.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-audit",
@@ -807,7 +1162,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct audit definition for a career glossary entry about review work and evidence."
+    "notes": "Direct audit definition for a career glossary entry about review work and evidence.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-evidence",
@@ -817,7 +1176,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct evidence definition; use alongside audit context rather than as a universal list of required documents."
+    "notes": "Direct evidence definition; use alongside audit context rather than as a universal list of required documents.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-incident-response",
@@ -827,7 +1190,11 @@
     "version": "공식 용어 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct definition of organized response to a security incident."
+    "notes": "Direct definition of organized response to a security incident.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-sp-800-61r3",
@@ -837,7 +1204,11 @@
     "version": "NIST SP 800-61 Rev. 3, April 2025",
     "checkedAt": "2026-10-25",
     "kind": "documentation",
-    "notes": "Official final incident-response guidance; page 40 discusses containment in the broader response workflow."
+    "notes": "Official final incident-response guidance; page 40 discusses containment in the broader response workflow.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "kisa-entry-recruitment-2026",
@@ -845,9 +1216,14 @@
     "organization": "한국인터넷진흥원",
     "url": "https://www.kisa.or.kr/404/form?page=1&postSeq=1397",
     "version": "2026-09-22 공고; 2026-10-06 접수 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "19명 전체: 일반직 7명(경영·정책 나주 4, 기술 나주 3), 무기계약직 일반계약직 12명(기술 나주 9, 서울 3). 암호기술·사이버보안 인재 양성은 나주 기술 9명 묶음 안의 업무 분야이며 별도 인원 수는 제시되지 않음."
+    "notes": "19명 전체: 일반직 7명(경영·정책 나주 4, 기술 나주 3), 무기계약직 일반계약직 12명(기술 나주 9, 서울 3). 암호기술·사이버보안 인재 양성은 나주 기술 9명 묶음 안의 업무 분야이며 별도 인원 수는 제시되지 않음.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "kisa-entry-alio-2026",
@@ -855,19 +1231,29 @@
     "organization": "JOB-ALIO / 한국인터넷진흥원",
     "url": "https://job.alio.go.kr/recruitview.do?idx=305199",
     "version": "2026-09-22 공고; 2026-10-06 접수 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Public-sector listing confirms 19 total, 신입 tag, mixed regular and indefinite-contract employment; class-specific placement and duties must be read in KISA's full notice."
+    "notes": "Public-sector listing confirms 19 total, 신입 tag, mixed regular and indefinite-contract employment; class-specific placement and duties must be read in KISA's full notice.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "kiat-security-recruitment-2026",
     "title": "2026년 하반기 한국산업기술진흥원 전문분야 신규직원 공개채용",
     "organization": "JOB-ALIO / 한국산업기술진흥원",
     "url": "https://job.alio.go.kr/recruitview.do?idx=306258",
-    "version": "2026-10-22 공고; 2026-11-06 접수 마감 예정",
-    "checkedAt": "2026-10-25",
+    "version": "2026-10-22 공고; 2026-11-06 접수 마감",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "AI정보화와 정보보안을 포함한 공고 전체 2명, 신입+경력, 정규직. 직무기술서 첨부 접근이 제한되어 분야별 배정 인원과 상세 업무는 미확인."
+    "notes": "AI정보화와 정보보안을 포함한 공고 전체 2명, 신입+경력, 정규직. 직무기술서 첨부 접근이 제한되어 분야별 배정 인원과 상세 업무는 미확인.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "kotsa-vehicle-security-2026",
@@ -875,9 +1261,14 @@
     "organization": "JOB-ALIO / 한국교통안전공단",
     "url": "https://job.alio.go.kr/recruitview.do?idx=304607",
     "version": "2026-09-07 공고; 2026-09-22 접수 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "자동차 보안 인증 보조는 청년인턴 사무직의 행정업무; 자동차 통합보안 연구는 별도 위촉연구원 5급 한 자리. 학위·경력 조건은 연구원 자리 한정."
+    "notes": "자동차 보안 인증 보조는 청년인턴 사무직의 행정업무; 자동차 통합보안 연구는 별도 위촉연구원 5급 한 자리. 학위·경력 조건은 연구원 자리 한정.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "fasoo-technical-writer-2026",
@@ -887,7 +1278,12 @@
     "version": "2026-01-19 게시; 채용 시까지",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "공식 채용 페이지에 경력·정규직·지원 가능 표시. 세부 JD는 이미지로 제공되어 경력 연수와 상세 자격·업무를 텍스트로 확인할 수 없음."
+    "notes": "공식 채용 페이지에 경력·정규직·지원 가능 표시. 세부 JD는 이미지로 제공되어 경력 연수와 상세 자격·업무를 텍스트로 확인할 수 없음.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "fasoo-technical-writer-interview-2025",
@@ -895,9 +1291,13 @@
     "organization": "파수",
     "url": "https://recruit.fasoo.com/fasoo-inside/tw%ED%85%8C%ED%81%AC%EB%8B%88%EC%BB%AC-%EB%9D%BC%EC%9D%B4%ED%84%B0%EB%8A%94-%EB%AC%B4%EC%8A%A8-%EC%9D%BC%EC%9D%84-%ED%95%98%EB%82%98%EC%9A%94",
     "version": "2025-02-21 공식 현직자 인터뷰",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "employer-role-interview",
-    "notes": "Product technical writer describes Korean/English manuals and UI/UX in-product text; interview explains work but is not a hiring-qualification source."
+    "notes": "Product technical writer describes Korean/English manuals and UI/UX in-product text; interview explains work but is not a hiring-qualification source.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "fasoo-entry-internship-2026",
@@ -907,7 +1307,12 @@
     "version": "2026-10-12~2026-10-25 채용연계형 인턴 접수",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Official 2026 graduate conversion-internship listing and linked image JD name Sparrow's separate Security Vulnerability Research track. Duties focus on CVE/CWE analysis and security-product detection-rule design, validation and testing; the track is not proof of a standalone new-vulnerability discovery job. Degree, CTF and CVE registration are preferred; the posting does not give track-specific headcount or guarantee conversion."
+    "notes": "Official 2026 graduate conversion-internship listing and linked image JD name Sparrow's separate Security Vulnerability Research track. Duties focus on CVE/CWE analysis and security-product detection-rule design, validation and testing; the track is not proof of a standalone new-vulnerability discovery job. Degree, CTF and CVE registration are preferred; the posting does not give track-specific headcount or guarantee conversion.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "past"
+    }
   },
   {
     "id": "fasoo-sw-consultant-interview-2026",
@@ -915,9 +1320,13 @@
     "organization": "파수",
     "url": "https://recruit.fasoo.com/fasoo-inside/26-3_swcon",
     "version": "2026-10-08 공식 인터뷰",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "employer-role-interview",
-    "notes": "Describes AM assigned-customer build/operations and CS multi-customer remote/occasional site support. Does not prove placement under the separate 2026 internship notice."
+    "notes": "Describes AM assigned-customer build/operations and CS multi-customer remote/occasional site support. Does not prove placement under the separate 2026 internship notice.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "fasoo-presales-historical-2022",
@@ -927,7 +1336,12 @@
     "version": "2022-11-01 게시된 과거 공고",
     "checkedAt": "2026-10-25",
     "kind": "historical-job-posting",
-    "notes": "Historical listing names proposal, product demonstration, POC and BMT. Template still says in progress, but 2022 date cannot establish current recruitment."
+    "notes": "Historical listing names proposal, product demonstration, POC and BMT. Template still says in progress, but 2022 date cannot establish current recruitment.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "coupang-threat-hunting-2026",
@@ -937,17 +1351,26 @@
     "version": "2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Threat-hunting staff role collaborates with Insider Threat and other security teams. It is not a separate Insider Threat Analyst vacancy."
+    "notes": "Threat-hunting staff role collaborates with Insider Threat and other security teams. It is not a separate Insider Threat Analyst vacancy.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "coupang-threat-detection-2026",
     "title": "Senior Threat Detection Engineer",
     "organization": "Coupang Careers",
     "url": "https://www.coupang.jobs/kr/jobs/8188040/senior-threat-detection-engineer/",
-    "version": "2026-10-25 확인",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Detection engineering role includes insider-threat detection context/experience; not evidence of independent Insider Threat Analyst hiring."
+    "notes": "Detection engineering role includes insider-threat detection context/experience; not evidence of independent Insider Threat Analyst hiring.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "cisa-fbi-threat-hunting-2021",
@@ -957,7 +1380,11 @@
     "version": "Joint Cybersecurity Advisory AA21-243A, 2021-08-31",
     "checkedAt": "2026-10-25",
     "kind": "guidance",
-    "notes": "THREAT HUNTING section directly describes proactive search for signs of threat actor activity. Official PDF returned 403 to one reader; indexed official text was checked, so readers may encounter access limits."
+    "notes": "THREAT HUNTING section directly describes proactive search for signs of threat actor activity. Official PDF returned 403 to one reader; indexed official text was checked, so readers may encounter access limits.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "enisa-cti-definition-2017",
@@ -967,7 +1394,11 @@
     "version": "December 2017, section 2.1.1",
     "checkedAt": "2026-10-25",
     "kind": "guidance",
-    "notes": "Section 2.1.1 discusses CTI as interpreted information meeting a decision requirement. It quotes an illustrative definition from another source, so do not present the quote as ENISA's exclusive definition."
+    "notes": "Section 2.1.1 discusses CTI as interpreted information meeting a decision requirement. It quotes an illustrative definition from another source, so do not present the quote as ENISA's exclusive definition.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-grc",
@@ -977,7 +1408,11 @@
     "version": "공식 약어 목록; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct acronym expansion to Governance, Risk, and Compliance; the entry does not by itself define a job's full responsibilities."
+    "notes": "Direct acronym expansion to Governance, Risk, and Compliance; the entry does not by itself define a job's full responsibilities.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "ahnlab-digital-forensics-2026",
@@ -987,17 +1422,29 @@
     "version": "2026-10-07~2026-10-25 접수",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Official ATS detail renders in a SmartEditorRead iframe. Duty line says incident analysis and threat intelligence. New applicants: relevant education, projects or self-driven practice; experienced applicants: 2+ years in forensics or IR and memory/disk/log analysis. Certifications are preferred; direct evidence-collection duty is not stated."
+    "notes": "Official ATS detail renders in a SmartEditorRead iframe. Duty line says incident analysis and threat intelligence. New applicants: relevant education, projects or self-driven practice; experienced applicants: 2+ years in forensics or IR and memory/disk/log analysis. Certifications are preferred; direct evidence-collection duty is not stated.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "past",
+      "detail": "공고 상세 주소가 채용 목록으로 이동합니다."
+    }
   },
   {
     "id": "ahnlab-soc-onsite-2026",
     "title": "안랩 경력 보안관제 채용",
     "organization": "안랩",
     "url": "https://ahnlab-cms.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=269141",
-    "version": "2026-10-14~2026-10-25 접수",
-    "checkedAt": "2026-10-25",
+    "version": "2026-10-14 접수 시작 · 기존 마감일 2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Official ATS SmartEditorRead iframe says customer-site 24x7 security monitoring, 4+ years' experience and rotating day/night shifts; malware/forensic experience and certifications are preferred. These are this customer-site post's requirements."
+    "notes": "Official ATS SmartEditorRead iframe says customer-site 24x7 security monitoring, 4+ years' experience and rotating day/night shifts; malware/forensic experience and certifications are preferred. These are this customer-site post's requirements.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2026-12-20"
+    }
   },
   {
     "id": "sk-ax-security-architect-2026",
@@ -1005,9 +1452,14 @@
     "organization": "SK inc.(AX)",
     "url": "https://www.skcareers.com/Recruit/Detail/R260542",
     "version": "2026-03-10~2026-04-28 접수 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Direct architect title: SK group-company security diagnosis, architecture design/proposal/build. Permanent experienced position requires 5+ years; credentials are preferred, not universal."
+    "notes": "Direct architect title: SK group-company security diagnosis, architecture design/proposal/build. Permanent experienced position requires 5+ years; credentials are preferred, not universal.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "tmap-network-endpoint-architect-2025",
@@ -1015,9 +1467,14 @@
     "organization": "티맵모빌리티",
     "url": "https://www.skcareers.com/Recruit/Detail/R250912",
     "version": "2025-04-30~2025-06-22 접수 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Combined office-network, employee/contractor endpoint and SaaS security architecture. Experienced permanent posting, no numeric years displayed; do not count it as two vacancies."
+    "notes": "Combined office-network, employee/contractor endpoint and SaaS security architecture. Experienced permanent posting, no numeric years displayed; do not count it as two vacancies.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "coupang-staff-iam-2026",
@@ -1025,9 +1482,14 @@
     "organization": "Coupang Careers",
     "url": "https://www.coupang.jobs/kr/jobs/8172668/staff-iam-engineer-iam-architecture-governance/",
     "version": "2026-10-06 갱신; 마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Staff IAM role covers employee and non-human identities, service accounts, governance and automation. Requires 8+ years IAM experience; permanent employment applies to this role only. A separate Chrome reader received Cloudflare 403 on 2026-10-25, so some readers may be unable to reopen the official detail."
+    "notes": "Staff IAM role covers employee and non-human identities, service accounts, governance and automation. Requires 8+ years IAM experience; permanent employment applies to this role only. A separate Chrome reader received Cloudflare 403 on 2026-10-25, so some readers may be unable to reopen the official detail.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "coupang-vendor-assurance-2026",
@@ -1035,19 +1497,29 @@
     "organization": "Coupang Careers",
     "url": "https://www.coupang.jobs/kr/jobs/8163760/staff-security-engineer-vendor-security-assurance/",
     "version": "2026-10-12 갱신; 마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Direct vendor assurance title: assesses SaaS, AI services, outsourcing and privacy processors, tracks mitigation and re-evaluation. Requires relevant bachelor's degree and 8+ years security experience. Employment type not stated in the visible posting. A separate Chrome reader received Cloudflare 403 on 2026-10-25, so some readers may be unable to reopen the official detail."
+    "notes": "Direct vendor assurance title: assesses SaaS, AI services, outsourcing and privacy processors, tracks mitigation and re-evaluation. Requires relevant bachelor's degree and 8+ years security experience. Employment type not stated in the visible posting. A separate Chrome reader received Cloudflare 403 on 2026-10-25, so some readers may be unable to reopen the official detail.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "sk-keyfoundry-vulnerability-2026",
     "title": "SK키파운드리 정보보안(취약점 진단) 경력 채용",
     "organization": "SK키파운드리",
     "url": "https://www.skcareers.com/Recruit/Detail/R262255",
-    "version": "2026-10-15~2026-11-01 접수",
-    "checkedAt": "2026-10-25",
+    "version": "2026-10-15~2026-11-08 접수",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Mixed enterprise security position: infrastructure/web/mobile vulnerability diagnosis and follow-up checks, audit actions, SaaS review and solution operations. Relevant bachelor's and 4+ years required for this one permanent role."
+    "notes": "Mixed enterprise security position: infrastructure/web/mobile vulnerability diagnosis and follow-up checks, audit actions, SaaS review and solution operations. Relevant bachelor's and 4+ years required for this one permanent role.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "sk-on-physical-security-2026",
@@ -1055,9 +1527,14 @@
     "organization": "SK온",
     "url": "https://www.skcareers.com/Recruit/Detail/R262277",
     "version": "2026-10-20~2026-11-02 접수",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "One posting has separate security planning and physical-security tracks. Physical track covers access control, video surveillance and integrated monitoring; relevant bachelor's and 10+ years required. It does not explicitly assign video-data retention/privacy duties."
+    "notes": "One posting has separate security planning and physical-security tracks. Physical track covers access control, video surveillance and integrated monitoring; relevant bachelor's and 10+ years required. It does not explicitly assign video-data retention/privacy duties.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "skt-devsecops-2026",
@@ -1065,9 +1542,14 @@
     "organization": "SK텔레콤",
     "url": "https://www.skcareers.com/Recruit/Detail/R262206",
     "version": "2026-10-14~2026-11-10 접수",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Direct DevSecOps title for CI/CD security process and software-component supply-chain controls. Requires 5+ years in DevSecOps/development security/security engineering for this permanent position. Not vendor due diligence."
+    "notes": "Direct DevSecOps title for CI/CD security process and software-component supply-chain controls. Requires 5+ years in DevSecOps/development security/security engineering for this permanent position. Not vendor due diligence.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "nist-csrc-ot",
@@ -1077,7 +1559,11 @@
     "version": "공식 약어·정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct expansion of OT to operational technology and linked official definitions; career-context usage only."
+    "notes": "Direct expansion of OT to operational technology and linked official definitions; career-context usage only.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-csirt",
@@ -1087,7 +1573,11 @@
     "version": "공식 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Defines CIRT and explicitly recognizes CSIRT as another name for an organized incident-response group."
+    "notes": "Defines CIRT and explicitly recognizes CSIRT as another name for an organized incident-response group.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "tta-security-evaluation-2026",
@@ -1095,9 +1585,14 @@
     "organization": "한국정보통신기술협회(TTA)",
     "url": "https://tta.select-in.co.kr/recruit/apply/recruitDefault?comp_idx=139&recruit_idx=866",
     "version": "2026-04-11~2026-04-20 접수 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Sixteen people were sought across the whole notice. The fifth field sought one person for CC/security-function/cryptographic-module/AI-security testing, and the sixth sought two for ISMS-P certification assessment and product testing. Both are contract positions; subsequent review for indefinite or regular employment is possible, not assured. The detailed notice is embedded; plain crawlers may show only the overview."
+    "notes": "Sixteen people were sought across the whole notice. The fifth field sought one person for CC/security-function/cryptographic-module/AI-security testing, and the sixth sought two for ISMS-P certification assessment and product testing. Both are contract positions; subsequent review for indefinite or regular employment is possible, not assured. The detailed notice is embedded; plain crawlers may show only the overview.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "aks-communications-video-2026",
@@ -1105,9 +1600,14 @@
     "organization": "한국학중앙연구원",
     "url": "https://www.aks.ac.kr/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000082&ctgryCode=NTC002&menuNo=4010110000&nttId=323397",
     "version": "2026-09-02 게시, 2026-09-17 접수 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Official institution notice identifies a permanent communications-position opening; its attached HWP job specification was not independently read. See matching NCS listing for visible video-information protection and communications competency units."
+    "notes": "Official institution notice identifies a permanent communications-position opening; its attached HWP job specification was not independently read. See matching NCS listing for visible video-information protection and communications competency units.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "ncs-aks-communications-video-2026",
@@ -1115,9 +1615,14 @@
     "organization": "국가직무능력표준(NCS)",
     "url": "https://m.ncs.go.kr/blind/bl04/RecrtNotifDetail.do?recrtNo=20260903142225",
     "version": "2026-09-02~2026-09-17 모집 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "NCS listing shows one permanent communications position with video information access control/protection/monitoring and CCTV, building communications, broadcasting equipment competency units. It does not establish a standalone video-security title or the unread HWP's detailed eligibility requirements."
+    "notes": "NCS listing shows one permanent communications position with video information access control/protection/monitoring and CCTV, building communications, broadcasting equipment competency units. It does not establish a standalone video-security title or the unread HWP's detailed eligibility requirements.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "nist-csrc-api",
@@ -1127,7 +1632,11 @@
     "version": "공식 정의; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Direct API acronym and definitions. Use only to understand wording in career postings, not as an implementation tutorial."
+    "notes": "Direct API acronym and definitions. Use only to understand wording in career postings, not as an implementation tutorial.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "owasp-devguide-sast",
@@ -1137,7 +1646,11 @@
     "version": "공식 안내; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "The What is SAST section directly explains the static application security testing acronym and context. Career glossary should stay brief."
+    "notes": "The What is SAST section directly explains the static application security testing acronym and context. Career glossary should stay brief.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "owasp-component-analysis-sca",
@@ -1147,7 +1660,11 @@
     "version": "공식 안내; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "States that software-only component analysis is commonly called Software Composition Analysis (SCA). It is distinct from general vendor due diligence."
+    "notes": "States that software-only component analysis is commonly called Software Composition Analysis (SCA). It is distinct from general vendor due diligence.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-sp-800-204c-cicd",
@@ -1157,7 +1674,11 @@
     "version": "Final, March 2022; 2026-10-25 검색 결과 확인",
     "checkedAt": "2026-10-25",
     "kind": "guidance",
-    "notes": "Official indexed abstract directly expands CI/CD and describes build, test, package and deploy workflows. Direct page timed out in one reader, so this entry cites the official search-indexed abstract rather than asserting all page details were opened."
+    "notes": "Official indexed abstract directly expands CI/CD and describes build, test, package and deploy workflows. Direct page timed out in one reader, so this entry cites the official search-indexed abstract rather than asserting all page details were opened.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "skt-red-team-2026",
@@ -1165,49 +1686,74 @@
     "organization": "SK텔레콤",
     "url": "https://www.skcareers.com/Recruit/Detail/R262036",
     "version": "2026-09-21~2026-10-18 접수 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Direct Red Team title; defense validation and detection-team collaboration. Permanent Seoul role required 5+ total years, 3+ relevant years and 2+ enterprise Red Team or penetration-test years. These are one expired role's criteria, not entry rules."
+    "notes": "Direct Red Team title; defense validation and detection-team collaboration. Permanent Seoul role required 5+ total years, 3+ relevant years and 2+ enterprise Red Team or penetration-test years. These are one expired role's criteria, not entry rules.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "channel-ciso-2026",
     "title": "Channel Corp. Chief Information Security Officer",
     "organization": "채널코퍼레이션",
     "url": "https://jobs.lever.co/zoyi/56ea1f23-744a-4998-a880-4ba0f78a4a54",
-    "version": "2026-10-25 확인; 게시·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "게시·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Direct Seoul senior permanent CISO posting with an Apply button. Strategy, security/privacy operations, audits, team building and employee education are combined. Five-plus years of internal security/privacy practice is this role's requirement."
+    "notes": "Direct Seoul senior permanent CISO posting with an Apply button. Strategy, security/privacy operations, audits, team building and employee education are combined. Five-plus years of internal security/privacy practice is this role's requirement.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "estsecurity-malware-analyst-2026",
     "title": "이스트시큐리티 악성코드 분석가",
     "organization": "이스트시큐리티",
     "url": "https://estfamily.career.greetinghr.com/ko/o/229116",
-    "version": "2026-10-25 확인; 채용 시 마감",
-    "checkedAt": "2026-10-25",
+    "version": "채용 시 마감",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Direct permanent malware analyst title with Seoul customer-site placement, reporting, automation support and customer collaboration. Listing says experience unrestricted, while detailed text asks for substantial analysis/reporting experience; do not infer zero-experience eligibility. Chrome rendered the official page; one text fetch returned 403."
+    "notes": "Direct permanent malware analyst title with Seoul customer-site placement, reporting, automation support and customer collaboration. Listing says experience unrestricted, while detailed text asks for substantial analysis/reporting experience; do not infer zero-experience eligibility. Chrome rendered the official page; one text fetch returned 403.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "s2w-threat-analyst-2026",
     "title": "S2W 위협 분석가 (Cyber Threat Analyst)",
     "organization": "S2W",
     "url": "https://s2w.career.greetinghr.com/ko/o/239237",
-    "version": "2026-10-25 확인; 게시·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "게시·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Official S2W ATS detail rendered in Chrome with Apply. Permanent Seongnam role says entry applicants are possible, with relevant bachelor's completion/expected completion or equivalent CTI capability; work includes customer threat investigation, intelligence reporting and exposure impact. The exact title is Cyber Threat Analyst, not CTI Analyst. One text reader could not reopen the page."
+    "notes": "Official S2W ATS detail rendered in Chrome with Apply. Permanent Seongnam role says entry applicants are possible, with relevant bachelor's completion/expected completion or equivalent CTI capability; work includes customer threat investigation, intelligence reporting and exposure impact. The exact title is Cyber Threat Analyst, not CTI Analyst. One text reader could not reopen the page.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "s2w-malware-analyst-2026",
     "title": "S2W 멀웨어 분석가 (Malware Analyst)",
     "organization": "S2W",
     "url": "https://s2w.career.greetinghr.com/ko/o/226855",
-    "version": "2026-10-25 확인; 게시·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "게시·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Official S2W ATS detail rendered in Chrome with Apply. Permanent Seongnam role covers malware analysis, CTI reporting and detection-team handoff. Three-plus years is preferred rather than required; listing marks experience unrestricted. One text reader returned 403."
+    "notes": "Official S2W ATS detail rendered in Chrome with Apply. Permanent Seongnam role covers malware analysis, CTI reporting and detection-team handoff. Three-plus years is preferred rather than required; listing marks experience unrestricted. One text reader returned 403.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "sk-signet-security-education-2025",
@@ -1217,17 +1763,28 @@
     "version": "2025-09-22 접수 종료",
     "checkedAt": "2026-10-25",
     "kind": "historical-job-posting",
-    "notes": "Security management, systems, audits and employee training/campaigns are combined. A 2-year leave-replacement contract requiring 5+ related years; not an independent security-awareness education posting."
+    "notes": "Security management, systems, audits and employee training/campaigns are combined. A 2-year leave-replacement contract requiring 5+ related years; not an independent security-awareness education posting.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "changed",
+      "recruitment": "past",
+      "detail": "같은 주소에 2026년 11월 모집 내용이 표시됩니다. 인용한 조건은 2025년 사례입니다."
+    }
   },
   {
     "id": "tossbank-internal-oss-security-2026",
     "title": "토스뱅크 Security Researcher (오픈소스 보안)",
     "organization": "토스뱅크",
     "url": "https://toss.im/career/job-detail?job_id=7985037003",
-    "version": "2026-10-25 확인; 게시·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "게시·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Permanent internal security role controls intake, distribution and vulnerabilities of open-source components used by the company. Despite the Korean title, this is not direct evidence of security ownership for a public OSS project's disclosure and release."
+    "notes": "Permanent internal security role controls intake, distribution and vulnerabilities of open-source components used by the company. Despite the Korean title, this is not direct evidence of security ownership for a public OSS project's disclosure and release.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "ahnlab-malware-recruitment-2023",
@@ -1235,9 +1792,14 @@
     "organization": "안랩",
     "url": "https://company.ahnlab.com/kr/news/press_release_view.do?seqPressRelease=7048",
     "version": "2023-04-11 발표, 2023-04-16 접수 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-recruitment-announcement",
-    "notes": "Official company announcement names Malware Analysis as one of six development roles in a broader new-graduate and up-to-five-year junior drive. It does not supply this specialty's separate eligibility or employment type."
+    "notes": "Official company announcement names Malware Analysis as one of six development roles in a broader new-graduate and up-to-five-year junior drive. It does not supply this specialty's separate eligibility or employment type.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "ahnlab-threat-recruitment-2022",
@@ -1245,9 +1807,14 @@
     "organization": "안랩",
     "url": "https://company.ahnlab.com/kr/news/press_release_view.do?seqPressRelease=5986",
     "version": "2022-08-02 발표, 2022-08-15 접수 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-recruitment-announcement",
-    "notes": "Official company announcement names Cyber Threat Analyst among ten development/research specialties in a broader new-graduate and up-to-five-year junior drive. The exact Korean title is 사이버위협 분석가; it is not a separate CTI-specific detailed job posting."
+    "notes": "Official company announcement names Cyber Threat Analyst among ten development/research specialties in a broader new-graduate and up-to-five-year junior drive. The exact Korean title is 사이버위협 분석가; it is not a separate CTI-specific detailed job posting.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "ahnlab-recruitment-role-guide",
@@ -1257,7 +1824,11 @@
     "version": "2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "career-guidance",
-    "notes": "Official role introduction describes malware-analysis results and repair/detection information; it is a career description, not a currently open recruitment posting."
+    "notes": "Official role introduction describes malware-analysis results and repair/detection information; it is a career description, not a currently open recruitment posting.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "tossbank-privacy-operations-2026",
@@ -1267,7 +1838,12 @@
     "version": "2026-10-25 확인; 게시·마감일 미표기",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Official current listing and detail with Apply. One-year contract in the privacy team covers processing inventory, periodic monitoring, processor checks and policy/certification support. No numeric mandatory years and no explicit new-graduate eligibility; related experience is preferred."
+    "notes": "Official current listing and detail with Apply. One-year contract in the privacy team covers processing inventory, periodic monitoring, processor checks and policy/certification support. No numeric mandatory years and no explicit new-graduate eligibility; related experience is preferred.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "tta-security-recruitment-pdf-2026",
@@ -1277,7 +1853,12 @@
     "version": "2026-04-20 접수 종료",
     "checkedAt": "2026-10-25",
     "kind": "historical-job-posting",
-    "notes": "Official attached PDF independently checked by reviewer for fifth and sixth fields and one/two-person allocation. PDF fetch failed in a text-only reader; use with the accessible HTML notice."
+    "notes": "Official attached PDF independently checked by reviewer for fifth and sixth fields and one/two-person allocation. PDF fetch failed in a text-only reader; use with the accessible HTML notice.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "tta-security-jd-pdf-2026",
@@ -1287,7 +1868,12 @@
     "version": "2026년 채용 별첨",
     "checkedAt": "2026-10-25",
     "kind": "historical-job-posting",
-    "notes": "Official attached role specification independently checked by reviewer for product testing and certification-assessment responsibilities. PDF fetch failed in a text-only reader; use with the accessible HTML notice."
+    "notes": "Official attached role specification independently checked by reviewer for product testing and certification-assessment responsibilities. PDF fetch failed in a text-only reader; use with the accessible HTML notice.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "fsec-fds",
@@ -1297,7 +1883,11 @@
     "version": "2022-12-21 보도자료; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "Directly expands Fraud Detection System and describes abnormal financial-transaction detection/blocking for electronic-financial-incident prevention. It is not a SOC job taxonomy or proof of a separate wiki role."
+    "notes": "Directly expands Fraud Detection System and describes abnormal financial-transaction detection/blocking for electronic-financial-incident prevention. It is not a SOC job taxonomy or proof of a separate wiki role.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "ahnlab-junior-support-2021",
@@ -1305,9 +1895,14 @@
     "organization": "안랩",
     "url": "https://blog.ahnlab.com/2419",
     "version": "2021-08-10 발표; 모집 종료",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "recruiting-announcement",
-    "notes": "Official employer announcement includes endpoint and network security product technical-support internship tracks. It is historical, not a current vacancy."
+    "notes": "Official employer announcement includes endpoint and network security product technical-support internship tracks. It is historical, not a current vacancy.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "line-soc-csirt-2026",
@@ -1315,9 +1910,14 @@
     "organization": "LINE Plus",
     "url": "https://careers.linecorp.com/jobs/3053/",
     "version": "2026-08-07 게시",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Senior role combines outsourced Tier 1 SOC oversight, Tier 2 analysis and internal CSIRT response; not an entry-level SOC benchmark."
+    "notes": "Senior role combines outsourced Tier 1 SOC oversight, Tier 2 analysis and internal CSIRT response; not an entry-level SOC benchmark.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "line-cloud-security-2026",
@@ -1325,9 +1925,14 @@
     "organization": "LINE Plus",
     "url": "https://careers.linecorp.com/ko/jobs/3052/",
     "version": "2026-08-07 게시",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "AWS standards and security architecture, IAM/network/data/logging controls and development/SRE collaboration; 7+ years for this role."
+    "notes": "AWS standards and security architecture, IAM/network/data/logging controls and development/SRE collaboration; 7+ years for this role.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "line-studio-security-professional-2026",
@@ -1335,9 +1940,14 @@
     "organization": "LINE studio",
     "url": "https://careers.linecorp.com/ko/jobs/3111/",
     "version": "2026-09-11 게시",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Mixed governance, privacy, external SOC and incident coordination role; 7+ years for this opening."
+    "notes": "Mixed governance, privacy, external SOC and incident coordination role; 7+ years for this opening.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "secui-windows-product-developer-2026",
@@ -1347,7 +1957,12 @@
     "version": "2026-06-17~2026-09-30 접수 종료",
     "checkedAt": "2026-10-25",
     "kind": "historical-job-posting",
-    "notes": "Official detailed notice for security-product Windows agent development; 6+ years of Windows development required for this opening."
+    "notes": "Official detailed notice for security-product Windows agent development; 6+ years of Windows development required for this opening.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "past"
+    }
   },
   {
     "id": "toss-security-assessment-2026",
@@ -1357,17 +1972,28 @@
     "version": "2026-10-25 확인; 게시일·마감일 미표기",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "The shared Toss page lists multiple affiliate positions; this ID specifically selects the Toss penetration testing and vulnerability-analysis position."
+    "notes": "The shared Toss page lists multiple affiliate positions; this ID specifically selects the Toss penetration testing and vulnerability-analysis position.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "unknown",
+      "detail": "직무 목록까지 확인했습니다."
+    }
   },
   {
     "id": "toss-apt-infra-assessment-2026",
     "title": "Security Researcher (APT/인프라 모의해킹)",
     "organization": "토스",
     "url": "https://toss.im/career/job-detail?job_id=4555752003",
-    "version": "2026-10-25 확인; 게시일·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "게시일·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Scenario-led infrastructure assessment is described under the employer's Security Researcher title; do not rename it a direct Red Team vacancy."
+    "notes": "Scenario-led infrastructure assessment is described under the employer's Security Researcher title; do not rename it a direct Red Team vacancy.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "toss-network-security-2026",
@@ -1377,47 +2003,73 @@
     "version": "2026-10-25 확인; 게시일·마감일 미표기",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "The employer's multi-position page shows security solution operation, access controls and network isolation under this selected network-security position."
+    "notes": "The employer's multi-position page shows security solution operation, access controls and network isolation under this selected network-security position.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "unknown",
+      "detail": "직무 목록까지 확인했습니다."
+    }
   },
   {
     "id": "toss-cloud-security-2026",
     "title": "Security Engineer (클라우드 보안)",
     "organization": "토스",
     "url": "https://toss.im/career/job-detail?job_id=6960856003",
-    "version": "2026-10-25 확인; 게시일·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "게시일·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Multi-cloud security architecture and automation; 5+ years applies to this posting only."
+    "notes": "Multi-cloud security architecture and automation; 5+ years applies to this posting only.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "toss-siem-platform-2026",
     "title": "Security Engineer (보안 분석 플랫폼 운영)",
     "organization": "토스",
     "url": "https://toss.im/career/job-detail?job_id=7411162003",
-    "version": "2026-10-25 확인; 게시일·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "게시일·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "SIEM design, log collection architecture, data standardization and platform reliability are the selected position's work."
+    "notes": "SIEM design, log collection architecture, data standardization and platform reliability are the selected position's work.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "toss-event-ir-2026",
     "title": "Security Engineer (이벤트 분석 / 사고 대응)",
     "organization": "토스",
     "url": "https://toss.im/career/job-detail?job_id=7411370003",
-    "version": "2026-10-25 확인; 게시일·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "게시일·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Detection engineering, event analysis and incident response are combined in one position."
+    "notes": "Detection engineering, event analysis and incident response are combined in one position.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "toss-policy-manager-2026",
     "title": "Information Security Manager (보안정책)",
     "organization": "토스",
     "url": "https://toss.im/career/job-detail?job_id=7711619003",
-    "version": "2026-10-25 확인; 게시일·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "게시일·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Financial/privacy rules, internal policies, certification evidence and new-service reviews are combined; employment conditions belong to this posting only."
+    "notes": "Financial/privacy rules, internal policies, certification evidence and new-service reviews are combined; employment conditions belong to this posting only.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "toss-place-event-ir-2026",
@@ -1427,27 +2079,43 @@
     "version": "2026-10-25 확인; 게시일·마감일 미표기",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Cloud SIEM, detection, incident response and CTI-assisted hunting; 5+ years applies to this selected affiliate position."
+    "notes": "Cloud SIEM, detection, incident response and CTI-assisted hunting; 5+ years applies to this selected affiliate position.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "changed",
+      "recruitment": "apply-link",
+      "detail": "현재 제목은 Security Engineer (이벤트 분석/위협 대응)입니다."
+    }
   },
   {
     "id": "toss-mobile-security-2026",
     "title": "Security Researcher (모바일보안)",
     "organization": "토스",
     "url": "https://toss.im/career/job-detail?job_id=7780944003",
-    "version": "2026-10-25 확인; 게시일·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "게시일·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Mobile security assessment and development/deployment integration under the employer's selected position; not a general AppSec requirement list."
+    "notes": "Mobile security assessment and development/deployment integration under the employer's selected position; not a general AppSec requirement list.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "toss-privacy-manager-2026",
     "title": "Privacy Manager (3년이하)",
     "organization": "토스",
     "url": "https://toss.im/career/job-detail?job_id=7805637003",
-    "version": "2026-10-25 재확인; 게시일·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "게시일·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Despite the title, the body requires 1–3 years of relevant privacy work. ISMS-P and CPPG are preferred, not required, for this opening."
+    "notes": "Despite the title, the body requires 1–3 years of relevant privacy work. ISMS-P and CPPG are preferred, not required, for this opening.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "nist-nice-work-role-videos",
@@ -1457,7 +2125,11 @@
     "version": "2026-10-25 확인; 영상 페이지의 범주 탐색은 이전 분류를 포함",
     "checkedAt": "2026-10-25",
     "kind": "workforce-resource",
-    "notes": "Official videos illustrate work roles and state that NICE work roles are not identical to job titles. The page navigation still includes categories removed in NICE Framework 2.0; use the current Components and change log for taxonomy."
+    "notes": "Official videos illustrate work roles and state that NICE work roles are not identical to job titles. The page navigation still includes categories removed in NICE Framework 2.0; use the current Components and change log for taxonomy.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "kakaopaysec-fds-2026",
@@ -1467,17 +2139,29 @@
     "version": "2026-10-25 확인; 채용 시 마감",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Compliance-organization hiring for fraud-risk policies and abnormal financial-transaction monitoring, not enterprise SOC incident response. Six years of relevant experience applies to this senior posting only."
+    "notes": "Compliance-organization hiring for fraud-risk policies and abnormal financial-transaction monitoring, not enterprise SOC incident response. Six years of relevant experience applies to this senior posting only.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "sk-shieldus-ai-security-2026",
     "title": "SK쉴더스 [EQST Lab] AI 보안 연구원",
     "organization": "SK쉴더스",
     "url": "https://www.skshieldusapply.com/ko/o/240272",
-    "version": "2026-10-25 확인; 헤더 2026-10-28 23:59 마감과 본문 채용 시 마감 상충",
-    "checkedAt": "2026-10-25",
+    "version": "기존 마감일 2026-10-28",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Official Chrome detail and Apply verified. Pangyo regular experienced position covers security/safety assessment and red teaming of GenAI/AI-agent systems plus AI-assisted conventional vulnerability research. Header says experience unrestricted while body requires security practice or equivalent research and vulnerability-analysis/research experience. Closing date conflicts between header and body; do not claim junior eligibility."
+    "notes": "Official Chrome detail and Apply verified. Pangyo regular experienced position covers security/safety assessment and red teaming of GenAI/AI-agent systems plus AI-assisted conventional vulnerability research. Header says experience unrestricted while body requires security practice or equivalent research and vulnerability-analysis/research experience. Closing date conflicts between header and body; do not claim junior eligibility.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2026-12-20",
+      "detail": "공고 본문에는 채용 시 마감으로도 안내되어 있습니다."
+    }
   },
   {
     "id": "lg-cto-ai-product-security-2026",
@@ -1487,17 +2171,27 @@
     "version": "2026-10-23~2026-11-04 접수",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Despite title, work uses AI to find vulnerabilities in product software and firmware and collaborates with development on fixes; not direct evidence of protecting AI models/services. Experienced rolling recruitment; master's plus 2 years or doctorate plus 1 year belongs to this posting only. Employment type not confirmed. Official page has sparse text in one crawler; Chrome detail was checked."
+    "notes": "Despite title, work uses AI to find vulnerabilities in product software and firmware and collaborates with development on fixes; not direct evidence of protecting AI models/services. Experienced rolling recruitment; master's plus 2 years or doctorate plus 1 year belongs to this posting only. Employment type not confirmed. Official page has sparse text in one crawler; Chrome detail was checked.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "past"
+    }
   },
   {
     "id": "gsretail-endpoint-cloud-2026",
     "title": "GS리테일 엔드포인트·클라우드 보안 담당",
     "organization": "GS리테일",
     "url": "https://recruit.wanted.jobs/wd/393095",
-    "version": "2026-11-01 마감 예정; 2026-10-25 확인",
-    "checkedAt": "2026-10-25",
+    "version": "2026-11-01 마감",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Company-named and managed Wanted recruitment page rather than a dedicated GS ATS. Combines endpoint and cloud security. Bachelor's degree and 3+ years security practice are requirements of this posting; employment type was not shown."
+    "notes": "Company-named and managed Wanted recruitment page rather than a dedicated GS ATS. Combines endpoint and cloud security. Bachelor's degree and 3+ years security practice are requirements of this posting; employment type was not shown.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "sdm-video-admin-2026",
@@ -1505,29 +2199,44 @@
     "organization": "서대문구청",
     "url": "https://www.sdm.go.kr/genre/economic/jobinfo/jobs.do?mode=view&sdmBoardSeq=315010",
     "version": "2026-09-21~2026-09-23 접수 종료; 근무기간 채용일~2027-08-31",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Official district page directly states one fixed-term clerical opening supporting CCTV personal-video inspection/disclosure paperwork and records for installation and operations. It is administrative assistance, not a standalone video-security engineer position."
+    "notes": "Official district page directly states one fixed-term clerical opening supporting CCTV personal-video inspection/disclosure paperwork and records for installation and operations. It is administrative assistance, not a standalone video-security engineer position.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "fasoo-solution-sales-2023",
     "title": "솔루션 영업",
     "organization": "파수·스패로우",
     "url": "https://career.fasoo.com/apply/apply_recruit_board_view.asp?idx=200",
-    "version": "2023-01-01 접수 시작·채용 시 마감 표시; 2026-10-25 원문 재확인, 실제 모집 지속 여부 미확인",
-    "checkedAt": "2026-10-25",
+    "version": "2023-01-01 접수 시작·채용 시 마감 표시, 실제 모집 지속 여부 미확인",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "Direct B2B security software sales role: inbound/outbound enterprise accounts, product presentations, proposals and sales kits. Regular employment and 5–10 years of direct IT/software sales experience apply only to this old posting. Its lingering ongoing label does not prove a current opening."
+    "notes": "Direct B2B security software sales role: inbound/outbound enterprise accounts, product presentations, proposals and sales kits. Regular employment and 5–10 years of direct IT/software sales experience apply only to this old posting. Its lingering ongoing label does not prove a current opening.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "fasoo-sales-entry-2022",
-    "title": "2022년 3차 신입 공채: 솔루션 영업 분야",
+    "title": "2022년 3차 신입 공채 · SW 컨설턴트, QA 테스터, 솔루션 영업",
     "organization": "파수·스패로우",
     "url": "https://career.fasoo.com/apply/apply_recruit_board_view.asp?idx=212",
-    "version": "2022-11-14~2022-11-27 접수 종료; 2026-10-25 원문 확인",
-    "checkedAt": "2026-10-25",
+    "version": "2022-11-14~2022-11-27 접수 종료",
+    "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "One mixed graduate intake lists software consulting, QA and solution sales as distinct tracks. The solution-sales track covers customer problem discovery, product proposal and extra purchases or maintenance contracts. Applicants needed a bachelor's degree or higher and graduation already completed or expected in February 2023. It was a three-month conversion-track internship, with conversion process rather than guaranteed regular employment."
+    "notes": "One mixed graduate intake lists software consulting, QA and solution sales as distinct tracks. The solution-sales track covers customer problem discovery, product proposal and extra purchases or maintenance contracts. Applicants needed a bachelor's degree or higher and graduation already completed or expected in February 2023. It was a three-month conversion-track internship, with conversion process rather than guaranteed regular employment.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "coupang-csoc-manager-2026",
@@ -1537,27 +2246,40 @@
     "version": "2026-10-08 갱신; 2026-10-25 공식 상세 확인, 마감일 미표기",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Direct Seoul CSOC manager posting: team supervision, shift schedules, triage and escalation oversight, coverage/playbook improvement, training and governance reporting. This employer's 24x7 operation and 12+ years security plus 3+ years CSOC management are not universal SOC-manager requirements. Employment type is not specified in the viewed detail."
+    "notes": "Direct Seoul CSOC manager posting: team supervision, shift schedules, triage and escalation oversight, coverage/playbook improvement, training and governance reporting. This employer's 24x7 operation and 12+ years security plus 3+ years CSOC management are not universal SOC-manager requirements. Employment type is not specified in the viewed detail.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "coupang-mobile-security-digital-trust-2026",
     "title": "Senior Staff Security Engineer, Mobile Security (Digital Trust)",
     "organization": "쿠팡",
     "url": "https://www.coupang.jobs/kr/jobs/8203471/senior-staff-security-engineer-mobile-security-digital-trust/",
-    "version": "2026-10-01 갱신; 2026-10-25 공식 상세 확인, 마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "2026-10-01 갱신, 마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Direct Seoul senior mobile-security posting across consumer, seller, rider and logistics apps. It asks for company-wide mobile standards, a repeatable review program, prioritization, evidence and cross-team influence; management may grow later but is not required initially. The posting says full-time regular with a 12-week probation period, and gives no numerical minimum experience years. These senior scope and contract terms apply only to this position."
+    "notes": "Direct Seoul senior mobile-security posting across consumer, seller, rider and logistics apps. It asks for company-wide mobile standards, a repeatable review program, prioritization, evidence and cross-team influence; management may grow later but is not required initially. The posting says full-time regular with a 12-week probation period, and gives no numerical minimum experience years. These senior scope and contract terms apply only to this position.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "pipc-privacy-impact-assessment",
     "title": "개인정보 영향평가제도 안내",
     "organization": "개인정보보호위원회",
     "url": "https://pipc.go.kr/np/default/page.do?mCode=D050020000",
-    "version": "2026-10-25 확인",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "guidance",
-    "notes": "Explains the public-agency statutory PIA scope, designated evaluation institution, division of reporting and improvement responsibility, and assessment workflow. Check current law for binding conditions."
+    "notes": "Explains the public-agency statutory PIA scope, designated evaluation institution, division of reporting and improvement responsibility, and assessment workflow. Check current law for binding conditions.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "privacy-portal-pia-professionals",
@@ -1565,49 +2287,76 @@
     "organization": "개인정보 포털",
     "url": "https://www.privacy.go.kr/front/contents/cntntsView.do?contsNo=29",
     "version": "2026-10-25 검색 확인",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "guidance",
-    "notes": "Official portal says statutory PIA is performed by certified professionals and outlines eligibility, 38-hour training, four-subject exam and certificate. Page body timed out in a text reader; search index exposed the relevant official text. Verify current conditions before applying."
+    "notes": "Official portal says statutory PIA is performed by certified professionals and outlines eligibility, 38-hour training, four-subject exam and certificate. Page body timed out in a text reader; search index exposed the relevant official text. Verify current conditions before applying.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "comhu-pia-recruitment",
     "title": "인재채용: 개인정보 영향평가",
     "organization": "컴앤휴먼",
     "url": "https://comhu.co.kr/41",
-    "version": "연중상시접수 안내, 게시일·수정일 미표기; 2026-10-25 회사 직접 페이지 확인",
-    "checkedAt": "2026-10-25",
+    "version": "연중상시접수 안내, 게시일·수정일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Company recruitment page has a separate PIA category and requires PIA professional credential; privacy consulting experience and other privacy qualifications are preferred. It labels each category 0 people and gives 10-15 overall, so current openings are not established. Employment type is not shown."
+    "notes": "Company recruitment page has a separate PIA category and requires PIA professional credential; privacy consulting experience and other privacy qualifications are preferred. It labels each category 0 people and gives 10-15 overall, so current openings are not established. Employment type is not shown.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown",
+      "detail": "충원 계획에 따른 수시 채용 안내입니다."
+    }
   },
   {
     "id": "tossbank-infrastructure-assessment-2026",
     "title": "Security Researcher (취약점진단 & 모의해킹)",
     "organization": "토스뱅크",
     "url": "https://toss.im/career/job-detail?job_id=5847765003",
-    "version": "게시·마감일 미표기; 2026-10-25 공식 상세 확인",
-    "checkedAt": "2026-10-25",
+    "version": "게시·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Direct permanent Security Researcher posting with infrastructure vulnerability assessment across servers, networks, DBMS and security solutions, remediation collaboration, and variable scope between infrastructure assessment and penetration testing. It also combines web/mobile and code review. No numerical minimum experience years are shown; scripting capability is required and named security certifications are preferred."
+    "notes": "Direct permanent Security Researcher posting with infrastructure vulnerability assessment across servers, networks, DBMS and security solutions, remediation collaboration, and variable scope between infrastructure assessment and penetration testing. It also combines web/mobile and code review. No numerical minimum experience years are shown; scripting capability is required and named security certifications are preferred.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "hyundai-autoever-cloud-security-2026",
     "title": "[Tech] 클라우드 보안성 검토 및 관리",
     "organization": "현대오토에버",
     "url": "https://career.hyundai-autoever.com/ko/o/240485",
-    "version": "2026-10-29 23:59 마감 예정, 채용 시 조기 종료 가능; 2026-10-25 상세 확인",
-    "checkedAt": "2026-10-25",
+    "version": "기존 마감일 2026-10-29",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Direct regular senior Service Security Engineer in Seoul, Gangnam, with 8+ years experience. Duties include public-cloud security policy and compliance, CNAPP operation, cloud infrastructure assessment, incident response and automation. AI work improvement and AWS/Azure/GCP operation or security experience are stated in the body; CNAPP/CSPM, CIEM/EASM/CVE work and AWS Security Specialty are preferred. Team-description education is not this position's direct duty."
+    "notes": "Direct regular senior Service Security Engineer in Seoul, Gangnam, with 8+ years experience. Duties include public-cloud security policy and compliance, CNAPP operation, cloud infrastructure assessment, incident response and automation. AI work improvement and AWS/Azure/GCP operation or security experience are stated in the body; CNAPP/CSPM, CIEM/EASM/CVE work and AWS Security Specialty are preferred. Team-description education is not this position's direct duty.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2026-12-28",
+      "detail": "채용 시 조기 마감될 수 있습니다."
+    }
   },
   {
     "id": "cytur-maritime-careers-2026",
     "title": "Recruitment: 선박 사이버 보안 엔지니어·보안 플랫폼 기획 연구원·QA 엔지니어 외",
     "organization": "CYTUR(싸이터)",
     "url": "https://cytur.net/recruitment/",
-    "version": "2026 Careers 페이지; 게시·마감일 및 고용형태 미표기, 2026-10-25 회사 직접 페이지 확인",
-    "checkedAt": "2026-10-25",
+    "version": "2026 Careers 페이지; 게시·마감일 및 고용형태 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "One company recruitment page covering nine positions, counted as one posting identifier. Ship cybersecurity engineer: 5+ years, shipboard OT/IT architecture, product application and FAT/SAT support. Security platform planning researcher: 3+ years, standards-to-product requirements and roadmap. QA engineer: 3+ years, maritime security product functional/integration/event-scenario/release testing. Maritime cybersecurity researcher header says 5+ years but body says 3+ years in OT security/vulnerability/risk assessment. Top page simultaneously says entry-to-senior and all experienced; do not infer entry eligibility. No position-specific employment type, posting date, deadline, or confirmed present opening."
+    "notes": "One company recruitment page covering nine positions, counted as one posting identifier. Ship cybersecurity engineer: 5+ years, shipboard OT/IT architecture, product application and FAT/SAT support. Security platform planning researcher: 3+ years, standards-to-product requirements and roadmap. QA engineer: 3+ years, maritime security product functional/integration/event-scenario/release testing. Maritime cybersecurity researcher header says 5+ years but body says 3+ years in OT security/vulnerability/risk assessment. Top page simultaneously says entry-to-senior and all experienced; do not infer entry eligibility. No position-specific employment type, posting date, deadline, or confirmed present opening.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "elice-privacy-engineer-2026",
@@ -1617,7 +2366,13 @@
     "version": "게시·마감일 미표기; 2026-10-25 공식 상세 확인",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Direct Privacy Engineer title. Requires 3+ years of privacy work for this position. Integrates privacy requirements into architecture, data flows and APIs with developers; combines policy, PIA, audits, automation and GRC collaboration. Programming, PIA/ISMS-P experience and listed certificates are preferred rather than universal requirements. Employment type is shown as '-', posting/deadline dates are absent. Apply button was visible, but current hiring capacity and successful submission were not verified."
+    "notes": "Direct Privacy Engineer title. Requires 3+ years of privacy work for this position. Integrates privacy requirements into architecture, data flows and APIs with developers; combines policy, PIA, audits, automation and GRC collaboration. Programming, PIA/ISMS-P experience and listed certificates are preferred rather than universal requirements. Employment type is shown as '-', posting/deadline dates are absent. Apply button was visible, but current hiring capacity and successful submission were not verified.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "unknown",
+      "detail": "채용 페이지로 이동했으나 개별 공고 내용을 확인하지 못했습니다."
+    }
   },
   {
     "id": "elice-security-grc-2026",
@@ -1627,27 +2382,43 @@
     "version": "게시·마감일 미표기, 고용형태 '-' 표시; 2026-10-25 공식 상세 확인",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Direct internal security GRC manager title. Requires 5+ years of information-security or privacy work, ISMS-P or CSAP certification acquisition/follow-up, PIA, risk assessment, internal audit and policy documentation. Covers control mapping, evidence automation, certification maintenance and public-sector security requirements. Listed certifications and cloud/AI experience are preferred. It is not a third-party certification-auditor position. Employment type, posting date and deadline are not shown."
+    "notes": "Direct internal security GRC manager title. Requires 5+ years of information-security or privacy work, ISMS-P or CSAP certification acquisition/follow-up, PIA, risk assessment, internal audit and policy documentation. Covers control mapping, evidence automation, certification maintenance and public-sector security requirements. Listed certifications and cloud/AI experience are preferred. It is not a third-party certification-auditor position. Employment type, posting date and deadline are not shown.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "unknown",
+      "detail": "채용 페이지로 이동했으나 개별 공고 내용을 확인하지 못했습니다."
+    }
   },
   {
     "id": "kakaopay-privacy-internal-control-2026",
     "title": "컴플라이언스 담당자 - 개인(신용)정보 내부통제",
     "organization": "카카오페이",
     "url": "https://careers.kakaopay.com/ko/o/239384",
-    "version": "상시 영입, 채용 완료 시 조기 마감; 게시일 미표기, 2026-10-25 공식 상세 확인",
-    "checkedAt": "2026-10-25",
+    "version": "상시 영입, 채용 완료 시 조기 마감; 게시일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Direct permanent Pangyo role in privacy and personal-credit-information internal controls, not product privacy engineering. Requires 3+ years privacy work and understanding of privacy/credit-information law; monitors access and misuse, improves policies/procedures, advises service teams and supports regulator inspections. Financial-sector control and regulator experience plus named qualifications are preferred. Apply button was visible; availability can change."
+    "notes": "Direct permanent Pangyo role in privacy and personal-credit-information internal controls, not product privacy engineering. Requires 3+ years privacy work and understanding of privacy/credit-information law; monitors access and misuse, improves policies/procedures, advises service teams and supports regulator inspections. Financial-sector control and regulator experience plus named qualifications are preferred. Apply button was visible; availability can change.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "kurly-privacy-manager-2026",
     "title": "개인정보보호 담당자",
     "organization": "컬리",
     "url": "https://kurly.career.greetinghr.com/ko/o/230124",
-    "version": "게시·마감일 미표기; 2026-10-25 회사 공식 상세 확인",
-    "checkedAt": "2026-10-25",
+    "version": "게시·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Direct regular Seoul Yeoksam privacy-manager posting with a three-month probation. Requires 6+ years privacy work, lifecycle/notice/vendor operations and understanding of applicable law and ISMS-P. Duties include processing lifecycle, marketing consent, processors, third-party transfer and cross-border transfer, and CPO organization support. Certification-audit experience, listed certificates and automation/e-commerce experience are preferred. Apply button visible; present vacancy and deadline not separately verified."
+    "notes": "Direct regular Seoul Yeoksam privacy-manager posting with a three-month probation. Requires 6+ years privacy work, lifecycle/notice/vendor operations and understanding of applicable law and ISMS-P. Duties include processing lifecycle, marketing consent, processors, third-party transfer and cross-border transfer, and CPO organization support. Certification-audit experience, listed certificates and automation/e-commerce experience are preferred. Apply button visible; present vacancy and deadline not separately verified.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "coupang-privacy-ai-legal-counsel-2026",
@@ -1657,7 +2428,12 @@
     "version": "2026-10-01 갱신; 2026-10-25 한국어 원문 확인, 모집 완료 시 조기 마감 가능",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Direct Korean in-house legal counsel posting for privacy/data/AI and ICT regulatory advice. Requires Korean lawyer qualification and at least five years after qualification for this senior position. Regular employment includes 12-week probation; location Seoul. Team description discusses security-system risk, disputes and regulator response, but the candidate's enumerated duties specifically list data and ICT legal advice. Do not infer that this counsel directly operates security systems or leads every team-described task. The English locale showed a different older threshold; Korean page is the cited version."
+    "notes": "Direct Korean in-house legal counsel posting for privacy/data/AI and ICT regulatory advice. Requires Korean lawyer qualification and at least five years after qualification for this senior position. Regular employment includes 12-week probation; location Seoul. Team description discusses security-system risk, disputes and regulator response, but the candidate's enumerated duties specifically list data and ICT legal advice. Do not infer that this counsel directly operates security systems or leads every team-described task. The English locale showed a different older threshold; Korean page is the cited version.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "kait-isms-p-auditor-recruitment-2023",
@@ -1667,7 +2443,12 @@
     "version": "2023-07-24~08-02 접수, 모집 종료; 2026-10-25 공식 원문 재확인",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "Standalone information-security certification audit field, five people, requiring ISMS-P certification auditor credential in this 2023 posting. Prior audit experience and other credentials were preferred. General contract employment with a three-month probation and suitability review within two years before possible indefinite employment; no automatic conversion guaranteed. Distinct from the same posting's consulting and network certification audit fields."
+    "notes": "Standalone information-security certification audit field, five people, requiring ISMS-P certification auditor credential in this 2023 posting. Prior audit experience and other credentials were preferred. General contract employment with a three-month probation and suitability review within two years before possible indefinite employment; no automatic conversion guaranteed. Distinct from the same posting's consulting and network certification audit fields.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "past"
+    }
   },
   {
     "id": "kait-isms-p-auditor-recruitment-2021",
@@ -1677,7 +2458,12 @@
     "version": "2021-06-18~06-26 공고, 모집 종료; 2026-10-25 PDF 원문 확인",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "One specialist contract opening in information-security certification audit team; direct ISMS-P audit duty plus ISO training-center and team support. This old position required five years in information-security/ICT work and a bachelor degree; ISMS-P auditor credential was listed as preferred, unlike the 2023 posting. One-year contract with possible one-year extension. Not evidence of current hiring."
+    "notes": "One specialist contract opening in information-security certification audit team; direct ISMS-P audit duty plus ISO training-center and team support. This old position required five years in information-security/ICT work and a bachelor degree; ISMS-P auditor credential was listed as preferred, unlike the 2023 posting. One-year contract with possible one-year extension. Not evidence of current hiring.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "kisa-isms-p-process",
@@ -1687,7 +2473,11 @@
     "version": "공식 인증 절차 웹페이지; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "guidance",
-    "notes": "Official current certification process page explains auditor team review, deficiency report, corrective-action submission, audit report to KISA, certification committee decision, and certificate issuance by the institution. It describes process rather than qualifications for every auditor job."
+    "notes": "Official current certification process page explains auditor team review, deficiency report, corrective-action submission, audit report to KISA, certification committee decision, and certificate issuance by the institution. It describes process rather than qualifications for every auditor job.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited"
+    }
   },
   {
     "id": "kisa-isms-p-portal",
@@ -1697,7 +2487,11 @@
     "version": "공식 인증제도·자격검정 포털; 2026-10-25 검색 결과 확인",
     "checkedAt": "2026-10-25",
     "kind": "guidance",
-    "notes": "Official portal provides certification scheme and auditor qualification-exam announcements. Current admission requirements must be checked against the latest specific exam notice; homepage does not itself establish universal entry requirements."
+    "notes": "Official portal provides certification scheme and auditor qualification-exam announcements. Current admission requirements must be checked against the latest specific exam notice; homepage does not itself establish universal entry requirements.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited"
+    }
   },
   {
     "id": "police-department-duties-2026",
@@ -1707,27 +2501,41 @@
     "version": "현행 조직 업무표; 2026-10-25 확인",
     "checkedAt": "2026-10-25",
     "kind": "documentation",
-    "notes": "사이버범죄수사과, 사이버테러대응과, 디지털포렌식센터의 담당업무를 구별한다. 부서 단위의 업무이지 신규 임용자 한 사람의 확정 업무나 보직을 뜻하지 않는다."
+    "notes": "사이버범죄수사과, 사이버테러대응과, 디지털포렌식센터의 담당업무를 구별한다. 부서 단위의 업무이지 신규 임용자 한 사람의 확정 업무나 보직을 뜻하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited"
+    }
   },
   {
     "id": "police-cyber-junior-recruitment-2026",
     "title": "2026년 하반기 경찰공무원(경사 이하) 경력경쟁채용시험 공고",
     "organization": "중앙경찰학교·제주경찰청",
     "url": "https://jjpolice.go.kr/jcg/notice/employment.htm?act=view&seq=84788",
-    "version": "2026-07-10 게시, 해당 원서접수 종료; 2026-10-25 공식 게시글 확인",
-    "checkedAt": "2026-10-25",
+    "version": "2026-07-10 게시, 해당 원서접수 종료",
+    "checkedAt": "2026-12-14",
     "kind": "historical-recruitment-announcement",
-    "notes": "공식 게시글이 중앙경찰학교 공고 제2026-12호의 HWP 첨부파일을 제공한다. 첨부파일 직접 주소는 https://jjpolice.go.kr/jcg/notice/employment.htm?act=download&no=1&seq=84788 이다. 게시글과 파일명은 확인했지만 이 조사 환경의 문서 도구는 HWP 본문을 열지 못했다. 구체적 업무·자격의 인용은 경찰청장 발행 2026년 연간 직무기술서 공개 사본과 구분한다."
+    "notes": "공식 게시글이 중앙경찰학교 공고 제2026-12호의 HWP 첨부파일을 제공한다. 첨부파일 직접 주소는 https://jjpolice.go.kr/jcg/notice/employment.htm?act=download&no=1&seq=84788 이다. 게시글과 파일명은 확인했지만 이 조사 환경의 문서 도구는 HWP 본문을 열지 못했다. 구체적 업무·자격의 인용은 경찰청장 발행 2026년 연간 직무기술서 공개 사본과 구분한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "police-cyber-senior-recruitment-2026",
     "title": "2026년 하반기 경위 이상 경력경쟁채용시험 공고",
     "organization": "경찰대학",
     "url": "https://www.police.ac.kr/police/police/master/368/168689/boardView.do",
-    "version": "2026-07-10 게시, 해당 원서접수 종료; 2026-10-25 공식 게시글 확인",
-    "checkedAt": "2026-10-25",
+    "version": "2026-07-10 게시, 해당 원서접수 종료",
+    "checkedAt": "2026-12-14",
     "kind": "historical-recruitment-announcement",
-    "notes": "공식 게시글에 경위 이상 경찰공무원 경력채용 공고 HWP와 사이버수사 분야 서류제출 안내 HWP가 있다. 사이트의 첨부 링크는 동적 다운로드여서 안정적인 직접 파일 URL을 확보하지 못했다. 현재 지원 가능 공고가 아니며 상세 자격은 최종 해당 분야 공고로 재확인해야 한다."
+    "notes": "공식 게시글에 경위 이상 경찰공무원 경력채용 공고 HWP와 사이버수사 분야 서류제출 안내 HWP가 있다. 사이트의 첨부 링크는 동적 다운로드여서 안정적인 직접 파일 URL을 확보하지 못했다. 현재 지원 가능 공고가 아니며 상세 자격은 최종 해당 분야 공고로 재확인해야 한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "police-annual-hiring-plan-2026-mirror",
@@ -1737,67 +2545,102 @@
     "version": "2026-01-09 경찰청장 발행; 2026-10-25 공개 사본 PDF 39쪽 확인",
     "checkedAt": "2026-10-25",
     "kind": "historical-recruitment-announcement",
-    "notes": "경찰청장 명의 원문을 사설 교육 사이트가 PDF로 공개한 사본이다. PDF 15~16쪽의 사이버수사 경위·경장 직무기술서에서 업무, 임용예정 계급·인원, 경장 대체 자격 경로 및 경위 자격을 확인했다. PDF 6쪽은 경채가 매년 정기 선발이 아니며 일정·요건·평가 내용이 변경될 수 있다고 명시한다. 최종 세부 공고 및 현재 모집 확인은 공식 경찰 채용 게시글을 우선한다."
+    "notes": "경찰청장 명의 원문을 사설 교육 사이트가 PDF로 공개한 사본이다. PDF 15~16쪽의 사이버수사 경위·경장 직무기술서에서 업무, 임용예정 계급·인원, 경장 대체 자격 경로 및 경위 자격을 확인했다. PDF 6쪽은 경채가 매년 정기 선발이 아니며 일정·요건·평가 내용이 변경될 수 있다고 명시한다. 최종 세부 공고 및 현재 모집 확인은 공식 경찰 채용 게시글을 우선한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "etri-cybersecurity-research-fields-2027",
     "title": "2027년 1차 정규직 및 실무직 공개채용 모집분야: 지능형 사이버보안 핵심기술 연구",
     "organization": "한국전자통신연구원(ETRI)",
     "url": "https://etri.re.kr/preview/1788324798224/index.html",
-    "version": "A2027-06 분야표; 2026-10-25 원문 확인",
-    "checkedAt": "2026-10-25",
+    "version": "A2027-06 분야표",
+    "checkedAt": "2026-12-14",
     "kind": "historical-recruitment-announcement",
-    "notes": "A2027-06은 대전 본원 정규 연구직 3명 예정 분야다. 보안 전용 AI 모델, 시스템 취약점 대응, AI 에이전트 보안 등을 연구 과업으로 명시하고 관련 전공을 적는다. 이는 해당 모집 분야의 업무·인원이며 전체 보안 R&D 채용 규모나 기술 필수 목록이 아니다."
+    "notes": "A2027-06은 대전 본원 정규 연구직 3명 예정 분야다. 보안 전용 AI 모델, 시스템 취약점 대응, AI 에이전트 보안 등을 연구 과업으로 명시하고 관련 전공을 적는다. 이는 해당 모집 분야의 업무·인원이며 전체 보안 R&D 채용 규모나 기술 필수 목록이 아니다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "etri-research-recruitment-2027",
     "title": "2027년 1차 정규직 및 실무직 공개채용 공고",
     "organization": "한국전자통신연구원(ETRI)",
     "url": "https://etri.re.kr/preview/1788324918552/index.html",
-    "version": "2026-09-02 14:00~09-17 16:00 접수 종료; 2026-10-25 원문 확인",
-    "checkedAt": "2026-10-25",
+    "version": "2026-09-02 14:00~09-17 16:00 접수 종료",
+    "checkedAt": "2026-12-14",
     "kind": "historical-recruitment-announcement",
-    "notes": "연구직 공통 자격은 석사 이상(공고의 학위예정자 조건 포함)과 최근 5년 내 인정 논문 주저자·교신저자 또는 등록 국제특허 1건 등으로 제시된다. 지원·성과 요건은 2027년 1차 ETRI 해당 공고의 조건이며 모든 사이버보안 연구직의 공통 필수 조건이 아니다."
+    "notes": "연구직 공통 자격은 석사 이상(공고의 학위예정자 조건 포함)과 최근 5년 내 인정 논문 주저자·교신저자 또는 등록 국제특허 1건 등으로 제시된다. 지원·성과 요건은 2027년 1차 ETRI 해당 공고의 조건이며 모든 사이버보안 연구직의 공통 필수 조건이 아니다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "kisdi-cyber-policy-research-2026",
     "title": "정규직 직원(연구책임자) 채용 재공고: AI·정보보호·사이버보안 정책 및 법·제도 연구",
     "organization": "정보통신정책연구원(KISDI)·JOB-ALIO",
     "url": "https://job.alio.go.kr/recruitview.do?idx=305951",
-    "version": "2026-10-13~10-28 접수; 2026-10-25 정부 공공기관 채용정보 원문 확인",
-    "checkedAt": "2026-10-25",
+    "version": "2026-10-13~10-28 접수",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "충북 정규 연구책임자 1명 공고. AI·정보보호·사이버보안 관련 정책과 법·제도 연구를 담당하며 법학·정책학·경영학 등 관련 전공 박사를 요구한다. 논문과 연구 적합성, 면접, 세미나 심사가 전형에 포함된다. 한 연구원 한 자리의 요건이며 기업 내부 보안정책 운영 채용과 구분한다."
+    "notes": "충북 정규 연구책임자 1명 공고. AI·정보보호·사이버보안 관련 정책과 법·제도 연구를 담당하며 법학·정책학·경영학 등 관련 전공 박사를 요구한다. 논문과 연구 적합성, 면접, 세미나 심사가 전형에 포함된다. 한 연구원 한 자리의 요건이며 기업 내부 보안정책 운영 채용과 구분한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "fsec-security-training-hiring-2025",
     "title": "금융보안원, 2026년도 상반기 신입직원 채용 실시",
     "organization": "금융보안원",
     "url": "https://www.fsec.or.kr/bbs/detail?bbsNo=11773&menuNo=69",
-    "version": "2025-09-03 게시, 09-04~09-17 접수 종료; 2026-10-25 공식 본문 확인",
-    "checkedAt": "2026-10-25",
+    "version": "2025-09-03 게시, 09-04~09-17 접수 종료",
+    "checkedAt": "2026-12-14",
     "kind": "historical-recruitment-announcement",
-    "notes": "전략기획 신입 모집 분야의 수행업무에 금융보안 교육과정 개발·운영이 명시된다. 경영기획·총무·회계·자금·예산도 같은 모집 분야에 있으므로 독립 교육 전담 직함이나 배정 보장으로 해석하지 않는다. 모집표의 0명은 분야별 정확한 인원을 뜻하지 않는다."
+    "notes": "전략기획 신입 모집 분야의 수행업무에 금융보안 교육과정 개발·운영이 명시된다. 경영기획·총무·회계·자금·예산도 같은 모집 분야에 있으므로 독립 교육 전담 직함이나 배정 보장으로 해석하지 않는다. 모집표의 0명은 분야별 정확한 인원을 뜻하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "fsec-recruitment-notice-2025",
     "title": "금융보안원 2026년도 상반기 신입직원 채용 공고",
     "organization": "금융보안원",
     "url": "https://www.fsec.or.kr/bbs/detail?bbsNo=11772&menuNo=258",
-    "version": "2025-09-03 게시, 09-04~09-17 접수 종료; 2026-10-25 공식 게시글 확인",
-    "checkedAt": "2026-10-25",
+    "version": "2025-09-03 게시, 09-04~09-17 접수 종료",
+    "checkedAt": "2026-12-14",
     "kind": "historical-recruitment-announcement",
-    "notes": "공식 게시글은 2026년도 상반기 신입 채용 공고 PDF·HWP 첨부와 접수기간을 제공한다. 교육과정 개발·운영의 세부 근거는 같은 기관의 공식 보도자료를 함께 확인해야 한다. 이 공고는 현재 접수 가능한 자리가 아니다."
+    "notes": "공식 게시글은 2026년도 상반기 신입 채용 공고 PDF·HWP 첨부와 접수기간을 제공한다. 교육과정 개발·운영의 세부 근거는 같은 기관의 공식 보도자료를 함께 확인해야 한다. 이 공고는 현재 접수 가능한 자리가 아니다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
   },
   {
     "id": "coupang-financial-cpo-2026",
     "title": "[Coupang Financial] Director, Chief Privacy Officer",
     "organization": "쿠팡파이낸셜",
     "url": "https://www.coupang.jobs/kr/jobs/8184200/coupang-financial-director-chief-privacy-officer/",
-    "version": "2026-10-09 업데이트; 2026-10-25 공식 본문 확인, 마감일 미표시",
-    "checkedAt": "2026-10-25",
+    "version": "2026-10-09 업데이트, 마감일 미표시",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "서울 Director 직책으로 CPO·신용정보관리·보호인과 Privacy 조직 총괄을 함께 적는다. 이 공고의 필수 조건은 관련 경력 15년 이상 및 법정 CPO 자격 충족이다. 정규직과 기본 12주 수습을 명시하지만 수습기간 변경 가능성을 안내한다. 모집 완료 시 조기 마감될 수 있어 현재 충원 여부를 지원 전에 확인해야 한다."
+    "notes": "서울 Director 직책으로 CPO·신용정보관리·보호인과 Privacy 조직 총괄을 함께 적는다. 이 공고의 필수 조건은 관련 경력 15년 이상 및 법정 CPO 자격 충족이다. 정규직과 기본 12주 수습을 명시하지만 수습기간 변경 가능성을 안내한다. 모집 완료 시 조기 마감될 수 있어 현재 충원 여부를 지원 전에 확인해야 한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "coupang-data-security-engineering-2026",
@@ -1807,7 +2650,12 @@
     "version": "2026-10-23 업데이트; 2026-10-25 공식 본문 확인, 마감일 미표시",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "서울 Director 직책이며 데이터 발견·분류, 유출 방지, 암호화·키 관리 등 데이터 통제의 설계·운영과 팀 리드를 맡는다. 이 공고는 보안 경력 10–15년 이상, 보안 엔지니어링 팀 관리 5년 이상, 관련 학사를 필수로 적는다. 고용형태는 본문에서 확인되지 않았고 이 고위직 요건을 모든 데이터 보안 실무직에 적용할 수 없다."
+    "notes": "서울 Director 직책이며 데이터 발견·분류, 유출 방지, 암호화·키 관리 등 데이터 통제의 설계·운영과 팀 리드를 맡는다. 이 공고는 보안 경력 10–15년 이상, 보안 엔지니어링 팀 관리 5년 이상, 관련 학사를 필수로 적는다. 고용형태는 본문에서 확인되지 않았고 이 고위직 요건을 모든 데이터 보안 실무직에 적용할 수 없다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "privacy-act-cpo-article31-2026",
@@ -1817,7 +2665,11 @@
     "version": "2026-09-11 시행 법률 제21445호 제31조",
     "checkedAt": "2026-10-25",
     "kind": "legislation",
-    "notes": "개인정보 보호책임자의 지정·업무·독립성 및 일부 개인정보처리자에 적용되는 이사회 의결·신고를 정한다. 구체 자격과 적용 대상은 시행령 제32조 및 별표와 함께 확인해야 하며 개별 채용공고의 경력 연수와 혼동하지 않는다."
+    "notes": "개인정보 보호책임자의 지정·업무·독립성 및 일부 개인정보처리자에 적용되는 이사회 의결·신고를 정한다. 구체 자격과 적용 대상은 시행령 제32조 및 별표와 함께 확인해야 하며 개별 채용공고의 경력 연수와 혼동하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "privacy-decree-cpo-article32-2026",
@@ -1827,7 +2679,11 @@
     "version": "2026-09-11 시행 대통령령 제36671호 제32조",
     "checkedAt": "2026-10-25",
     "kind": "legislation",
-    "notes": "기관 유형별 지정 기준, 별표 1 자격 적용 대상, 일정 규모 이상 개인정보처리자의 지정·변경 신고 및 독립성 보장 사항을 정한다. 2026-09-10 개정된 현행 조문을 기준으로 하며 과거 보도자료의 규모 기준을 현행 요건으로 쓰지 않는다."
+    "notes": "기관 유형별 지정 기준, 별표 1 자격 적용 대상, 일정 규모 이상 개인정보처리자의 지정·변경 신고 및 독립성 보장 사항을 정한다. 2026-09-10 개정된 현행 조문을 기준으로 하며 과거 보도자료의 규모 기준을 현행 요건으로 쓰지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-data-loss-prevention",
@@ -1837,7 +2693,11 @@
     "version": "2026-10-25 용어 페이지 확인",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "사용·전송·저장 중인 데이터의 비인가 사용과 전송 위험을 식별·감시·보호하는 데이터 유출 방지 능력을 정의한다. 직무 전체의 필수 제품이나 채용 자격을 규정하는 자료는 아니다."
+    "notes": "사용·전송·저장 중인 데이터의 비인가 사용과 전송 위험을 식별·감시·보호하는 데이터 유출 방지 능력을 정의한다. 직무 전체의 필수 제품이나 채용 자격을 규정하는 자료는 아니다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-key-management-guidelines",
@@ -1847,7 +2707,11 @@
     "version": "SP 800-57 계열 안내",
     "checkedAt": "2026-10-25",
     "kind": "domain-guidance",
-    "notes": "암호키 관리의 수명주기와 조직 정책 범위를 설명하는 공식 안내다. 특정 채용 자격이나 기술 구현법의 근거로 사용하지 않는다."
+    "notes": "암호키 관리의 수명주기와 조직 정책 범위를 설명하는 공식 안내다. 특정 채용 자격이나 기술 구현법의 근거로 사용하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-sp-800-82r3",
@@ -1857,7 +2721,11 @@
     "version": "SP 800-82 Rev. 3 (2023); Rev. 4 초안 별도",
     "checkedAt": "2026-10-25",
     "kind": "domain-guidance",
-    "notes": "OT의 물리 공정 연계, 성능·가용성·안전 제약을 설명하는 범위 근거다. 문서의 보호 방법을 직무별 필수 자격으로 일반화하지 않는다."
+    "notes": "OT의 물리 공정 연계, 성능·가용성·안전 제약을 설명하는 범위 근거다. 문서의 보호 방법을 직무별 필수 자격으로 일반화하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-iot-8259-series",
@@ -1867,7 +2735,11 @@
     "version": "IR 8259 Rev. 1 및 관련 시리즈",
     "checkedAt": "2026-10-25",
     "kind": "domain-guidance",
-    "notes": "연결 기기 제조사의 설계·개발·시험·판매·지원 전주기 책임을 설명한다. 모든 IoT 보안 직무의 공통 채용 조건을 뜻하지 않는다."
+    "notes": "연결 기기 제조사의 설계·개발·시험·판매·지원 전주기 책임을 설명한다. 모든 IoT 보안 직무의 공통 채용 조건을 뜻하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "unece-un-r155",
@@ -1877,7 +2749,11 @@
     "version": "공식 규정 페이지",
     "checkedAt": "2026-10-25",
     "kind": "domain-guidance",
-    "notes": "차량형식과 제조사 사이버보안 관리체계의 범위를 보여 주는 국제 규정이다. 국가별 적용과 개별 지원 자격은 별도 확인한다."
+    "notes": "차량형식과 제조사 사이버보안 관리체계의 범위를 보여 주는 국제 규정이다. 국가별 적용과 개별 지원 자격은 별도 확인한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited"
+    }
   },
   {
     "id": "pipc-fixed-video-guidance-2024",
@@ -1885,9 +2761,13 @@
     "organization": "개인정보보호위원회·개인정보 포털",
     "url": "https://www.privacy.go.kr/front/bbs/bbsView.do?bbsNo=BBSMSTR_000000000049&bbscttNo=20779",
     "version": "2024-12 안내서",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "domain-guidance",
-    "notes": "고정형 CCTV 운영과 개인영상정보 보호를 담당자 관점에서 설명한다. 일반 물리 경비 전체의 직무 범위를 뜻하지 않는다."
+    "notes": "고정형 CCTV 운영과 개인영상정보 보호를 담당자 관점에서 설명한다. 일반 물리 경비 전체의 직무 범위를 뜻하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-endpoint-glossary",
@@ -1896,7 +2776,11 @@
     "url": "https://csrc.nist.gov/glossary/term/endpoint",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "엔드포인트는 직원 PC로만 제한되지 않고 네트워크에 연결된 기기·시스템을 포함할 수 있다. 직무별 담당 범위는 별도로 확인한다."
+    "notes": "엔드포인트는 직원 PC로만 제한되지 않고 네트워크에 연결된 기기·시스템을 포함할 수 있다. 직무별 담당 범위는 별도로 확인한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-sp-800-145",
@@ -1906,7 +2790,11 @@
     "version": "SP 800-145",
     "checkedAt": "2026-10-25",
     "kind": "domain-guidance",
-    "notes": "공용·사설·혼합 클라우드의 정의와 사설 클라우드의 내부 운영 가능성을 설명한다. 특정 직무의 자격 조건을 정의하지 않는다."
+    "notes": "공용·사설·혼합 클라우드의 정의와 사설 클라우드의 내부 운영 가능성을 설명한다. 특정 직무의 자격 조건을 정의하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-ai-rmf-core",
@@ -1916,7 +2804,11 @@
     "version": "AI RMF 1.0 (2023); 개정판 준비 중",
     "checkedAt": "2026-10-25",
     "kind": "domain-guidance",
-    "notes": "AI 시스템 수명주기의 위험관리와 보안·복원력 평가·문서화를 설명한다. 자발적 프레임워크로, 채용 직무나 필수 자격을 정하지 않는다."
+    "notes": "AI 시스템 수명주기의 위험관리와 보안·복원력 평가·문서화를 설명한다. 자발적 프레임워크로, 채용 직무나 필수 자격을 정하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-hardware-security-program",
@@ -1925,7 +2817,11 @@
     "url": "https://csrc.nist.gov/Projects/hardware-security",
     "checkedAt": "2026-10-25",
     "kind": "domain-guidance",
-    "notes": "반도체 칩 설계·제조·시험·공급망의 보안 과제를 별도 하드웨어 보안 주제로 설명한다. 특정 한국 직무나 채용 수요의 근거가 아니다."
+    "notes": "반도체 칩 설계·제조·시험·공급망의 보안 과제를 별도 하드웨어 보안 주제로 설명한다. 특정 한국 직무나 채용 수요의 근거가 아니다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "mfds-medical-device-cybersecurity-2025",
@@ -1935,7 +2831,11 @@
     "version": "2025-01-10 민원인 안내서",
     "checkedAt": "2026-10-25",
     "kind": "domain-guidance",
-    "notes": "의료기기 사이버보안의 허가·심사 맥락을 확인하는 공식 안내다. 제조사·의료기관별 고용 조건이나 모든 IoT 제품의 공통 인증 조건으로 일반화하지 않는다."
+    "notes": "의료기기 사이버보안의 허가·심사 맥락을 확인하는 공식 안내다. 제조사·의료기관별 고용 조건이나 모든 IoT 제품의 공통 인증 조건으로 일반화하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited"
+    }
   },
   {
     "id": "megazone-junior-grc-consultant-2026",
@@ -1943,9 +2843,14 @@
     "organization": "메가존클라우드",
     "url": "https://career.megazone.com/job_posting/5wGL27yS",
     "version": "게시일 미표기, 채용 시 마감 표시",
-    "checkedAt": "2026-10-25",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "공식 공고 제목은 주니어 GRC Consultant이지만 주 업무는 인프라·클라우드 관리 콘솔·웹·모바일 기술 취약점 진단과 보고다. 상단은 경력 5년 이하·정규직, 본문은 신입~5년 및 정규직 전환 평가를 위한 3개월 계약을 적는다. 사내 GRC 운영이나 무조건적 신입 입문·정규직 보장으로 일반화하지 않는다."
+    "notes": "공식 공고 제목은 주니어 GRC Consultant이지만 주 업무는 인프라·클라우드 관리 콘솔·웹·모바일 기술 취약점 진단과 보고다. 상단은 경력 5년 이하·정규직, 본문은 신입~5년 및 정규직 전환 평가를 위한 3개월 계약을 적는다. 사내 GRC 운영이나 무조건적 신입 입문·정규직 보장으로 일반화하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "agile-defense-insider-threat-2026",
@@ -1955,7 +2860,13 @@
     "version": "게시일 미표기, 2026-10-25 열람",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "미국 연방 계약직 업무의 직접 직무 사례다. 미국 시민권과 약 6년 경력을 요구한다. 제목의 현행 Top Secret 인가 요구와 본문의 인가 취득·유지 가능성 표현, 상단 Hybrid와 본문 Onsite 근무 표기가 각각 다르다. 국내 채용·신입 진입 조건으로 일반화하지 않는다."
+    "notes": "미국 연방 계약직 업무의 직접 직무 사례다. 미국 시민권과 약 6년 경력을 요구한다. 제목의 현행 Top Secret 인가 요구와 본문의 인가 취득·유지 가능성 표현, 상단 Hybrid와 본문 Onsite 근무 표기가 각각 다르다. 국내 채용·신입 진입 조건으로 일반화하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "changed",
+      "recruitment": "unknown",
+      "detail": "현재 원문 제목은 IT Application Support Specialist로 변경됐습니다."
+    }
   },
   {
     "id": "sourceai-security-program-manager-2026",
@@ -1965,7 +2876,13 @@
     "version": "게시일 미표기, 2026-10-25 열람",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "리투아니아의 직접 직무 사례다. 보안 프로젝트 관리와 인식 캠페인·위험관리·협력사 조정을 결합한다. 관련 경험과 영어·리투아니아어 능력을 요구하며 필수 연수는 표시되지 않았다. 국내 채용 근거로 세지 않는다."
+    "notes": "리투아니아의 직접 직무 사례다. 보안 프로젝트 관리와 인식 캠페인·위험관리·협력사 조정을 결합한다. 관련 경험과 영어·리투아니아어 능력을 요구하며 필수 연수는 표시되지 않았다. 국내 채용 근거로 세지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "limited",
+      "recruitment": "unknown",
+      "detail": "과거 본문은 확인했으나 현재 상세 주소는 열리지 않습니다."
+    }
   },
   {
     "id": "ppfa-cyber-awareness-2026",
@@ -1975,17 +2892,27 @@
     "version": "게시일 미표기, 2026-10-25 열람",
     "checkedAt": "2026-10-25",
     "kind": "job-posting",
-    "notes": "미국 뉴욕의 보안 인식·기술 도입·책임 있는 AI 교육이 결합된 직접 채용 사례다. 관련 경력 3~5년을 요구한다. 국내 교육 전담직 또는 신입 채용 근거로 일반화하지 않는다."
+    "notes": "미국 뉴욕의 보안 인식·기술 도입·책임 있는 AI 교육이 결합된 직접 채용 사례다. 관련 경력 3~5년을 요구한다. 국내 교육 전담직 또는 신입 채용 근거로 일반화하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "unavailable",
+      "recruitment": "unknown"
+    }
   },
   {
     "id": "tossbank-it-governance-bcp-2026",
     "title": "IT Governance Manager (BCP)",
     "organization": "토스뱅크",
     "url": "https://toss.im/career/job-detail?job_id=7531919003",
-    "version": "게시·마감일 미표기, 2026-10-25 본문 확인",
-    "checkedAt": "2026-10-25",
+    "version": "게시·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "IT 거버넌스 팀의 BCP 수립·운영, ISO 22301 인증 대응, IT 재해복구 훈련과 제3자 위험·위탁 관리가 결합된 정규직 공고다. 비상대응훈련·비상대책위원회 운영과 ISO 22301 심사 대응 경험은 필수, IT 재해복구 훈련 주도는 우대다. 순수 사이버보안 전담직이나 신입 자리로 일반화하지 않는다."
+    "notes": "IT 거버넌스 팀의 BCP 수립·운영, ISO 22301 인증 대응, IT 재해복구 훈련과 제3자 위험·위탁 관리가 결합된 정규직 공고다. 비상대응훈련이나 비상대책위원회 운영은 필수이며 ISO 22301 심사 대응과 IT 재해복구 훈련 주도 경험은 우대한다. 순수 사이버보안 전담직이나 신입 자리로 일반화하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
   },
   {
     "id": "nist-csrc-bcp",
@@ -1994,7 +2921,11 @@
     "url": "https://csrc.nist.gov/glossary/term/business_continuity_plan",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "중대한 중단 중과 그 이후 핵심 업무를 지속하기 위한 절차 문서의 정의다. 특정 보안 직무나 국내 법적 의무를 정하지 않는다."
+    "notes": "중대한 중단 중과 그 이후 핵심 업무를 지속하기 위한 절차 문서의 정의다. 특정 보안 직무나 국내 법적 의무를 정하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "nist-csrc-drp",
@@ -2003,7 +2934,11 @@
     "url": "https://csrc.nist.gov/glossary/term/disaster_recovery_plan",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "중대한 장애나 시설 손상에 뒤따르는 정보시스템 복구 계획의 정의를 확인하는 자료다. 업무연속성 전체와 동일시하지 않는다."
+    "notes": "중대한 장애나 시설 손상에 뒤따르는 정보시스템 복구 계획의 정의를 확인하는 자료다. 업무연속성 전체와 동일시하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "first-psirt-framework",
@@ -2013,7 +2948,11 @@
     "version": "1.1",
     "checkedAt": "2026-10-25",
     "kind": "domain-guidance",
-    "notes": "PSIRT의 제품·서비스 취약점 처리와 조직 내부 인프라의 사고 대응을 맡는 CSIRT의 초점 차이를 설명한다. 국내 독립 채용 규모나 필수 자격의 근거는 아니다."
+    "notes": "PSIRT의 제품·서비스 취약점 처리와 조직 내부 인프라의 사고 대응을 맡는 CSIRT의 초점 차이를 설명한다. 국내 독립 채용 규모나 필수 자격의 근거는 아니다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
   },
   {
     "id": "ntia-sbom-minimum-elements-2021",
@@ -2023,6 +2962,101 @@
     "version": "2021-07-12",
     "checkedAt": "2026-10-25",
     "kind": "glossary",
-    "notes": "SBOM을 소프트웨어를 구성하는 여러 구성요소와 공급 관계를 기록한 자료로 정의한다. 목록이 존재한다는 사실만으로 제품 안전성이나 특정 채용 자격을 보장하지 않는다."
+    "notes": "SBOM을 소프트웨어를 구성하는 여러 구성요소와 공급 관계를 기록한 자료로 정의한다. 목록이 존재한다는 사실만으로 제품 안전성이나 특정 채용 자격을 보장하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "sk-ax-ai-security-2026",
+    "title": "AI Security 전문가 영입",
+    "organization": "SK inc.(AX)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262672",
+    "version": "2026-12-10~2027-01-28 접수 일정",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "AI 서비스의 보안 요건과 관리체계 수립을 맡는 경력직이다. 정보보안 또는 AI 관련 경력 5년 이상이 필요하며 두 분야 경력을 모두 요구하지 않는다. 조기 마감이나 연장이 가능하다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2027-01-28"
+    }
+  },
+  {
+    "id": "sk-ecoplant-security-2026",
+    "title": "사내 정보보호 담당자 (물리보안 및 IT보안)",
+    "organization": "SK에코플랜트",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262648",
+    "version": "2026-12-04~2026-12-20 접수 일정",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "물리보안 기획·운영 70%, IT 보안 30%로 명시한 경력직이다. 구성원 교육과 보안점검은 IT 보안 업무의 일부다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2026-12-20"
+    }
+  },
+  {
+    "id": "itscc-evaluation-roles",
+    "title": "정보보호제품 평가·인증제도의 역할과 임무",
+    "organization": "IT보안인증사무국",
+    "url": "https://www.itscc.kr/svc/svc/openPageB.do",
+    "version": "국내 CC 평가·인증제도 안내",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "평가기관의 제출물 검토·제품 평가와 인증기관의 결과 승인·인증서 발급이 구분된다. 채용 요건을 제시한 자료는 아니다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "tailscale-technical-writer",
+    "title": "Technical Writer",
+    "organization": "Tailscale",
+    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4763215005",
+    "version": "미국 원격 근무 · 모집 마감일 미표기",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "제품 문서 작성과 검증, 사용자 피드백 반영, 전문가 검토 조율이 업무에 포함된다. 기술 문서 작성·편집 경험 5년 이상은 이 회사의 미국 채용 조건이다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
+  },
+  {
+    "id": "atbay-soc-manager",
+    "title": "SOC Manager, MDR",
+    "organization": "At-Bay",
+    "url": "https://job-boards.greenhouse.io/atbay/jobs/8216751003",
+    "version": "미국 채용 사례 · 모집 마감일 미표기",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "교대조 간 인계, 중요 사건에 대한 판단, 고객 소통과 팀 리더 코칭을 결합한 역할이다. 원격 근무 표기와 별도 근무지 주소가 함께 기재돼 있다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
+  },
+  {
+    "id": "canonical-ubuntu-security-engineer",
+    "title": "Ubuntu Security Engineer",
+    "organization": "Canonical",
+    "url": "https://canonical.com/careers/2925180",
+    "version": "글로벌 원격 근무 · 모집 마감일 미표기",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "배포판 보안팀이 커뮤니티와 원 개발자와 협력해 우선순위를 정하고 조치를 조율하는 사례다. 지원 범위는 졸업생부터 시니어까지이며 해외 출장이 필요하다. 국내 전담 채용의 근거가 아니다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
   }
 ]

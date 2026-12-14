@@ -139,10 +139,10 @@ html[data-theme="dark"] .wiki-home-index-head { background: var(--surface-soft);
 .wiki-home-folder-symbol svg:last-child, .wiki-folder-icon svg { fill: #dfb083; stroke: #9d613d; }
 .wiki-home-folder-label { align-items: baseline; gap: 6px 17px; }
 .wiki-home-folder-label strong, .wiki-folder-name { color: var(--text); font-size: 19px; font-weight: 740; letter-spacing: -.035em; }
-.wiki-home-folder-label small, .wiki-folder-description { color: var(--muted); font-size: 12px; }
+.wiki-home-folder-label small, .wiki-folder-description { color: var(--muted); font-size: 14px; }
 .wiki-home-folder-count, .wiki-folder-count { padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 11px; }
 .wiki-home-folder-contents { padding: 3px 23px 20px 62px; background: var(--surface); }
-.wiki-home-folder-help { margin: 7px 0 13px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.wiki-home-folder-help { margin: 7px 0 13px; color: var(--muted); font-size: 14px; line-height: 1.7; }
 .wiki-home-subfolder { overflow: hidden; margin: 7px 0; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
 .wiki-home-subfolder-summary { min-height: 48px; padding: 9px 15px; background: var(--surface-soft); color: var(--text); font-size: 13px; }
 .wiki-home-subfolder-summary svg:nth-child(2) { fill: #dfb083; color: #9d613d; }
@@ -152,18 +152,19 @@ html[data-theme="dark"] .wiki-home-index-head { background: var(--surface-soft);
 .wiki-home-folder-footer:hover { text-decoration: underline; }
 .wiki-home-file, .wiki-file, .wiki-plain-row { min-height: 51px; padding: 10px 13px; border-top: 1px solid var(--line); color: var(--text); }
 .wiki-home-file:hover, .wiki-file:hover, .wiki-plain-row:hover { background: var(--surface-soft); }
-.wiki-home-file-name { color: var(--text); font-size: 13px; }
+.wiki-home-file-name { color: var(--text); font-size: 15px; }
 .wiki-home-file-name svg, .wiki-file-icon { color: var(--accent); }
-.wiki-home-file-description { color: var(--muted); font-size: 12px; }
+.wiki-home-file-description { color: var(--muted); font-size: 14px; }
 .wiki-home-file-type, .wiki-file-meta { color: var(--muted); font-size: 10px; }
 .wiki-folder-list { margin-top: 26px; }
 .wiki-folder-summary { min-height: 72px; }
 .wiki-file-list { padding: 2px 22px 18px 42px; }
-.wiki-file-title { color: var(--text); font-size: 14px; }
-.wiki-file-subtitle, .wiki-file-description, .wiki-file-context { color: var(--muted); font-size: 12px; }
+.wiki-file-title { color: var(--text); font-size: 16px; }
+.wiki-file-subtitle, .wiki-file-description, .wiki-file-context { color: var(--muted); font-size: 14px; }
 .wiki-toolbar { margin: 21px 0; padding: 12px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-soft); }
 .wiki-search, .wiki-filter { min-height: 39px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); }
-.wiki-search input, .wiki-filter select { color: var(--text); font-size: 12px; }
+.wiki-search input, .wiki-filter select { color: var(--text); font-size: 14px; min-width: 0; }
+.wiki-search, .wiki-filter { max-width: 100%; font-size: 14px; }
 .wiki-search:focus-within, .search-modal-top:focus-within { outline-color: var(--accent); }
 .wiki-section-heading { margin-top: 37px; padding-bottom: 11px; border-bottom: 1px solid var(--line); }
 .wiki-section-heading h2 { font-size: 21px; }
@@ -180,11 +181,27 @@ html[data-theme="dark"] .wiki-home-index-head { background: var(--surface-soft);
 .document-header h1 { margin: 10px 0 3px; font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-size: clamp(36px, 3.5vw, 53px); font-weight: 760; line-height: 1.19; letter-spacing: -.055em; }
 .document-english { color: var(--muted); font-family: Georgia, serif; font-size: 14px; font-style: italic; }
 .document-summary { margin-top: 18px; color: var(--text); font-size: 16px; line-height: 1.85; }
-.document-meta { gap: 8px 18px; margin-top: 17px; color: var(--muted); font-size: 11px; }
+.document-meta { gap: 8px 18px; margin-top: 17px; color: var(--muted); font-size: 13px; }
 .document-meta a, .document-career-paths a { color: var(--blue-ink); }
 .document-career-paths { gap: 7px 12px; padding: 16px 0 0; }
 .document-career-paths span { color: var(--text); }
-.editorial-note { margin: 20px 0 25px; padding: 12px 15px; font-size: 12px; line-height: 1.75; }
+.editorial-note, html[data-theme="dark"] .editorial-note { margin: 20px 0 25px; padding: 12px 15px; font-size: 14px; line-height: 1.75; color: var(--text); border-color: var(--line); border-left-color: var(--accent); background: var(--surface-soft); }
+.editorial-note svg { color: var(--blue-ink); flex: none; }
+.role-overview, .application-guide { overflow-wrap: anywhere; word-break: keep-all; }
+.role-overview { padding: 18px 0 20px; border-bottom: 1px solid var(--line); }
+.role-overview-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; }
+.role-overview h2 { font-size: 18px; font-weight: 750; letter-spacing: -.04em; }
+.role-overview a { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; color: var(--blue-ink); font-size: 14px; font-weight: 650; }
+.role-overview a:hover, .application-guide a { text-decoration: underline; text-underline-offset: 3px; }
+.role-overview dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; margin: 13px 0 0; }
+.role-overview dt, .application-guide dt { color: var(--blue-ink); font-size: 14px; font-weight: 700; }
+.role-overview dt { display: flex; align-items: center; gap: 7px; }
+.role-overview dd, .application-guide dd { margin: 3px 0 0; font-size: 15px; color: var(--text); line-height: 1.7; }
+.application-guide { margin-top: 44px; padding: clamp(16px, 3vw, 28px); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.application-guide h2 { font-size: 22px; letter-spacing: -.04em; font-weight: 750; }
+.application-guide p { margin: 5px 0 0; color: var(--muted); font-size: 14px; }
+.application-guide dl { margin: 0; }
+.application-guide dl div { display: grid; grid-template-columns: 145px 1fr; align-items: baseline; gap: 4px 18px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
 .article-prose { max-width: 78ch; color: var(--text); font-size: 16px; line-height: 1.9; }
 .article-prose h2 { margin: 47px 0 16px; padding: 0 0 10px; border-bottom: 1px solid var(--line); font-family: Georgia, "Noto Serif KR", "Nanum Myeongjo", serif; font-size: 26px; font-weight: 600; line-height: 1.4; scroll-margin-top: 108px; }
 .article-prose h3 { margin: 29px 0 10px; font-size: 17px; scroll-margin-top: 108px; }
@@ -200,7 +217,12 @@ html[data-theme="dark"] .wiki-home-index-head { background: var(--surface-soft);
 .document-toc a:hover { color: var(--blue-ink); }
 .source-section { margin-top: 55px; padding-top: 25px; border-top: 1px solid var(--line); }
 .source-section h2, .related-section h2 { font-family: Georgia, "Noto Serif KR", "Nanum Myeongjo", serif; font-size: 24px; font-weight: 600; }
-.source-section li { margin-top: 7px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
+.source-section li { padding: 15px 18px; min-width: 0; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); overflow-wrap: anywhere; }
+.source-section li a { font-size: 15px; }
+.source-section li a svg { flex: none; }
+.source-section > p, .source-section li span { font-size: 14px; }
+.source-status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 9px 0 3px; font-size: 13px; color: var(--muted); }
+.source-tag { display: inline-block; padding: 3px 9px; border-radius: 5px; color: var(--blue-ink); background: var(--surface-soft); font-weight: 650; }
 .related-section { scroll-margin-top: 106px; }
 .related-group h3 { margin: 18px 0 8px; color: var(--muted); }
 .related-grid { border-top: 1px solid var(--line); }
@@ -305,18 +327,23 @@ html[data-theme="dark"] .search-result:hover, html[data-theme="dark"] .search-re
   .wiki-home-index-head > span:last-child { display: none; }
   .wiki-home-folder-summary, .wiki-folder-summary { min-height: 69px; gap: 10px; padding: 11px 15px; }
   .wiki-home-folder-label strong, .wiki-folder-name { font-size: 16px; }
-  .wiki-home-folder-label small, .wiki-folder-description { margin-top: 2px; font-size: 11px; }
+  .wiki-home-folder-label small, .wiki-folder-description { margin-top: 2px; font-size: 14px; }
   .wiki-home-folder-count, .wiki-folder-count { padding: 3px 7px; font-size: 10px; }
   .wiki-home-folder-contents { padding: 0 10px 16px 34px; }
-  .wiki-home-file-name { width: calc(100% - 50px); font-size: 13px; }
-  .wiki-home-file-description { font-size: 12px; }
+  .wiki-home-file-name { width: calc(100% - 50px); font-size: 15px; }
+  .wiki-search input, .wiki-filter select, .glossary-search input { font-size: 16px; }
+  .wiki-search, .wiki-filter { min-height: 44px; min-width: 0; }
   .wiki-file-list { padding: 0 10px 13px 19px; }
   .wiki-page-title { font-size: 36px; }
   .wiki-page-intro { font-size: 15px; }
-  .wiki-page-header > .page-illustration { width: min(100%, 320px); }
+  .wiki-page-header > .page-illustration, .document-header > .page-illustration { width: 100%; aspect-ratio: 2 / 1; border-radius: 12px; margin-top: 16px; }
   .document-header h1 { font-size: 37px; }
-  .document-header > .page-illustration { width: min(100%, 250px); }
-  .breadcrumbs, .document-meta { font-size: 12px; }
+  .document-header { padding-block: 18px 20px; }
+  .role-overview dl { grid-template-columns: 1fr; gap: 11px; }
+  .role-overview dl div { display: grid; grid-template-columns: 89px minmax(0, 1fr); align-items: baseline; gap: 10px; }
+  .role-overview dt svg { display: none; }
+  .application-guide dl div { grid-template-columns: 1fr; }
+  .breadcrumbs, .document-meta { font-size: 13px; }
   .document-summary, .article-prose { font-size: 16px; }
   .article-prose h2 { font-size: 23px; scroll-margin-top: 85px; }
   .article-prose h3 { font-size: 17px; scroll-margin-top: 85px; }

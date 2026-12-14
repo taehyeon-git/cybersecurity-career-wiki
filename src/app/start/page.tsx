@@ -36,7 +36,10 @@ export default function StartPage() {
       <h2>채용 사례는 이렇게 읽으세요</h2>
       <p>공고의 회사·직함·확인일·업무·요건을 함께 확인하세요. 공고는 수정되거나 마감될 수 있습니다. 한 회사의 특정 공고가 모든 회사의 필수 조건을 뜻하지는 않습니다. 직함만 확인된 공고는 업무나 신입 가능 여부의 근거로 사용하지 않습니다.</p>
       <div className="wiki-start-definition"><h3>지원할 공고에서 확인할 다섯 가지</h3><ol><li><b>주 업무:</b> 제목보다 본문의 반복 업무와 담당 시스템·고객을 확인합니다.</li><li><b>결과물과 결정권:</b> 보고서·설계·운영 기준 중 무엇을 만들고 누가 최종 승인하는지 봅니다.</li><li><b>필수와 우대:</b> 경력·학력·자격증·도구 경험이 어느 칸에 있는지 나눕니다.</li><li><b>근무 조건:</b> 정규직·계약직, 교대·당직, 출장, 근무지를 원문에서 찾고 빈칸은 미확인으로 둡니다.</li><li><b>접수 상태:</b> 게시·마감일과 지원 버튼을 다시 확인하고, 상충하는 표기는 채용팀에 묻습니다.</li></ol><p>최종 제안을 받으면 기본급과 변동급, 해당하는 야간·휴일·대기 수당의 지급 기준을 제안서에서 확인하세요. 교대 주기, 온콜 빈도와 보상, 고객사 상주·출장 여부는 채용팀에 묻고 답변을 기록하세요.</p></div>
-      <p>직무 글의 ‘근거·범위 검토 중’ 표시는 편집 상태입니다. 그 직무가 없거나 글의 모든 근거가 미확인이라는 뜻은 아닙니다. 본문의 직접 공고, 인접 사례, 아직 확인하지 못한 조건을 구분해 읽으세요.</p>
+      <h3>참고자료의 표시 읽기</h3>
+      <p>‘접수 중’은 표시된 점검일에 접수 기간과 원문을 확인한 공고입니다. ‘지원 링크 확인’은 지원 버튼이 보였지만 마감일을 확인하지 못한 경우입니다. ‘지난 공고 사례’는 당시의 업무와 자격 조건을 이해할 때 참고하세요.</p>
+      <p>‘원문 접근 불가’는 점검 당시 상세 페이지를 열 수 없었다는 뜻입니다. ‘원문 확인 제한’은 일부 내용만 보이거나 접근이 제한된 경우입니다. 두 경우 모두 해당 표시만으로 채용 종료 여부를 판단할 수 없습니다.</p>
+      <p>‘근거·범위 검토 중’은 국내 직접 채용 근거와 업무 범위를 더 확인하고 있는 직무입니다. <Link href="/careers/soc-analyst/#application-guide">지원 준비 예시</Link>는 위키에서 작성한 연습 자료입니다.</p>
       <p>자료의 기준과 한계는 <a href="https://github.com/taehyeon-git/cybersecurity-career-wiki/blob/main/docs/research/korean-job-market.md" target="_blank" rel="noopener noreferrer">국내 채용 공고 조사<ExternalLinkCue /></a>에 공개되어 있습니다. 표본은 플랫폼·금융 기업에 치우쳐 있으므로 채용 수요나 연봉 추정에는 사용하지 마세요. 직무별 평균 연봉을 싣지 않은 이유는 <a href="https://github.com/taehyeon-git/cybersecurity-career-wiki/blob/main/docs/research/compensation-source-review.md" target="_blank" rel="noopener noreferrer">급여 자료 검토<ExternalLinkCue /></a>에 정리했습니다.</p>
       <div className="wiki-start-definition">
         <h3>공식 표본조사와 개별 공고가 알려 주는 것</h3>

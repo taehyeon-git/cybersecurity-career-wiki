@@ -15,7 +15,7 @@ const baseSchema = z.object({
   aliases: z.array(z.string()).default([]),
   summary: z.string().min(20),
   sourceIds: z.array(slug).min(1),
-  reviewedAt: z.string(),
+  reviewedAt: z.iso.date(),
   publicationStatus: z.enum(["draft", "needs-review", "published", "outdated"]),
 });
 const roleSchema = baseSchema.extend({
@@ -35,16 +35,23 @@ const fieldSchema = baseSchema.extend({ roleIds: z.array(slug).min(1) }).strict(
 export type Role = z.infer<typeof roleSchema> & { body: string; filePath: string };
 export type Roadmap = z.infer<typeof roadmapSchema> & { body: string; filePath: string };
 export type Field = z.infer<typeof fieldSchema> & { body: string; filePath: string };
-export type Source = {
-  id: string;
-  title: string;
-  organization: string;
-  url: string;
-  version?: string;
-  checkedAt: string;
-  kind: string;
-  notes?: string;
-};
+const sourceSchema = z.object({
+  id: slug, title: z.string().min(2), organization: z.string().min(2), url: z.url(),
+  version: z.string().optional(), checkedAt: z.iso.date(), kind: z.string(), notes: z.string().optional(),
+  audit: z.object({
+    date: z.iso.date(),
+    access: z.enum(["available", "limited", "unavailable", "changed"]),
+    recruitment: z.enum(["accepting", "apply-link", "past", "unknown"]).optional(),
+    deadline: z.iso.date().optional(),
+    detail: z.string().optional(),
+  }).strict().optional(),
+}).superRefine(({ audit }, ctx) => {
+  if (audit?.recruitment === "accepting" &&
+      (audit.access !== "available" || !audit.deadline || audit.deadline < audit.date)) {
+    ctx.addIssue({ code: "custom", message: "Open recruitment needs a verified posting and a current closing date" });
+  }
+});
+export type Source = z.infer<typeof sourceSchema>;
 export type Collection = "roles" | "roadmaps";
 
 const schemas = { roles: roleSchema, roadmaps: roadmapSchema };
@@ -93,10 +100,7 @@ export function publishedFields() { return loadFields().filter((item) => item.pu
 
 export function loadSources(): Source[] {
   const file = path.join(process.cwd(), "src", "data", "sources.json");
-  return z.array(z.object({
-    id: slug, title: z.string().min(2), organization: z.string().min(2), url: z.url(),
-    version: z.string().optional(), checkedAt: z.string(), kind: z.string(), notes: z.string().optional(),
-  })).parse(JSON.parse(fs.readFileSync(file, "utf8")));
+  return z.array(sourceSchema).parse(JSON.parse(fs.readFileSync(file, "utf8")));
 }
 
 export function validateContent(): string[] {

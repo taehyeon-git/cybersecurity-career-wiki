@@ -44,7 +44,7 @@ test("preparation paths appear once and further reading is grouped by document t
 
 test("review badges lead to the article's specific evidence limits", async ({ page }) => {
   for (const [slug, heading] of [
-    ["ot-security-engineer", "근거와 공고 해석"],
+    ["ai-security-engineer", "채용 근거와 한계"],
     ["soc-manager", "직접 채용 원문과 해석 한계"],
   ]) {
     await page.goto(`./careers/${slug}/`);

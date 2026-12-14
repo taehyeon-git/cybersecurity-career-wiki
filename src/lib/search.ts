@@ -71,9 +71,11 @@ function originalRangeForNormalizedTerm(body: string, term: string): { start: nu
 export function searchMatchContext(query: string, visibleFields: string[], body: string): string | undefined {
   const visible = visibleFields.join(" ");
   const normalizedVisible = normalizeSearchText(visible);
-  const normalizedBody = normalizeSearchText(body);
+  let normalizedBody: string | undefined;
   for (const term of searchTerms(query)) {
-    if (containsTerm(visible, normalizedVisible, term) || !containsTerm(body, normalizedBody, term)) continue;
+    if (containsTerm(visible, normalizedVisible, term)) continue;
+    normalizedBody ??= normalizeSearchText(body);
+    if (!containsTerm(body, normalizedBody, term)) continue;
     const range = originalRangeForNormalizedTerm(body, term);
     if (!range) continue;
     const start = Math.max(0, range.start - 45);
@@ -84,16 +86,31 @@ export function searchMatchContext(query: string, visibleFields: string[], body:
 }
 
 export function searchDocuments(query: string, documents: SearchDocument[]): SearchDocument[] {
+  return buildSearch(documents)(query);
+}
+
+function indexDocument(document: SearchDocument) {
+  return {
+    document,
+    title: normalizeSearchText(document.title),
+    english: normalizeSearchText(document.english),
+    aliases: document.aliases.map(normalizeSearchText),
+    summary: normalizeSearchText(document.summary),
+    body: normalizeSearchText(document.body),
+  };
+}
+
+export function buildSearch(documents: SearchDocument[]) {
+  const index = documents.map(indexDocument);
+  return (query: string) => rankedMatches(query, index);
+}
+
+function rankedMatches(query: string, index: ReturnType<typeof indexDocument>[]): SearchDocument[] {
   const needle = normalizeSearchText(query);
   if (!needle) return [];
   const terms = searchTerms(query);
-  return documents
-    .map((document) => {
-      const title = normalizeSearchText(document.title);
-      const english = normalizeSearchText(document.english);
-      const aliases = document.aliases.map(normalizeSearchText);
-      const summary = normalizeSearchText(document.summary);
-      const body = normalizeSearchText(document.body);
+  return index
+    .map(({ document, title, english, aliases, summary, body }) => {
       function termScore(term: string): number {
         if (title === term) return 120;
         if (english === term) return 110;
@@ -109,8 +126,9 @@ export function searchDocuments(query: string, documents: SearchDocument[]): Sea
         return 0;
       }
       const phraseScore = termScore(needle);
+      if (terms.length === 1) return { document, score: phraseScore };
       const termScores = terms.map(termScore);
-      const allTermsFound = terms.length > 1 && termScores.every(Boolean);
+      const allTermsFound = termScores.every(Boolean);
       const inSameName = allTermsFound && [
         [document.title, title],
         [document.english, english],
