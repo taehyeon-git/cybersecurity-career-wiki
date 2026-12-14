@@ -42,13 +42,14 @@ test("preparation paths appear once and further reading is grouped by document t
   await expect(page.locator(".related-section .related-group")).not.toHaveCount(0);
 });
 
-test("review badges lead to the article's specific evidence limits", async ({ page }) => {
+test("reviewed roles link to the section citing the hiring evidence", async ({ page }) => {
   for (const [slug, heading] of [
     ["ai-security-engineer", "채용 근거와 한계"],
     ["soc-manager", "직접 채용 원문과 해석 한계"],
+    ["security-product-technical-writer", "실제 채용에서 요구한 문서와 경력"],
   ]) {
     await page.goto(`./careers/${slug}/`);
-    const review = page.locator(".document-meta a").filter({ hasText: "근거·범위 검토 중" });
+    const review = page.locator(".document-meta").getByRole("link", { name: "채용 근거 보기" });
     await expect(review).toBeVisible();
     await review.click();
     await expect(page.getByRole("heading", { level: 2, name: heading })).toBeInViewport();

@@ -3,7 +3,7 @@ id: insider-threat-analyst
 slug: insider-threat-analyst
 titleKo: 내부자 위협 분석가
 titleEn: Insider Threat Analyst
-aliases: [내부자 위험 분석 담당자, 내부 위협 분석가, Insider Risk Analyst]
+aliases: [내부자 위험 분석 담당자, 내부 위협 분석가, Insider Risk Analyst, 내부정보 보호 및 유출 대응, 정보유출 모니터링, Insider Risk Investigator]
 summary: 조직 내부 접근과 행동에서 나타나는 위험 신호를 정해진 절차로 평가하고 필요한 대응 부서에 전달한다.
 category: response
 responsibilities: [내부자 위험 신호 평가, 분석 범위와 승인 확인, 근거 보존과 사건 인계, 오탐과 과도한 조사 방지]
@@ -11,21 +11,21 @@ typicalTasks: [접근 이상 신고 접수, 자산·권한 맥락 확인, 승인
 keyDeliverables: [사건 접수·분류 기록, 근거와 반례가 있는 분석 보고서, 인계 기록, 절차 개선 의견]
 relatedRoleIds: [soc-analyst, iam-engineer, incident-responder]
 roadmapIds: [security-operations]
-sourceIds: [nist-nice, nist-jobs-vs-roles, nist-csf, nist-nice-insider-threat-role, coupang-threat-hunting-2026, coupang-threat-detection-2026, agile-defense-insider-threat-2026]
-reviewStatus: needs-review
+sourceIds: [nist-nice, nist-jobs-vs-roles, nist-csf, nist-nice-insider-threat-role, coupang-threat-hunting-2026, coupang-threat-detection-2026, agile-defense-insider-threat-2026, sk-chemicals-security-operations-2026, kakaopay-information-leak-response, anthropic-insider-risk-investigator]
+reviewStatus: reviewed
 reviewedAt: '2026-12-14'
 publicationStatus: published
 ---
 
 ## 직무의 목적과 경계
 
-**채용 근거를 먼저 읽기:** [NIST NICE](https://www.nist.gov/system/files/documents/2024/03/04/NICE%20Framework%20Components%20v1.0.0_Summary%20of%20Changes_March2024.pdf)는 내부자 위협 분석을 별도 업무 역할로 정의한다. 이번 조사에서 국내 독립 `내부자 위협 분석가` 상세 공고는 확인하지 못했다. [쿠팡 위협 헌팅 공고](https://www.coupang.jobs/kr/jobs/8163723/staff-security-engineer-cyber-threat-hunting/)의 내부자 위협팀 협업과 [탐지 엔지니어 공고](https://www.coupang.jobs/kr/jobs/8188040/senior-threat-detection-engineer/)의 관련 업무는 인접 근거다.
+국내 공고를 찾을 때는 **내부정보 보호·유출 대응**, **정보유출 모니터링**, **사이버 보안 운영**도 검색해 보자. 공고에서 ‘이상 행위 분석’ 다음에 ‘소명 절차 관리’나 ‘위험 평가’가 이어지는지 확인하면, 분석한 사람이 후속 판단까지 맡는지 가늠할 수 있다.
 
 내부자 위협 분석가는 정당한 접근 권한을 가진 사람이나 계정으로부터 발생할 수 있는 조직 자산 위험을 살핀다. 내부 직원 모두를 의심하는 업무가 아니다. 접수된 우려나 정해진 탐지 신호를 승인된 범위에서 확인하고, 기술적 이상과 업무상 정상 행위를 구분하는 일이 중심이다. 직원 정보나 업무 기록은 민감할 수 있으므로 조사 목적, 접근 권한, 보존과 공유 범위를 조직의 공식 절차에 따라 제한해야 한다. 징계나 범죄 여부를 분석가 혼자 판단하지 않으며 인사·법무·개인정보보호·사고 대응 담당자의 권한을 존중한다.
 
 ## 사건 처리 흐름
 
-예를 들어 퇴사 예정 계정의 비정상적인 대량 자료 접근이 신고되면, 분석가는 먼저 접수 근거와 조사를 승인한 사람을 확인한다. 대상 계정의 정상 업무, 최근 직무 변경, 예정된 데이터 이전 같은 대안 설명을 함께 수집한다. 분석 가능한 기록이 충분하지 않으면 추측을 결론처럼 쓰지 않고 부족한 정보를 명시한다. 긴급한 보호 조치가 필요해 보이면 정해진 에스컬레이션 경로로 전달한다. 조사 중에는 원본 자료를 보존하고 누가 자료를 보았는지 기록한다. 사건 종료 후에는 정상 행위를 오탐으로 반복 탐지하지 않도록 절차 개선을 제안할 수 있다.
+가상의 사례로 퇴사 예정 계정의 비정상적인 대량 자료 접근이 신고되면, 분석가는 먼저 접수 근거와 조사를 승인한 사람을 확인한다. 대상 계정의 정상 업무, 최근 직무 변경, 예정된 데이터 이전 같은 대안 설명을 함께 수집한다. 분석 가능한 기록이 충분하지 않으면 추측을 결론처럼 쓰지 않고 부족한 정보를 명시한다. 긴급한 보호 조치가 필요해 보이면 정해진 에스컬레이션 경로로 전달한다. 조사 중에는 원본 자료를 보존하고 누가 자료를 보았는지 기록한다. 사건 종료 후에는 정상 행위를 오탐으로 반복 탐지하지 않도록 절차 개선을 제안할 수 있다.
 
 한 주의 조사 기록에서는 결론을 **정상 업무로 설명됨**, **추가 사실 확인 필요**, **정해진 담당자에게 보호 판단 인계**처럼 나누어 쓸 수 있다. 이는 사람의 고의나 징계를 분석가가 판정하는 분류가 아니다. 각 결론 옆에 확인한 자료, 반례, 다음 확인 책임자와 재검토일을 붙인다. 승인 범위가 바뀌거나 더 민감한 자료가 필요해지면 기존 허가가 계속 유효하다고 가정하지 않고 내부 절차의 재승인을 확인한다.
 
@@ -39,7 +39,13 @@ SOC, IAM, 사고 대응, 내부 감사에서 옮겨올 수 있다. 포트폴리�
 
 ## 근거와 미확인 사항
 
-[NIST NICE의 2024년 공식 변경 기록](https://www.nist.gov/system/files/documents/2024/03/04/NICE%20Framework%20Components%20v1.0.0_Summary%20of%20Changes_March2024.pdf)은 **Insider Threat Analysis (PD-WRL-005)**를 새 업무 역할로 추가했다고 명시한다. 이는 내부자 위협 분석이라는 책임을 구분하는 근거이지만 한국 회사의 독립 채용 직함이나 채용 규모를 보장하지 않는다. 이번 조사에서는 국내 ‘내부자 위협 분석가’ 상세 공고를 확인하지 못했으므로 근무 형태, 조사 권한, 필수 자격을 일반 요건으로 쓰지 않는다. 개인정보와 근로 관계에 관한 구체적 법적 판단은 해당 조직의 공식 절차와 전문가 검토가 필요하다.
+[NIST NICE의 변경 기록](https://www.nist.gov/system/files/documents/2024/03/04/NICE%20Framework%20Components%20v1.0.0_Summary%20of%20Changes_March2024.pdf)은 내부자 위협 분석을 별도 업무 역할(PD-WRL-005)로 정의한다. 국내에서 이 책임이 채용 공고에 어떻게 나타나는지 2026년 12월 14일에 확인했다.
+
+**사내 분석과 소명 절차를 맡는 경우.** [SK케미칼의 사이버 보안 운영 공고](https://www.skcareers.com/Recruit/Detail/R261567)는 정보유출이 의심되는 행동을 분석한 뒤 당사자의 업무상 사유를 확인하는 절차를 관리하고, 외부 관제 업체의 업무 품질까지 점검하는 자리였다. 판교 정규직으로 4년제 학사 이상과 유관 경력 5년 이상을 요구했고, 데이터 분석 경험과 관련 전공·자격증은 우대했다. 2026년 9월 14일 접수가 끝났다.
+
+**위험 평가와 예방 정책을 함께 맡는 경우.** [원티드에 게시된 카카오페이 내부정보 보호 및 유출 대응 공고](https://www.wanted.co.kr/wd/261666)는 이상활동의 위험도를 평가하고 예방 정책을 개선하는 일을 명시했다. 보안 기록 분석을 바탕으로 관리 환경을 구축한 경험 5년 이상과 유출 방지 솔루션 기획·운영 경험 등을 요구한 마감 공고다. 두 회사 모두 직함에 ‘내부자 위협 분석가’를 쓰지 않았고 직원 면담이나 징계 결정권은 확인되지 않았다.
+
+**면담과 조사 기록까지 맡는 경우.** [미국 Anthropic의 Insider Risk Investigator 공고](https://job-boards.greenhouse.io/anthropic/jobs/5503126008)에는 인사·법무·IT 조직과 함께 사건을 조사하고 관계자를 면담하며 기록을 관리하는 업무가 명시돼 있다. 적합한 경험으로 제시한 조사 면담 경력은 미국의 이 자리에 한정된다. 국내 분석 경험을 설명할 때는 본인이 사실관계를 정리한 단계와 다른 부서가 면담·판단한 단계를 나눠 적는다.
 
 [쿠팡의 Cyber Threat Hunting 공고](https://www.coupang.jobs/kr/jobs/8163723/staff-security-engineer-cyber-threat-hunting/)는 SOC·사고 대응·탐지·위협 인텔리전스와 함께 **Insider Threat 팀과 협업**한다고 썼다. [Senior Threat Detection Engineer 공고](https://www.coupang.jobs/kr/jobs/8188040/senior-threat-detection-engineer/)에는 내부자 위협을 포함한 탐지 체계 확장이 담당 업무로, 내부자 위협 탐지·대응 경험이 **우대 사항**으로 적혔다(2026-12-14 재확인). 내부자 관련 문구가 있었다는 이유로 인사 조사 권한까지 주어진다고 해석할 수 없다.
 

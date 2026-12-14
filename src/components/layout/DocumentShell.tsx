@@ -5,7 +5,7 @@ import { SourceReferences } from "@/components/content/SourceReferences";
 import { ExternalLinkCue } from "@/components/content/ExternalLinkCue";
 import { MobileDocumentToc } from "@/components/layout/MobileDocumentToc";
 import { PageIllustration } from "@/components/illustration/PageIllustration";
-import { tableOfContents, type Source } from "@/lib/content";
+import { roleEvidenceHeading, tableOfContents, type Source } from "@/lib/content";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 import { ApplicationGuide, RoleOverview, type GuideRole } from "@/components/careers/RoleGuide";
 
@@ -39,9 +39,7 @@ export function DocumentShell(props: DocumentShellProps) {
   const toc = tableOfContents(props.body);
   if (props.role) toc.push({ id: "application-guide", title: "지원 준비 예시" });
   const navLabel = props.navLabel ?? props.section;
-  const reviewEvidence = props.reviewStatus === "needs-review"
-    ? toc.find((item) => item.title.includes("근거")) ?? toc.find((item) => item.title.includes("원문"))
-    : undefined;
+  const reviewEvidence = props.role ? roleEvidenceHeading(props.body, props.sources) : undefined;
   const illustrationKind = props.currentHref.startsWith("/fields/") ? "field" : props.currentHref.startsWith("/roadmaps/") ? "roadmap" : "role";
   const illustrationId = props.currentHref.split("/").filter(Boolean).at(-1);
   const careerPaths = props.related?.filter((item) => item.eyebrow === "커리어 경로") ?? [];
@@ -68,7 +66,13 @@ export function DocumentShell(props: DocumentShellProps) {
       <details className="mobile-document-nav"><summary><ListTree size={17} /> {navLabel} 문서 목록</summary><nav aria-label={`${navLabel} 모바일 목록`}>{props.navItems.map((item) => <Link key={item.href} href={item.href} className={item.href === props.currentHref ? "current" : ""} aria-current={item.href === props.currentHref ? "page" : undefined}>{item.label}</Link>)}</nav></details>
       <nav className="breadcrumbs" aria-label="현재 위치"><Link href="/">홈</Link><span>/</span>{props.parentSection && <><Link href={props.parentSection.href}>{props.parentSection.label}</Link><span>/</span></>}<Link href={props.sectionHref}>{props.section}</Link><span>/</span><span>{props.title}</span></nav>
       <div className="document-header"><div className="document-kicker">{props.badge ?? props.section}</div><h1>{props.title}</h1><p className="document-english">{props.english}</p><p className="document-summary">{props.summary}</p>
-        <div className="document-meta"><span>{props.reviewStatus === "reviewed" ? "마지막 내용 검토" : "내용 갱신"} {props.reviewedAt}</span>{props.reviewStatus === "needs-review" && (reviewEvidence ? <a href={`#${reviewEvidence.id}`}>근거·범위 검토 중 · 확인 범위로 이동</a> : <span>근거·범위 검토 중</span>)}<a href="#references">참고자료 {props.sourceIds.length}개</a></div>
+        <div className="document-meta">
+          <span>{props.reviewStatus === "reviewed" ? "마지막 내용 검토" : "내용 갱신"} {props.reviewedAt}</span>
+          {reviewEvidence ? <a href={`#${reviewEvidence.id}`}>
+            {props.reviewStatus === "needs-review" ? "근거·범위 검토 중 · 확인 범위로 이동" : "채용 근거 보기"}
+          </a> : props.reviewStatus === "needs-review" && <span>근거·범위 검토 중</span>}
+          <a href="#references">참고자료 {props.sourceIds.length}개</a>
+        </div>
         <PageIllustration kind={illustrationKind} id={illustrationId} title={props.title} />
       </div>
       {props.role && <RoleOverview role={props.role} />}

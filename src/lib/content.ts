@@ -166,3 +166,14 @@ export function tableOfContents(body: string): Array<{ id: string; title: string
 export function headingId(text: string): string {
   return text.toLocaleLowerCase().replace(/[^\p{L}\p{N}\s-]/gu, "").trim().replace(/\s+/g, "-");
 }
+
+// Follow the posting cited in the article, even when the editor changes the heading.
+export function roleEvidenceHeading(body: string, sources: Source[]) {
+  const postings = new Set(sources.filter((source) => source.audit?.recruitment).map((source) => source.url));
+  const sections = body.split(/(?=^##\s+)/m).filter((section) =>
+    /^##\s+/.test(section) && Array.from(section.matchAll(/\]\((https?:\/\/[^)]+)\)/g))
+      .some((match) => postings.has(match[1])),
+  );
+  const headings = sections.map((section) => tableOfContents(section)[0]);
+  return headings.find(({ title }) => /채용|근거|실제 공고/.test(title)) ?? headings[0];
+}
