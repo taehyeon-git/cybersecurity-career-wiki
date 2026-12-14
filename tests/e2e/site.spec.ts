@@ -650,9 +650,10 @@ test("a narrow career article offers a table of contents for long sections", asy
   const toc = page.locator(".mobile-document-toc");
   await expect(toc.locator("summary")).toBeVisible();
   await toc.locator("summary").click();
-  await toc.getByRole("link", { name: "포트폴리오: 한 사건을 여러 역할로 보기" }).click();
-  await expect(page.getByRole("heading", { name: "포트폴리오: 한 사건을 여러 역할로 보기" })).toBeInViewport();
-  expect(decodeURIComponent(new URL(page.url()).hash)).toBe("#포트폴리오-한-사건을-여러-역할로-보기");
+  const section = "포트폴리오에 담을 교대 인계 예시";
+  await toc.getByRole("link", { name: section, exact: true }).click();
+  await expect(page.getByRole("heading", { name: section, exact: true })).toBeInViewport();
+  expect(decodeURIComponent(new URL(page.url()).hash)).toBe("#포트폴리오에-담을-교대-인계-예시");
 });
 
 test("skip link moves keyboard focus into the article", async ({ page }) => {
