@@ -67,6 +67,7 @@ export default async function FieldPage({ params }: { params: Promise<{ slug: st
     summary={field.summary}
     body={field.body}
     reviewedAt={field.reviewedAt}
+    reviewStatus={field.reviewStatus}
     sourceIds={field.sourceIds}
     sources={loadSources()}
     navItems={groupFields.map((item) => ({ label: item.titleKo, href: routeFor.field(item.slug) }))}

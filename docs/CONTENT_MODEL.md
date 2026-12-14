@@ -12,6 +12,7 @@
 | `summary` | 최소 20자의 요약 |
 | `sourceIds` | `src/data/sources.json`에 등록된 출처 ID 배열; 최소 1개 |
 | `reviewedAt` | 문서가 마지막으로 갱신되거나 검토된 날짜 문자열. 편집 검토 완료 여부는 `reviewStatus`로 구분 |
+| `reviewStatus` | 분야·직무·경로 공통 편집 상태. `reviewed` 또는 `needs-review`를 쓰며 생략하면 `needs-review`로 처리 |
 | `publicationStatus` | `draft`, `needs-review`, `published`, `outdated` 중 하나 |
 
 `published` 문서만 목록·상세·검색에 포함됩니다. 게시된 분야·직무·경로 MDX 본문은 frontmatter를 제외하고 최소 1,800자여야 합니다. 모든 문서의 `reviewedAt`은 유효한 ISO 날짜(YYYY-MM-DD)여야 합니다. 파일명과 `slug`의 일치 및 외부 링크 접속 가능성은 별도로 확인합니다.
@@ -32,11 +33,11 @@
 | `keyDeliverables` | 다른 팀이 사용할 산출물; 비어 있지 않은 문자열 배열 |
 | `relatedRoleIds` | 함께 일하거나 이동 경로로 연결되는 직무 ID; 기본값 빈 배열 |
 | `roadmapIds` | 해당 직무와 관련된 커리어 경로 ID; 기본값 빈 배열 |
-| `reviewStatus` | `reviewed` 또는 `needs-review`; 기본값 `needs-review` |
+
 
 9개 직무 `category`의 표시명과 순서는 `src/lib/site-data.ts`의 `roleCategories`가 정의합니다. 이는 분야 안내의 15개 `fieldDomains`와 별개의 축입니다. `management`는 법정 개인정보 보호책임자(CPO)와 개인정보 운영 담당자를 서로 다른 책임으로 설명하고, `operations`는 데이터 보호 통제의 설계·운영을 포함합니다. `product`에는 보안제품 기획자·개발자·품질 검증 담당자·기술문서 작성자가 속합니다. `investigation`은 민간 디지털 포렌식과 경찰공무원 사이버수사를 함께 찾되 두 직무의 신분·권한·채용 경로 차이를 각 페이지에 설명합니다. `research`는 기술·정책 연구와 교육 운영을 찾는 폴더입니다. 직무군은 국내 SQF와 실제 공고를 참고해 만든 위키의 탐색 분류이며, NCS의 공식 추가 하위산업분야나 단일 직무를 뜻하지 않습니다. NICE Work Role이나 회사의 부서·직함과도 일대일로 같지 않습니다. `publicationStatus`는 공개 여부, `reviewStatus`는 편집 검토 상태입니다. 게시된 글에도 조사 공백이 있으면 본문과 `reviewStatus`로 표시합니다.
 
-`reviewedAt`은 마지막 내용 갱신 또는 검토 날짜이며, 날짜만으로 편집 검토 완료를 뜻하지 않습니다. 직무 문서는 `reviewStatus: reviewed`일 때 공개 화면에 “마지막 내용 검토”, `needs-review`일 때 “내용 갱신”과 “근거·범위 검토 중”을 표시합니다. 경로 문서에는 `reviewStatus` 필드가 없으므로 “내용 갱신” 날짜를 표시합니다.
+`reviewedAt`은 마지막 내용 갱신 또는 검토 날짜입니다. 분야·직무·경로 모두 `reviewStatus: reviewed`일 때 “마지막 내용 검토”, `needs-review`일 때 “내용 갱신”과 “근거·범위 검토 중”을 표시합니다. “채용 근거 보기”는 등록된 모집 자료를 본문에서 직접 인용한 2단계 제목으로 이동합니다. 분야와 경로의 참고자료는 해당 문단에서 직접 연결하고, 확인일과 접수 마감일을 구분합니다.
 
 ## 커리어 경로와 용어집
 

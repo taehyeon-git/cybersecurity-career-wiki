@@ -16,6 +16,7 @@ const baseSchema = z.object({
   summary: z.string().min(20),
   sourceIds: z.array(slug).min(1),
   reviewedAt: z.iso.date(),
+  reviewStatus: z.enum(["reviewed", "needs-review"]).default("needs-review"),
   publicationStatus: z.enum(["draft", "needs-review", "published", "outdated"]),
 });
 const roleSchema = baseSchema.extend({
@@ -25,7 +26,6 @@ const roleSchema = baseSchema.extend({
   keyDeliverables: z.array(z.string()).min(1),
   relatedRoleIds: z.array(slug).default([]),
   roadmapIds: z.array(slug).default([]),
-  reviewStatus: z.enum(["reviewed", "needs-review"]).default("needs-review"),
 }).strict();
 const roadmapSchema = baseSchema.extend({
   roleIds: z.array(slug).default([]),
@@ -43,9 +43,13 @@ const sourceSchema = z.object({
     access: z.enum(["available", "limited", "unavailable", "changed"]),
     recruitment: z.enum(["accepting", "apply-link", "past", "unknown"]).optional(),
     deadline: z.iso.date().optional(),
+    deadlineTime: z.iso.time({ precision: -1 }).optional(),
     detail: z.string().optional(),
   }).strict().optional(),
 }).superRefine(({ audit }, ctx) => {
+  if (audit?.deadlineTime && !audit.deadline) {
+    ctx.addIssue({ code: "custom", message: "A closing time requires a closing date" });
+  }
   if (audit?.recruitment === "accepting" &&
       (audit.access !== "available" || !audit.deadline || audit.deadline < audit.date)) {
     ctx.addIssue({ code: "custom", message: "Open recruitment needs a verified posting and a current closing date" });
@@ -168,12 +172,12 @@ export function headingId(text: string): string {
 }
 
 // Follow the posting cited in the article, even when the editor changes the heading.
-export function roleEvidenceHeading(body: string, sources: Source[]) {
+export function hiringEvidenceHeading(body: string, sources: Source[]) {
   const postings = new Set(sources.filter((source) => source.audit?.recruitment).map((source) => source.url));
   const sections = body.split(/(?=^##\s+)/m).filter((section) =>
     /^##\s+/.test(section) && Array.from(section.matchAll(/\]\((https?:\/\/[^)]+)\)/g))
       .some((match) => postings.has(match[1])),
   );
   const headings = sections.map((section) => tableOfContents(section)[0]);
-  return headings.find(({ title }) => /채용|근거|실제 공고/.test(title)) ?? headings[0];
+  return headings.find(({ title }) => /채용|근거|공고/.test(title)) ?? headings[0];
 }

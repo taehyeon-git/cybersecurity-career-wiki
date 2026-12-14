@@ -5,7 +5,7 @@ import { SourceReferences } from "@/components/content/SourceReferences";
 import { ExternalLinkCue } from "@/components/content/ExternalLinkCue";
 import { MobileDocumentToc } from "@/components/layout/MobileDocumentToc";
 import { PageIllustration } from "@/components/illustration/PageIllustration";
-import { roleEvidenceHeading, tableOfContents, type Source } from "@/lib/content";
+import { hiringEvidenceHeading, tableOfContents, type Source } from "@/lib/content";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 import { ApplicationGuide, RoleOverview, type GuideRole } from "@/components/careers/RoleGuide";
 
@@ -22,7 +22,7 @@ type DocumentShellProps = {
   summary: string;
   body: string;
   reviewedAt: string;
-  reviewStatus?: "reviewed" | "needs-review";
+  reviewStatus: "reviewed" | "needs-review";
   sourceIds: string[];
   sources: Source[];
   navItems: NavItem[];
@@ -39,7 +39,7 @@ export function DocumentShell(props: DocumentShellProps) {
   const toc = tableOfContents(props.body);
   if (props.role) toc.push({ id: "application-guide", title: "지원 준비 예시" });
   const navLabel = props.navLabel ?? props.section;
-  const reviewEvidence = props.role ? roleEvidenceHeading(props.body, props.sources) : undefined;
+  const reviewEvidence = hiringEvidenceHeading(props.body, props.sources);
   const illustrationKind = props.currentHref.startsWith("/fields/") ? "field" : props.currentHref.startsWith("/roadmaps/") ? "roadmap" : "role";
   const illustrationId = props.currentHref.split("/").filter(Boolean).at(-1);
   const careerPaths = props.related?.filter((item) => item.eyebrow === "커리어 경로") ?? [];

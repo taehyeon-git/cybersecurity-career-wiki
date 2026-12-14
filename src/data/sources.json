@@ -442,7 +442,7 @@
     "version": "2026-09-28 공고; 2026-10-13 마감",
     "checkedAt": "2026-12-14",
     "kind": "historical-job-posting",
-    "notes": "New-hire privacy field required 정보보안기사 and TOEIC 700 in this one public-sector posting; these are not universal entry requirements.",
+    "notes": "개인정보보호 분야는 정보보안기사와 TOEIC 기준 700점 이상에 해당하는 공인어학성적이 필요했다. 다른 시험은 공고의 환산기준을 적용한다.",
     "audit": {
       "date": "2026-12-14",
       "access": "available",
@@ -1443,7 +1443,8 @@
       "date": "2026-12-14",
       "access": "available",
       "recruitment": "accepting",
-      "deadline": "2026-12-20"
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:59"
     }
   },
   {
@@ -1481,10 +1482,10 @@
     "title": "Staff IAM Engineer (IAM Architecture & Governance)",
     "organization": "Coupang Careers",
     "url": "https://www.coupang.jobs/kr/jobs/8172668/staff-iam-engineer-iam-architecture-governance/",
-    "version": "2026-10-06 갱신; 마감일 미표기",
+    "version": "서울 · 2026-12-04 갱신 · 마감일 미표기",
     "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Staff IAM role covers employee and non-human identities, service accounts, governance and automation. Requires 8+ years IAM experience; permanent employment applies to this role only. A separate Chrome reader received Cloudflare 403 on 2026-10-25, so some readers may be unable to reopen the official detail.",
+    "notes": "IAM 경력 8년 이상과 영문 이력서 제출을 안내한다. 한국어 본문에서 특정 관리 제품의 운영 경력은 필수가 아니라고 명시했다.",
     "audit": {
       "date": "2026-12-14",
       "access": "available",
@@ -2074,18 +2075,18 @@
   },
   {
     "id": "toss-place-event-ir-2026",
-    "title": "Security Engineer (이벤트 분석/사고 대응)",
+    "title": "Security Engineer (이벤트 분석/위협 대응)",
     "organization": "토스플레이스",
     "url": "https://toss.im/career/job-detail?job_id=7719336003",
-    "version": "2026-10-25 확인; 게시일·마감일 미표기",
-    "checkedAt": "2026-10-25",
+    "version": "정규직 · 게시일·마감일 미표기",
+    "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Cloud SIEM, detection, incident response and CTI-assisted hunting; 5+ years applies to this selected affiliate position.",
+    "notes": "관제 구축 또는 위협 분석·대응 경력 5년 이상이 필요하다. 위협 인텔리전스를 활용한 조사 경험은 우대한다.",
     "audit": {
       "date": "2026-12-14",
       "access": "changed",
       "recruitment": "apply-link",
-      "detail": "현재 제목은 Security Engineer (이벤트 분석/위협 대응)입니다."
+      "detail": "10월의 ‘이벤트 분석/사고 대응’에서 ‘이벤트 분석/위협 대응’으로 직함이 변경됐습니다."
     }
   },
   {
@@ -2096,7 +2097,7 @@
     "version": "게시일·마감일 미표기",
     "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Mobile security assessment and development/deployment integration under the employer's selected position; not a general AppSec requirement list.",
+    "notes": "개발 경험과 모바일 앱 역공학 또는 모바일 보안 문제를 다룬 경험을 요청한다. 이력서 작성 권고와 자격 요건을 구분한다.",
     "audit": {
       "date": "2026-12-14",
       "access": "available",
@@ -2183,7 +2184,7 @@
     "id": "gsretail-endpoint-cloud-2026",
     "title": "GS리테일 엔드포인트·클라우드 보안 담당",
     "organization": "GS리테일",
-    "url": "https://recruit.wanted.jobs/wd/393095",
+    "url": "https://www.wanted.co.kr/wd/393095",
     "version": "2026-11-01 마감",
     "checkedAt": "2026-12-14",
     "kind": "job-posting",
@@ -2260,14 +2261,15 @@
     "title": "Senior Staff Security Engineer, Mobile Security (Digital Trust)",
     "organization": "쿠팡",
     "url": "https://www.coupang.jobs/kr/jobs/8203471/senior-staff-security-engineer-mobile-security-digital-trust/",
-    "version": "2026-10-01 갱신, 마감일 미표기",
+    "version": "미국 시애틀 · 2026-11-24 갱신 · 마감일 미표기",
     "checkedAt": "2026-12-14",
     "kind": "job-posting",
-    "notes": "Direct Seoul senior mobile-security posting across consumer, seller, rider and logistics apps. It asks for company-wide mobile standards, a repeatable review program, prioritization, evidence and cross-team influence; management may grow later but is not required initially. The posting says full-time regular with a 12-week probation period, and gives no numerical minimum experience years. These senior scope and contract terms apply only to this position.",
+    "notes": "미국 시애틀 근무 정규직으로 여러 앱에 적용할 보안 기준과 검토 프로그램을 운영한다. 과거 인사 관리 경력은 필수가 아니다. 10월 서울 기록을 현재 근무지로 사용하지 않는다.",
     "audit": {
       "date": "2026-12-14",
-      "access": "available",
-      "recruitment": "unknown"
+      "access": "changed",
+      "recruitment": "unknown",
+      "detail": "11월 24일 갱신본의 근무지는 미국 시애틀입니다. 10월의 서울 표기와 달라졌습니다."
     }
   },
   {
@@ -2517,11 +2519,12 @@
     "version": "2026-07-10 게시, 해당 원서접수 종료",
     "checkedAt": "2026-12-14",
     "kind": "historical-recruitment-announcement",
-    "notes": "공식 게시글이 중앙경찰학교 공고 제2026-12호의 HWP 첨부파일을 제공한다. 첨부파일 직접 주소는 https://jjpolice.go.kr/jcg/notice/employment.htm?act=download&no=1&seq=84788 이다. 게시글과 파일명은 확인했지만 이 조사 환경의 문서 도구는 HWP 본문을 열지 못했다. 구체적 업무·자격의 인용은 경찰청장 발행 2026년 연간 직무기술서 공개 사본과 구분한다.",
+    "notes": "중앙경찰학교 공고 제2026-12호 첨부 문서의 내장 미리보기에서 사이버수사 경장 60명 선발 계획을 확인했다. 본공고 전문을 검증한 것은 아니다.",
     "audit": {
       "date": "2026-12-14",
       "access": "available",
-      "recruitment": "past"
+      "recruitment": "past",
+      "detail": "경장 선발 계획은 본공고 첨부 파일의 미리보기로 확인했습니다."
     }
   },
   {
@@ -2532,11 +2535,12 @@
     "version": "2026-07-10 게시, 해당 원서접수 종료",
     "checkedAt": "2026-12-14",
     "kind": "historical-recruitment-announcement",
-    "notes": "공식 게시글에 경위 이상 경찰공무원 경력채용 공고 HWP와 사이버수사 분야 서류제출 안내 HWP가 있다. 사이트의 첨부 링크는 동적 다운로드여서 안정적인 직접 파일 URL을 확보하지 못했다. 현재 지원 가능 공고가 아니며 상세 자격은 최종 해당 분야 공고로 재확인해야 한다.",
+    "notes": "첨부 문서 내장 미리보기에서 경위 3명과 지역별 배정 방식을 확인했다. 사이버수사 분야 제출서류 안내는 별첨 본문으로 확인했다.",
     "audit": {
       "date": "2026-12-14",
       "access": "available",
-      "recruitment": "past"
+      "recruitment": "past",
+      "detail": "본공고는 미리보기로, 사이버수사 분야 제출서류 안내는 별첨 본문으로 확인했습니다."
     }
   },
   {
@@ -3665,6 +3669,896 @@
     "audit": {
       "date": "2026-12-14",
       "access": "available"
+    }
+  },
+  {
+    "id": "nist-ai-rmf-govern-playbook",
+    "title": "GOVERN – AI RMF Playbook",
+    "organization": "NIST AI Resource Center",
+    "url": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+    "version": "AI RMF 1.0 적용 참고자료",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "AI 시스템의 사용 목적 및 역할과 책임을 조직의 정책에 명확히 기록하도록 제안한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "tenable-ai-information-security-us",
+    "title": "AI Information Security Engineer",
+    "organization": "Tenable",
+    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5468272008",
+    "version": "미국 메릴랜드주 컬럼비아 · 마감일 미표기",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "정보보안 또는 애플리케이션 보안 분야 2년 이상 전문 경험을 명시한다. 관련 학사는 우대한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
+  },
+  {
+    "id": "skon-security-design-review-2026",
+    "title": "보안성검토 담당자 경력 채용",
+    "organization": "SK온",
+    "url": "https://www.skcareers.com/Recruit/Detail/R261650",
+    "version": "서울 정규직 · 2026-07-28~08-09 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "학사 이상, 관련 경력 7년 이상과 위험평가 및 인증 대응 등을 요구했다. 신규 도입·변경 승인 절차 운영은 우대였다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "tmap-security-assessment-2026",
+    "title": "보안 진단 엔지니어",
+    "organization": "티맵모빌리티",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262485",
+    "version": "서울 정규직 · 2026-11-12 접수 시작",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "관련 경력 2년 또는 이에 준하는 경험, 개발·인프라 부서와의 조치 완료 및 가이드 수립 경험을 요구한다. 오픈소스 관련 경험은 우대했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2026-12-31",
+      "detail": "채용 완료 시 조기 종료될 수 있습니다.",
+      "deadlineTime": "23:59"
+    }
+  },
+  {
+    "id": "skon-systems-security-2026",
+    "title": "시스템 보안 경력 채용",
+    "organization": "SK온",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262619",
+    "version": "서울 정규직 · 2026-12-01 접수 시작",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "개발 단계의 검토·개선 지원과 위협대응은 서로 다른 모집 분야다. 각각 경력 조건을 적용한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59"
+    }
+  },
+  {
+    "id": "skax-cloud-control-2026",
+    "title": "정보보안 분야 전문가 영입",
+    "organization": "SK AX",
+    "url": "https://www.skcareers.com/Recruit/Detail/R260232",
+    "version": "2026-01-30~03-15 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "필요 역량에 준하는 경험 표기가 있으나 공통 요건에서는 채용 분야 경력 3년 이상을 요구한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "skt-cloud-network-architect-2026",
+    "title": "클라우드 네트워크 보안 아키텍처 및 접근통제 전문가",
+    "organization": "SK텔레콤",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262209",
+    "version": "2026-10-14~11-10 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "총 7년 중 관련 5년과 관련 전공 학사 이상을 요구했다. 클라우드 서비스와 사내 환경을 함께 운영한 경험을 다룬다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "nmc-security-admin-2026",
+    "title": "기술직 6급 전산행정(정보보호팀)",
+    "organization": "국립중앙의료원 · JOB-ALIO",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=307675",
+    "version": "제2026-467호 · 서울 정규직 · 2026-12-01 접수 시작",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "관련 자격은 필수이고 정보보안 경력 2년 이상은 우대다. 학력 제한이 없으며 신입과 경력 모두 포함한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2026-12-16"
+    }
+  },
+  {
+    "id": "kiat-specialist-gojobs-2026",
+    "title": "2026년 하반기 전문분야 신규직원 공개채용",
+    "organization": "한국산업기술진흥원 · 나라일터",
+    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=306457",
+    "version": "제2026-05호 · 2026-11-06 접수 종료",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "두 분야 연구원 합계 2명 및 임용 후 3개월 수습을 안내한다. JOB-ALIO와 동일 모집이다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "nice-competency-release-220",
+    "title": "NICE Framework Components v2.2.0 출시 안내",
+    "organization": "NIST NICE",
+    "url": "https://www.nist.gov/news-events/news/2026/04/nice-releases-nice-framework-components-v220",
+    "version": "2026년 4월 · 역량 영역 목록",
+    "checkedAt": "2026-12-14",
+    "kind": "workforce-framework",
+    "notes": "DevSecOps를 역량 영역 NF-COM-008로 분류한다. 직함, 경력 연수 또는 특정 회사의 요구사항을 정하는 자료가 아니다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "skax-ot-service-2025",
+    "title": "OT보안 전문가 영입",
+    "organization": "SK AX",
+    "url": "https://www.skcareers.com/Recruit/Detail/R251765",
+    "version": "2025-08-21~10-22 접수 · 정규직",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "고객사 운영 프로젝트 및 보안 품질 관리 경험과 공통 경력 기준을 함께 본다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "mobis-vehicle-security-intern-2025",
+    "title": "모빌리티 장학 전환 인턴십 – 사이버보안",
+    "organization": "현대모비스",
+    "url": "https://careers.mobis.com/jobs-view?seq=2797",
+    "version": "2025-04-21~05-12 접수 · 체험형 인턴",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "재학생·휴학생의 잔여 학기와 전공을 지정했다. 인턴 선발로 장학생이 확정되지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "lotte-innovate-soc-junior-2026",
+    "title": "보안관제 직무 JA Grade 신입사원 채용",
+    "organization": "롯데이노베이트",
+    "url": "https://recruit.lotte.co.kr/apply/announcement/detail/22023805",
+    "version": "서울 금천구 정규직 · 2026-12-10 접수 시작",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "2027년 2월 입사 가능과 학위, 주야 교대 가능 여부 등을 요구했다. 전공, 자격증, 해당 분야 경험과 관련 교육 수료는 우대한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2026-12-22",
+      "deadlineTime": "18:00"
+    }
+  },
+  {
+    "id": "withnetworks-soc-entry",
+    "title": "보안 관제(운영/분석) 신입",
+    "organization": "위드네트웍스 · 원티드",
+    "url": "https://www.wanted.co.kr/wd/102415",
+    "version": "경기 과천 · 게시일 미표기",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "고객 문의와 보고서 작성, 교대 근무를 포함한다. 하단 상시채용 문구와 별개로 상단에서 종료를 확인했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "nist-enterprise-maintenance",
+    "title": "Guide to Enterprise Patch Management Planning",
+    "organization": "NIST",
+    "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+    "version": "SP 800-40 Rev. 4 · 2022년 4월",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "조직의 예방 정비 업무에 변경 우선순위와 적용 결과 확인을 포함한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "nist-remote-work-policy",
+    "title": "Guide to Enterprise Telework, Remote Access, and Bring Your Own Device (BYOD) Security",
+    "organization": "NIST",
+    "url": "https://csrc.nist.gov/pubs/sp/800/46/r2/final",
+    "version": "SP 800-46 Rev. 2 · 2016년 7월",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "외부에서 근무하는 직원·협력사·공급업체와 조직 소유 장비 및 개인 소유 장비의 정책 범위를 설명한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "nist-mobile-device-lifecycle",
+    "title": "Guidelines for Managing the Security of Mobile Devices in the Enterprise",
+    "organization": "NIST",
+    "url": "https://csrc.nist.gov/pubs/sp/800/124/r2/final",
+    "version": "SP 800-124 Rev. 2 · 2023년 5월",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "조직이 지급한 휴대기기와 직원 개인 기기의 사용·관리·처분을 다룬다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "nist-mobile-app-vetting",
+    "title": "Vetting the Security of Mobile Applications",
+    "organization": "NIST",
+    "url": "https://csrc.nist.gov/pubs/sp/800/163/r1/final",
+    "version": "SP 800-163 Rev. 1 · 2019년 4월",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "조직이 모바일 앱의 요구사항 충족 여부를 판단할 때의 검토 절차를 설명한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "aws-shared-responsibility-ko",
+    "title": "AWS 공동 책임 모델",
+    "organization": "Amazon Web Services",
+    "url": "https://aws.amazon.com/ko/compliance/shared-responsibility-model/",
+    "version": "한국어 안내",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "사용하는 클라우드 서비스에 따라 제공자와 고객이 맡는 책임이 달라진다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "aws-eks-responsibilities",
+    "title": "Security in Amazon EKS",
+    "organization": "Amazon Web Services",
+    "url": "https://docs.aws.amazon.com/eks/latest/userguide/security.html",
+    "version": "Amazon EKS 사용자 안내서",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "서비스가 관리하는 공통 영역과 고객이 맡는 컨테이너·앱의 책임 분담 사례다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "entra-employee-lifecycle",
+    "title": "수명 주기 워크플로란?",
+    "organization": "Microsoft Learn",
+    "url": "https://learn.microsoft.com/ko-kr/entra/id-governance/what-are-lifecycle-workflows",
+    "version": "Microsoft Entra ID 거버넌스 · 2026-11-03 갱신",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "사용자의 입사·조직 이동·퇴직에 따른 권한 변화와 인계 업무를 다루는 한 제품의 사례다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "owasp-asvs-overview",
+    "title": "Application Security Verification Standard",
+    "organization": "OWASP",
+    "url": "https://asvs.owasp.org/",
+    "version": "5.0.0 · 2025-05-30",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "웹 개발과 검토에 쓰는 공통 요구사항의 역할을 소개한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "apple-app-update-phases",
+    "title": "버전 업데이트의 점진적 출시",
+    "organization": "Apple Developer",
+    "url": "https://developer.apple.com/kr/help/app-store-connect/update-your-app/release-a-version-update-in-phases/",
+    "version": "App Store Connect 도움말",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "점진적 출시를 선택했을 때 자동 업데이트 배포 기간과 수동 다운로드 가능 여부를 설명한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "daangn-security-team-2025",
+    "title": "누구나 안심하고 사용하도록, 당근의 안전을 지키는 보안팀",
+    "organization": "당근",
+    "url": "https://careers.daangn.com/blog/post/%EB%8B%B9%EA%B7%BC-%EB%B3%B4%EC%95%88%ED%8C%80-%ED%98%91%EC%97%85-%EC%B1%84%EC%9A%A9-%ED%8C%80%EB%AC%B8%ED%99%94/",
+    "version": "보안팀 인터뷰 · 2025-01-06",
+    "checkedAt": "2026-12-14",
+    "kind": "employer-role-interview",
+    "notes": "보안과 제품 조직이 검토에 참여하는 시점과 개선 목표에 대한 팀 인터뷰다. 채용 조건으로 사용하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "sk-ax-infra-management-2026",
+    "title": "인프라 보안 관리 전문가 영입 (계약직)",
+    "organization": "SK inc.(AX)",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262185",
+    "version": "2026-10-08~11-27 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "증권사 인프라 운영의 점검·감사와 서버 운영팀 협업을 맡긴 자리다. 공통 요건은 관련 경력 3년 이상이다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "tmap-security-technical-engineer-2026",
+    "title": "보안 기술 엔지니어 (Security Technical Engineer)",
+    "organization": "티맵모빌리티",
+    "url": "https://www.skcareers.com/Recruit/Detail/R260685",
+    "version": "2026-03-26~04-18 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "사내망과 단말, 클라우드를 통합하는 설계를 맡긴 경력 정규직 공고다. 관련 경력 5년 이상 또는 이에 준하는 경험을 요구했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "tmap-corporate-it-planning-2026",
+    "title": "사내 시스템 기획/관리 담당자",
+    "organization": "티맵모빌리티",
+    "url": "https://www.skcareers.com/Recruit/Detail/R260115",
+    "version": "2026-01-14~06-03 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "사내 IT 기획과 운영에 직원·협력사 계정 관리 개선이 포함됐다. 별도의 신원 관리 전담직으로 집계하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "skb-security-architecture-2025",
+    "title": "Zero Trust 보안 아키텍처 분야 전문가",
+    "organization": "SK브로드밴드",
+    "url": "https://www.skcareers.com/Recruit/Detail/R251631",
+    "version": "2025-10-01~10-31 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "조직 차원의 정보보호 관리체계 기획과 사내 PC 보안 정책을 함께 맡긴 정규직 사례다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "rapolabs-application-security-wanted",
+    "title": "Application Security Engineer",
+    "organization": "라포랩스 · 원티드",
+    "url": "https://www.wanted.co.kr/wd/336526",
+    "version": "서울 · 마감된 공고",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "설계 검토부터 출시 확인까지 개발팀과 협업하는 역할이다. 진단 경력과 기업 내부 근무 경험을 각각 요구했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "nist-ai-playbook-manage",
+    "title": "AI 위험관리 실무 지침 – Manage",
+    "organization": "미국 국립표준기술연구소(NIST)",
+    "url": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+    "version": "AI RMF Playbook",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "서비스 운영 중에도 사용자 의견을 수집하고 시스템 변경의 영향을 확인하는 맥락에 사용했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "nhtsa-vehicle-best-practices-2022",
+    "title": "Cybersecurity Best Practices for the Safety of Modern Vehicles",
+    "organization": "미국 도로교통안전국(NHTSA)",
+    "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2022-09/cybersecurity-best-practices-safety-modern-vehicles-2022-tag.pdf",
+    "version": "2022년 개정판 · PDF, G.9~G.10",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "제조사와 공급사 간 요구 전달, 차량 구성품 기록에 관한 미국의 권고다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "nist-key-policy-80057-2",
+    "title": "Recommendation for Key Management, Part 2",
+    "organization": "미국 국립표준기술연구소(NIST)",
+    "url": "https://csrc.nist.gov/pubs/sp/800/57/pt2/r1/final",
+    "version": "SP 800-57 Part 2 Rev. 1 · 2019년 5월",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "기관 차원의 키 관리 정책과 요구 명세, 운영 실무 문서의 역할을 설명한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "nist-data-classification-project",
+    "title": "Implementing Data Classification Practices",
+    "organization": "미국 국립표준기술연구소(NIST) · NCCoE",
+    "url": "https://www.nccoe.nist.gov/data-classification",
+    "version": "데이터 분류 실증 사업 소개 · SP 1800-39 초안 의견 검토 단계",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "비정형 자료를 구분하고 처리 기준을 전달하는 목적을 설명한다. 법적 의무나 확정된 표준으로 인용하지 않았다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "nist-iot-8259b-support",
+    "title": "IoT Non-Technical Supporting Capability Core Baseline",
+    "organization": "미국 국립표준기술연구소(NIST)",
+    "url": "https://csrc.nist.gov/pubs/ir/8259/b/final",
+    "version": "NISTIR 8259B · 2021년 8월",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "제조사와 지원 조직이 문서를 관리하고 문의 접수, 정보 전달, 교육을 수행하는 활동을 다룬다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "acsc-ot-principles-2024",
+    "title": "Principles of Operational Technology Cyber Security",
+    "organization": "호주 사이버보안센터(ASD · ACSC) 등",
+    "url": "https://www.cyber.gov.au/publication/principles-of-operational-technology-cyber-security",
+    "version": "2024-10-02 공개",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "현장 안전, 사업 이해, 참여 인력과 공급 관계를 고려하는 OT 의사결정 원칙을 설명한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "kisa-supply-chain-management",
+    "title": "공급망 안전 체계 강화",
+    "organization": "한국인터넷진흥원(KISA)",
+    "url": "https://www.kisa.or.kr/1051201",
+    "version": "사업 소개 · 공급망 관리체계 지원",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "개발부터 구매·운용에 이르는 공급 관계와 구성요소 기록의 활용 범위를 설명한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "mpm-video-policy-2026",
+    "title": "고정형 영상정보처리기기 운영·관리 방침 · 역량평가센터",
+    "organization": "인사혁신처",
+    "url": "https://www.mpm.go.kr/mpm/useinfo/media/media04/",
+    "version": "2026-04-24 시행",
+    "checkedAt": "2026-12-14",
+    "kind": "official-guidance",
+    "notes": "개인영상정보의 관리 책임, 접근 권한, 열람 요구 처리와 기록을 공개한 기관의 사례다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "tmap-llmops-2026",
+    "title": "LLMOps Engineer",
+    "organization": "티맵모빌리티",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262015",
+    "version": "2026-09-17 접수 시작 · 조기 종료 가능",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "AI 서비스·데이터 플랫폼 운영 경력 5년 이상 또는 그에 준하는 경험을 요구한다. 모델 평가와 변경 관리에 보안 책임을 묶은 인접 사례다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59"
+    }
+  },
+  {
+    "id": "mobis-new-car-security-quality-2024",
+    "title": "신차 보안품질",
+    "organization": "현대모비스",
+    "url": "https://careers.mobis.com/jobs-view?seq=2419",
+    "version": "2024-11-14 접수 종료",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "수주 단계의 고객 요구와 협력사 품질 절차를 연결한다. 해당 분야 경력은 6년 이상, 석사 졸업자는 4년 이상이었다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "musinsa-key-management-wanted",
+    "title": "Security Engineer (접근제어/암호키관리 운영)",
+    "organization": "무신사 · 원티드",
+    "url": "https://www.wanted.co.kr/wd/375793",
+    "version": "서울 · 상시채용 표기",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "접근제어 또는 신원·접근 관리 설계·운영 경력과 키 관리 시스템 구축·운영 경험을 구분했다. 모집 지속 여부는 확인되지 않았다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "unknown"
+    }
+  },
+  {
+    "id": "coupang-data-governance-analyst",
+    "title": "Insider Threat and Data Governance Analyst",
+    "organization": "쿠팡 · LinkedIn",
+    "url": "https://kr.linkedin.com/jobs/view/insider-threat-and-data-governance-analyst-at-coupang-4319937840",
+    "version": "서울 · 마감된 공고",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "데이터 분류 및 이동 경로 관리와 내부자 위험 대응이 결합된 자리다. 정보보안 경력 6년 중 포렌식·내부자 위협 분야 경험 3년 이상을 요구했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "sk-signet-charger-certification-2026",
+    "title": "전기차 충전기 제품 인증 취득 담당 (경력)",
+    "organization": "SK시그넷",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262057",
+    "version": "2026-12-10 접수 시작 · 조기 마감 가능",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "제품 인증과 여러 시험기관 대응 과정에서 사이버보안 업무를 다룬다. 충전기 인증 경험과 전기·전자 제품 인증시험 경험의 조건이 다르다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "accepting",
+      "deadline": "2027-01-29",
+      "deadlineTime": "00:00"
+    }
+  },
+  {
+    "id": "sk-biotek-it-ot-planning-2026",
+    "title": "보안 기획 담당자 경력사원 모집",
+    "organization": "SK바이오텍",
+    "url": "https://www.skcareers.com/Recruit/Detail/R260735",
+    "version": "2026-04-29 접수 종료",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "일반 정보기술과 사무·생산 설비 보안 환경을 함께 다룬 사례다. 관련 경력은 2년 이상 7년 미만이며 생산 현장 구축·운영 경험은 우대했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "bupyeong-cctv-monitor-2025",
+    "title": "지방임기제공무원 채용시험 계획 · CCTV 통합관제센터 모니터링 요원",
+    "organization": "인천광역시 부평구 인사위원회 · 연수구 게시본",
+    "url": "https://www.yeonsu.go.kr/UpFiles/board_151/%EA%B3%B5%EA%B3%A0%EB%AC%B8_%288%29.pdf",
+    "version": "제2025-13호 · 2025-03-07 접수 종료 · PDF",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "관제 및 열람·반출 업무와 확인 가능한 관련 실무경력 요건을 명시했다. 컴퓨터 관련 일부 자격은 면접 가점이다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "sk-oceanplant-information-security-2026",
+    "title": "정보보안 담당 구성원 모집(경력/신입)",
+    "organization": "SK오션플랜트",
+    "url": "https://www.skcareers.com/Recruit/Detail/R262005",
+    "version": "2026-09-14~09-28 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "정보보호 정책과 인증, 관제 및 임직원 교육을 함께 맡긴 공고다. 학사 이상 및 신입 또는 직무 적합 경력 2~14년을 필수로, 관련 전공과 정책·인증 대응 경험을 우대로 분류했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "megazone-fsi-consultant",
+    "title": "금융 보안 컨설턴트(FSI Consultant)",
+    "organization": "메가존클라우드",
+    "url": "https://career.megazone.com/job_posting/C86K4OBY",
+    "version": "채용 시 마감",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "금융 고객 대상 검토 및 자문과 보고서 작성 역량을 요구하고 인증 대응 경험은 우대한다. 신입 표기와 정규직 전환을 위한 3개월 계약 기간이 함께 있다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
+  },
+  {
+    "id": "police-university-hiring-calendar-2026",
+    "title": "2026년 하반기 경찰대학 경위 이상 경력경쟁채용시험 일정",
+    "organization": "인사혁신처 국가공무원 채용시스템",
+    "url": "https://gongmuwon.gosi.kr/spcsv/indexMain.do",
+    "version": "경찰대학 · 2026-07-10~07-20 원서 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-recruitment-announcement",
+    "notes": "경위 이상 경력채용 전체의 일정이다. 응시표 출력이나 발표 조회 기간을 원서 접수 기간으로 해석하지 않는다. 회차에 따라 목록이 바뀔 수 있다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "line-data-privacy-specialist-3166",
+    "title": "Data Protection & Privacy Specialist",
+    "organization": "LINE Plus",
+    "url": "https://careers.linecorp.com/ko/jobs/3166",
+    "version": "분당 · 정규직 · 채용 완료 시 조기 마감 가능",
+    "checkedAt": "2026-12-14",
+    "kind": "job-posting",
+    "notes": "글로벌 서비스의 개인정보 영향 검토와 부서 간 협업을 맡긴다. 관련 실무 3년 이상, 포트폴리오 또는 경력기술서 첨부를 요구하며 개인정보보호 관련 자격증은 우대한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "apply-link"
+    }
+  },
+  {
+    "id": "monitorapp-customer-support-cloud-2026",
+    "title": "웹방화벽 기술 지원 및 클라우드 시스템 모니터링 및 이슈대응 담당자",
+    "organization": "모니터랩",
+    "url": "https://careers.monitorapp.com/recruit/detail/56",
+    "version": "2026-05-22 접수 종료",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "고객 문의부터 구매 전 검증, 구축·운영 단계의 기술 지원을 함께 맡긴 경력 무관 모집이다. 관련 솔루션 운영·지원 경험은 우대했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "monitorapp-support-senior-2025",
+    "title": "기술지원 엔지니어(경력 10년 이상)",
+    "organization": "모니터랩",
+    "url": "https://careers.monitorapp.com/recruit/detail/27",
+    "version": "2025-02-28 접수 종료",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "구축 및 유지보수, 파트너 교육과 제품 검증을 함께 맡긴 공고로 관련 전공과 유관 경력 10년 이상을 명시했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "nist-sp800-50r1-education",
+    "title": "Building a Cybersecurity and Privacy Learning Program",
+    "organization": "미국 국립표준기술연구소(NIST)",
+    "url": "https://csrc.nist.gov/pubs/sp/800/50/r1/final",
+    "version": "SP 800-50 Rev. 1 · 2024년 9월",
+    "checkedAt": "2026-12-14",
+    "kind": "guidance",
+    "notes": "학습 대상과 행동 변화에 맞춰 교육 과정을 설계하고 평가 지표를 활용해 개선하는 지침이다. 국내 채용 조건의 근거로 사용하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "kisa-professional-education-audience",
+    "title": "재직자 정보보호 전문인력 양성",
+    "organization": "한국인터넷진흥원(KISA)",
+    "url": "https://www.kisa.or.kr/1041401",
+    "version": "과정별 교육 대상과 지원 조건",
+    "checkedAt": "2026-12-14",
+    "kind": "training-reference",
+    "notes": "K-Shield와 Security-Gym의 교육 대상이 다르다. 교육생 선발 기준을 교육 운영자 채용 기준으로 사용하지 않는다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available"
+    }
+  },
+  {
+    "id": "monitorapp-qa-writer-2024",
+    "title": "소프트웨어 품질보증(QA) 신입·경력 채용",
+    "organization": "모니터랩",
+    "url": "https://careers.monitorapp.com/recruit/detail/13",
+    "version": "2024-10-21 접수 종료",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "테스트 및 결함 기록과 한·영 매뉴얼, 배포 문서 작성을 묶었다. 기술문서 작성 경험을 자격요건으로 제시했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "monitorapp-network-qa-2025",
+    "title": "네트워크 보안 제품 품질 담당자(SSL 가시화 제품 QA)",
+    "organization": "모니터랩",
+    "url": "https://careers.monitorapp.com/recruit/detail/48",
+    "version": "2025-11-10 접수 종료",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "관련 학과 졸업 또는 유관 경력 10년 이하를 지원 요건으로, 관련 제품 품질 검증·기술지원 및 인증 경험을 우대로 명시했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "etri-winter-intern-2027",
+    "title": "2027년 동계 연구연수생(청년인턴) 공개채용 공고",
+    "organization": "한국전자통신연구원(ETRI)",
+    "url": "https://www.etri.re.kr/preview/1793339951437/index.html",
+    "version": "2026-11-09 접수 종료",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "학부 3학년 이상 대상 연구연수생 모집으로 휴학생·졸업유예자와 2027년 2월 졸업예정자를 포함했다. 공고 시작일 기준 취업 여부 등 별도 조건도 제시했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "etri-winter-intern-positions-2027",
+    "title": "2027년 동계 연구연수생 세부 모집분야 K2027-14",
+    "organization": "한국전자통신연구원(ETRI)",
+    "url": "https://www.etri.re.kr/preview/1793339964857/index.html",
+    "version": "2027년 1~2월 연수 · 2026-11-09 접수 종료",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "사이버보안연구본부 융합보안연구실의 대전 본원 연수 분야다. 과제 전체의 목표와 연수생이 지원하는 가이드 작성 업무를 구분한다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "kisdi-user-protection-contract-2026",
+    "title": "인공지능 서비스 이용자보호 정책 연구 계약직 연구원 채용",
+    "organization": "정보통신정책연구원(KISDI)",
+    "url": "https://www.kisdi.re.kr/bbs/view.do?bbsSn=115099&key=m2101113056115",
+    "version": "2026-08-18~09-02 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "인공지능 서비스 이용자보호를 다룬 인접 정책 연구 모집이다. 정규직 사이버보안 연구책임자와 별개의 공고다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "kisdi-user-protection-alio-2026",
+    "title": "인공지능 서비스 이용자보호 정책 연구 응시자격·전형 결과",
+    "organization": "정보통신정책연구원 · JOB-ALIO",
+    "url": "https://job.alio.go.kr/recruitview.do?idx=303957",
+    "version": "2026-09-02 접수 종료 · 09-08 최종 결과 확정",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-job-posting",
+    "notes": "해당 분야 학사 또는 석사 취득자와 예정자를 대상으로 1명을 모집했다. 최종 선발은 0명으로 기록됐다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "fsec-strategy-release-2027",
+    "title": "2027년도 금융보안원 신입 채용 보도자료",
+    "organization": "금융보안원",
+    "url": "https://www.fsec.or.kr/bbs/detail?bbsNo=12061&menuNo=69",
+    "version": "2026-09-17~09-30 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-recruitment-announcement",
+    "notes": "전략기획 채용과 전공시험 안내는 확인되지만 보도자료에서 교육 전담직의 배치 여부는 확정할 수 없다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
+    }
+  },
+  {
+    "id": "fsec-strategy-notice-2027",
+    "title": "2027년도 금융보안원 채용 공고",
+    "organization": "금융보안원",
+    "url": "https://www.fsec.or.kr/bbs/detail?bbsNo=12060&menuNo=258",
+    "version": "2026-09-17~09-30 접수",
+    "checkedAt": "2026-12-14",
+    "kind": "historical-recruitment-announcement",
+    "notes": "채용 연도와 원서 접수 연도가 다른 모집이다. 지원서 마감 시각을 명시했다.",
+    "audit": {
+      "date": "2026-12-14",
+      "access": "available",
+      "recruitment": "past"
     }
   }
 ]

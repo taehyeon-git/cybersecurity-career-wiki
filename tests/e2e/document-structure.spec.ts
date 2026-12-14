@@ -42,6 +42,20 @@ test("preparation paths appear once and further reading is grouped by document t
   await expect(page.locator(".related-section .related-group")).not.toHaveCount(0);
 });
 
+test("field and career path guides link to hiring evidence on mobile", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  for (const [path, heading] of [
+    ["fields/system", "국내 채용 근거와 지원 조건"],
+    ["roadmaps/security-operations", "보안관제 신입 공고에 적힌 근무 조건"],
+  ]) {
+    await page.goto(`./${path}/`);
+    const meta = page.locator(".document-meta");
+    await expect(meta).toContainText("마지막 내용 검토");
+    await meta.getByRole("link", { name: "채용 근거 보기" }).click();
+    await expect(page.getByRole("heading", { level: 2, name: heading })).toBeInViewport();
+  }
+});
+
 test("reviewed roles link to the section citing the hiring evidence", async ({ page }) => {
   for (const [slug, heading] of [
     ["ai-security-engineer", "채용 근거와 한계"],

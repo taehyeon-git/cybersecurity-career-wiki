@@ -23,6 +23,13 @@ test("a dated application period expires after its stated last day", () => {
   assert.doesNotMatch(recruitmentLabel({ ...audit, recruitment: "apply-link" }, "2026-12-14")!, /접수 중/);
 });
 
+test("a stated Korean closing time is respected, including midnight at the start of the day", () => {
+  const audit = { access: "available", recruitment: "accepting", date: "2026-12-14", deadline: "2026-12-22", deadlineTime: "18:00" } as const;
+  assert.match(recruitmentLabel(audit, "2026-12-22", "17:59")!, /18:00.*마감 예정/);
+  assert.match(recruitmentLabel(audit, "2026-12-22", "18:00")!, /기한 경과/);
+  assert.match(recruitmentLabel({ ...audit, deadlineTime: "00:00" }, "2026-12-22", "00:00")!, /기한 경과/);
+});
+
 test("all hiring references distinguish recruitment from access status", () => {
   for (const source of loadSources()) {
     if (!/job-posting|recruit|selection-notice/.test(source.kind)) continue;
